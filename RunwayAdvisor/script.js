@@ -21,7 +21,10 @@ const ROLE_CYCLE = ['off', 'A/D', 'A', 'D'];
 // atfm-tools v0.6.20. One runway doing both arrivals AND departures can't
 // deliver full declared dep rate alongside full arr rate; dep cap is
 // ~12/hr (a ~2-min slot between interleaved arrivals).
-const SINGLE_AD_DEP_CAP = 12;
+// Single-runway A/D departure cap removed (atfm-tools v0.7.83): a declared
+// single-runway config already gives that runway's balanced mixed-mode
+// rates (e.g. CYHZ 14/32 18/18), and alternating arrival-departure gives
+// one departure per arrival gap.
 
 // CAT thresholds (ceiling in hundreds of ft per METAR standard):
 //  CAT I min  = 200 ft DH / 1800 RVR — ceiling ≥ 2 means CAT I suffices
@@ -480,6 +483,51 @@ async function refreshPhysicsRate(icao, headwindKt, isSingleAD) {
     }
 }
 
+// =========== Runway separation: AUTO / OVR (atfm-tools v0.7.84) ===========
+// One runway used for both arrivals and departures runs as a cycle:
+// arrival ROT + line-up + protection before the next arrival.
+//   AUTO: IFR rule — departure rolling before the arrival is 2 NM out.
+//   OVR : tower runway separation, one aircraft on the runway. VMC only;
+//         IFR applies again if the weather drops to IMC.
+// Declared rates are the IFR figure; OVR scales them by the cycle ratio.
+// First-principles defaults, same as atfm-tools.
+const CYCLE = { arr_rot_s: 58, lineup_s: 20, to_roll_s: 36, final_kt: 140, twr_margin_s: 10, ifr_nm: 2 };
+const sepMode = {};  // icao -> 'AUTO' | 'OVR'
+function cycleSeconds(rule) {
+    const twr = CYCLE.to_roll_s + CYCLE.twr_margin_s;
+    const ifr = Math.max(CYCLE.ifr_nm / CYCLE.final_kt * 3600, twr);
+    return CYCLE.arr_rot_s + CYCLE.lineup_s + (rule === 'IFR' ? ifr : twr);
+}
+function isVmc(st) { return st && (st.rules === 'VFR' || st.rules === 'MVFR'); }
+function singleAdRunway(st) {
+    const act = Object.entries(st.runways || {}).filter(([, r]) => r.role && r.role !== 'off');
+    return (act.length === 1 && act[0][1].role === 'A/D') ? act[0][0] : null;
+}
+function sepRule(icao) {
+    const st = aptState[icao];
+    const mode = sepMode[icao] === 'OVR' ? 'OVR' : 'AUTO';
+    const vmc = isVmc(st);
+    if (mode === 'OVR' && vmc) return { rule: 'TWR', mode, vmc, forced: false };
+    return { rule: 'IFR', mode, vmc, forced: mode === 'OVR' };
+}
+function displayRates(icao) {
+    const st = aptState[icao];
+    if (!singleAdRunway(st)) return { arr: st.arrRate, dep: st.depRate, sep: null };
+    const sep = sepRule(icao);
+    const k = cycleSeconds('IFR') / cycleSeconds(sep.rule);
+    return { arr: Math.round(st.arrRate * k), dep: Math.round(st.depRate * k), sep };
+}
+function toggleSep(icao) {
+    const st = aptState[icao];
+    if ((sepMode[icao] || 'AUTO') === 'AUTO') {
+        if (!isVmc(st)) return;   // OVR not accepted in IMC
+        sepMode[icao] = 'OVR';
+    } else {
+        sepMode[icao] = 'AUTO';
+    }
+    refreshCard(icao);
+}
+
 // =========== Auto-propose ===========
 
 function requiredCat(ceilingHundreds) {
@@ -568,13 +616,10 @@ function autoPropose(icao) {
                 if (st.runways[id]) st.runways[id].role = role;
             }
             st.selectedConfig = best;
-            // Single-runway A/D interleave cap — a single runway can't
-            // deliver both declared arr AND declared dep rates; cap
-            // ADR at SINGLE_AD_DEP_CAP (per atfm-tools v0.6.20).
             const rwyIds = Object.keys(best.runways);
             const isSingleAD = rwyIds.length === 1 && best.runways[rwyIds[0]] === 'A/D';
             st.arrRate = best.arr;
-            st.depRate = isSingleAD ? Math.min(best.dep, SINGLE_AD_DEP_CAP) : best.dep;
+            st.depRate = best.dep;
             st.configName = best.label;
             flagLahsoFromTopology(icao);
             // Kick off a physics-aligned rate refresh — queries the atfm-
@@ -705,10 +750,7 @@ function recomputeRates(icao) {
             }
             if (match) {
                 st.arrRate = cfg.arr;
-                // Single-runway A/D cap — see autoPropose comment
-                const rwyIds = Object.keys(cfg.runways);
-                const isSingleAD = rwyIds.length === 1 && cfg.runways[rwyIds[0]] === 'A/D';
-                st.depRate = isSingleAD ? Math.min(cfg.dep, SINGLE_AD_DEP_CAP) : cfg.dep;
+                st.depRate = cfg.dep;
                 st.configName = cfg.label;
                 flagLahsoFromTopology(icao);
                 return;
@@ -725,10 +767,9 @@ function recomputeRates(icao) {
     // for ~1 slot, so the net uplift is small).
     const is25NM = (icao === 'CYVR' || icao === 'CYYZ');
     function stripRates(role) {
-        // Single A/D dep is capped at SINGLE_AD_DEP_CAP (12) per FAA
-        // interleave; the 22-dep value would only be deliverable on a
-        // dedicated-dep runway (role = D).
-        if (role === 'A/D') return { arr: 22, dep: SINGLE_AD_DEP_CAP };
+        // Single A/D alternates arrival-departure: one departure per
+        // arrival gap, so ADR = AAR.
+        if (role === 'A/D') return { arr: 22, dep: 22 };
         if (role === 'A')   return { arr: is25NM ? 46 : 42, dep: 0 };
         if (role === 'D')   return { arr: 0, dep: 30 };
         return { arr: 0, dep: 0 };
@@ -783,7 +824,10 @@ function recomputeRates(icao) {
 
 function toggleRwy(icao, ident) {
     const st = aptState[icao];
-    if (!st || !st.runways[ident] || !st.runways[ident].avail) return;
+    if (!st || !st.runways[ident]) return;
+    // A runway outside the wind limits can't be picked — unless no runway
+    // meets them (e.g. CYYT in a strong crosswind). Then ATC chooses.
+    if (!st.runways[ident].avail && !noRunwayInLimits(st)) return;
     const r = st.runways[ident];
     let next = ROLE_CYCLE[(ROLE_CYCLE.indexOf(r.role) + 1) % ROLE_CYCLE.length];
     // Skip arrival roles on runways that can't accept arrivals (CAT shortfall)
@@ -800,7 +844,14 @@ function toggleRwy(icao, ident) {
         }
     }
     recomputeRates(icao);
+    if (Object.values(st.runways).some(x => x.role && x.role !== 'off' && !x.avail)) {
+        st.configName = (st.configName || 'Manual') + ' — ATC, over wind limits';
+    }
     refreshCard(icao);
+}
+
+function noRunwayInLimits(st) {
+    return !Object.values(st.runways || {}).some(x => x.avail);
 }
 
 function proposeAuto(icao) {
@@ -816,6 +867,7 @@ function refreshCard(icao) {
 // Expose handlers to inline onclick
 window.toggleRwy = toggleRwy;
 window.proposeAuto = proposeAuto;
+window.toggleSep = toggleSep;
 
 // =========== Fetch ===========
 
@@ -1061,7 +1113,8 @@ function renderCardInner(icao) {
     }
 
     function renderRwy(ident, r) {
-        const unavailCls = r.avail ? '' : 'unavailable';
+        const atcPick = !r.avail && noRunwayInLimits(st);
+        const unavailCls = r.avail ? '' : (atcPick ? 'over-limits' : 'unavailable');
         const hwArrow = r.hw >= 0 ? '↓' : '↑';
         const hwAbs = Math.abs(r.hw);
         const xwArrow = r.xw > 0 ? '→' : r.xw < 0 ? '←' : '·';
@@ -1076,11 +1129,12 @@ function renderCardInner(icao) {
         const isPref = runways[icao]?.preferred === ident;
         const prefStar = isPref ? '<span class="preferred-mark" title="Preferred runway">★</span>' : '';
         const tooltip = !r.avail
-            ? `UNAVAILABLE: ${r.unavailReason}`
+            ? (atcPick ? `OVER LIMITS: ${r.unavailReason} — no runway meets the limits; ATC may select. Click to toggle role`
+                       : `UNAVAILABLE: ${r.unavailReason}`)
             : r.noArr
                 ? `${ident} ${r.hdg}°M — ${r.noArrReason}`
                 : `${ident} ${r.hdg}°M — click to toggle role`;
-        const onclick = r.avail ? `onclick="toggleRwy('${icao}','${ident}')"` : '';
+        const onclick = (r.avail || atcPick) ? `onclick="toggleRwy('${icao}','${ident}')"` : '';
         return `
             <div class="runway-item ${unavailCls}" ${onclick} title="${tooltip}">
                 <div class="runway-number">
@@ -1114,13 +1168,24 @@ function renderCardInner(icao) {
 
     // Rate box — show AAR/ADR from selected config if any
     let rateBox = '';
+    let sepBtn = '';
     if (st.arrRate !== null && st.arrRate !== undefined) {
-        const total = st.arrRate + st.depRate;
+        const dr = displayRates(icao);
+        const total = dr.arr + dr.dep;
+        if (dr.sep) {
+            const label = dr.sep.mode === 'AUTO' ? 'SEP AUTO·IFR' : (dr.sep.forced ? 'SEP OVR·IMC→IFR' : 'SEP OVR·TWR');
+            const tip = dr.sep.mode === 'AUTO'
+                ? (dr.sep.vmc ? 'IFR runway separation (departure rolling before the arrival is 2 NM out). Click: OVR — tower runway separation, VMC only.'
+                              : 'IFR runway separation. OVR (tower runway separation) is only accepted in VMC.')
+                : 'OVR: tower runway separation, one aircraft on the runway (VMC only). Click to return to AUTO.';
+            const disabled = (dr.sep.mode === 'AUTO' && !dr.sep.vmc) ? 'disabled' : '';
+            sepBtn = `<button class="sep-btn ${dr.sep.mode === 'OVR' ? 'ovr' : ''}" ${disabled} title="${tip}" onclick="toggleSep('${icao}')">${label}</button>`;
+        }
         rateBox = `
             <div class="rate-box">
                 <div class="rate-stack">
-                    <div class="rate-row rate-arr"><span class="rate-label">AAR</span><span class="rate-num">${st.arrRate}</span></div>
-                    <div class="rate-row rate-dep"><span class="rate-label">ADR</span><span class="rate-num">${st.depRate}</span></div>
+                    <div class="rate-row rate-arr"><span class="rate-label">AAR</span><span class="rate-num">${dr.arr}</span></div>
+                    <div class="rate-row rate-dep"><span class="rate-label">ADR</span><span class="rate-num">${dr.dep}</span></div>
                 </div>
                 <div class="rate-total"><div class="rate-num">${total}</div><div class="rate-label">mvts/hr</div></div>
             </div>
@@ -1133,6 +1198,7 @@ function renderCardInner(icao) {
             <div class="flight-rules ${flightRulesClass}">${st.rules}</div>
             ${wetBadge}
             <button class="propose-btn" onclick="proposeAuto('${icao}')">Auto</button>
+            ${sepBtn}
         </div>
         <div class="wind-info">
             <div class="wind-direction">${st.windDir}°M/${st.windSpd}</div>
