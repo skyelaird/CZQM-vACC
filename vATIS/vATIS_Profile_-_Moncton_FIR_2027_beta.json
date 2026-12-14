@@ -2686,7 +2686,7 @@
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6])",
           "text": "$0",
-          "voice": "RSC $runway($1) $2. $3. $4."
+          "voice": "RSC $runway($1). $2. $3. $4."
         },
         {
           "pattern": "CY([ADR])([0-9]+)",
@@ -5345,7 +5345,7 @@
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6])",
           "text": "$0",
-          "voice": "RSC $runway($1) $2. $3. $4."
+          "voice": "RSC $runway($1). $2. $3. $4."
         },
         {
           "pattern": "CY([ADR])([0-9]+)",
@@ -8034,7 +8034,7 @@
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6])",
           "text": "$0",
-          "voice": "RSC $runway($1) $2. $3. $4."
+          "voice": "RSC $runway($1). $2. $3. $4."
         },
         {
           "pattern": "CY([ADR])([0-9]+)",
@@ -10707,7 +10707,7 @@
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6])",
           "text": "$0",
-          "voice": "RSC $runway($1) $2. $3. $4."
+          "voice": "RSC $runway($1). $2. $3. $4."
         },
         {
           "pattern": "CY([ADR])([0-9]+)",
@@ -13431,7 +13431,7 @@
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6])",
           "text": "$0",
-          "voice": "RSC $runway($1) $2. $3. $4."
+          "voice": "RSC $runway($1). $2. $3. $4."
         },
         {
           "pattern": "CY([ADR])([0-9]+)",
@@ -16110,7 +16110,7 @@
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6])",
           "text": "$0",
-          "voice": "RSC $runway($1) $2. $3. $4."
+          "voice": "RSC $runway($1). $2. $3. $4."
         },
         {
           "pattern": "CY([ADR])([0-9]+)",
@@ -18764,7 +18764,7 @@
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6])",
           "text": "$0",
-          "voice": "RSC $runway($1) $2. $3. $4."
+          "voice": "RSC $runway($1). $2. $3. $4."
         },
         {
           "pattern": "CY([ADR])([0-9]+)",
