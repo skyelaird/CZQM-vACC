@@ -1,4 +1,5 @@
 // METAR Runway Advisor — CZQM/CZQX FIR
+// METARs: VATSIM (same source as vATIS), AVWX only as a backup.
 // Card-based view with:
 //  - MATS runway limits (TW ≤ 5kt, XW ≤ 25 dry / 15 wet)
 //  - Wet detection from METAR wx_codes
@@ -388,9 +389,7 @@ async function fetchAdhocMetar() {
     button.textContent = 'Loading...';
     resultDiv.innerHTML = '<div style="color: var(--accent); padding: 20px; text-align: center;">Fetching data...</div>';
     try {
-        const response = await fetch(`https://avwx.rest/api/metar/${icao}?token=${AVWX_TOKEN}`);
-        if (!response.ok) throw new Error(`Failed to fetch METAR for ${icao}`);
-        const data = await response.json();
+        const data = await fetchMetar(icao);
         const metar = data.raw || 'No METAR available';
         resultDiv.innerHTML = `
             <div class="adhoc-metar-display">
@@ -425,6 +424,91 @@ function isWet(data) {
         const s = (wx.repr || wx.value || '').toUpperCase();
         return PRECIP_CODES.some(p => s.includes(p));
     });
+}
+
+// ---------------------------------------------------------------------------
+// METAR source: VATSIM first, AVWX only as a backup.
+// VATSIM's METAR service is what vATIS (and so every ATIS) uses, so the
+// advisor reads the same report the ATIS broadcasts. AVWX is used only when
+// VATSIM returns nothing for an airport; the card then shows "AVWX backup".
+// parseMetar() builds the subset of AVWX's JSON this page reads.
+// ---------------------------------------------------------------------------
+const VATSIM_METAR_URL = 'https://metar.vatsim.net/';
+
+async function fetchMetar(icao) {
+    try {
+        const r = await fetch(VATSIM_METAR_URL + encodeURIComponent(icao), { cache: 'no-store' });
+        if (r.ok) {
+            const raw = (await r.text()).trim().split('\n')[0].trim();
+            if (raw.startsWith(icao + ' ')) {
+                const d = parseMetar(raw);
+                if (d) { d.source = 'VATSIM'; return d; }
+            }
+        }
+    } catch (e) { /* fall through to the backup feed */ }
+    const r = await fetch(`https://avwx.rest/api/metar/${icao}?token=${AVWX_TOKEN}`);
+    if (!r.ok) throw new Error(`Failed to fetch METAR for ${icao}`);
+    const d = await r.json();
+    d.source = 'AVWX';
+    return d;
+}
+
+function parseVisSM(tok) {
+    if (tok === 'CAVOK') return 10;
+    let m = tok.match(/^([PM])?(\d+)?\s?(?:(\d)\/(\d+))?SM$/);
+    if (m && (m[2] || m[3])) {
+        let v = (m[2] ? parseInt(m[2], 10) : 0) + (m[3] ? parseInt(m[3], 10) / parseInt(m[4], 10) : 0);
+        return v;
+    }
+    m = tok.match(/^(\d{4})$/);              // metres
+    if (m) return parseInt(m[1], 10) >= 9999 ? 10 : parseInt(m[1], 10) / 1609.34;
+    return null;
+}
+
+function parseMetar(raw) {
+    const body = raw.split(' RMK')[0];
+    const t = body.split(/\s+/);
+    const out = { raw, wind_direction: null, wind_speed: null, wind_gust: null,
+                  visibility: null, clouds: [], wx_codes: [], altimeter: null, flight_rules: null };
+    for (let i = 2; i < t.length; i++) {
+        const tok = t[i];
+        let m;
+        if ((m = tok.match(/^(\d{3}|VRB)(\d{2,3})(?:G(\d{2,3}))?(KT|MPS)$/))) {
+            const k = m[4] === 'MPS' ? 1.944 : 1;
+            out.wind_direction = { value: m[1] === 'VRB' ? null : parseInt(m[1], 10), repr: m[1] };
+            out.wind_speed = { value: Math.round(parseInt(m[2], 10) * k) };
+            if (m[3]) out.wind_gust = { value: Math.round(parseInt(m[3], 10) * k) };
+            continue;
+        }
+        if (/^\d{3}V\d{3}$/.test(tok)) continue;
+        // "1 1/2SM" is two tokens
+        if (/^\d$/.test(tok) && t[i + 1] && /^\d\/\d+SM$/.test(t[i + 1])) {
+            const repr = tok + ' ' + t[i + 1];
+            out.visibility = { value: parseVisSM(repr.replace(' ', ' ')), repr };
+            i++; continue;
+        }
+        if (/^([PM])?\d*\/?\d*SM$/.test(tok) || tok === 'CAVOK' || /^\d{4}$/.test(tok)) {
+            const v = parseVisSM(tok);
+            if (v !== null && out.visibility === null) { out.visibility = { value: v, repr: tok }; continue; }
+        }
+        if ((m = tok.match(/^(FEW|SCT|BKN|OVC|VV)(\d{3})/))) {
+            out.clouds.push({ type: m[1], altitude: parseInt(m[2], 10), repr: tok });
+            continue;
+        }
+        if ((m = tok.match(/^([AQ])(\d{4})$/))) { out.altimeter = { repr: tok }; continue; }
+        if (/^[-+]?(VC)?[A-Z]{2,8}$/.test(tok) &&
+            !['AUTO', 'COR', 'CAVOK', 'NSC', 'SKC', 'CLR', 'NCD', 'NOSIG'].includes(tok)) {
+            out.wx_codes.push({ repr: tok, value: tok });
+        }
+    }
+    // Flight rules, AVWX thresholds: ceiling = lowest BKN/OVC/VV.
+    const ceil = out.clouds.filter(c => ['BKN', 'OVC', 'VV'].includes(c.type))
+                           .reduce((a, c) => Math.min(a, c.altitude), Infinity);
+    const vis = out.visibility ? out.visibility.value : 10;
+    out.flight_rules = (ceil < 5 || vis < 1) ? 'LIFR'
+                     : (ceil < 10 || vis < 3) ? 'IFR'
+                     : (ceil <= 30 || vis <= 5) ? 'MVFR' : 'VFR';
+    return out.wind_speed ? out : null;
 }
 
 function rwyAvailable(hw, xwAbs, wet) {
@@ -896,9 +980,7 @@ async function fetchAndDisplayData() {
 
 async function fetchAirportData(airportCode) {
     try {
-        const response = await fetch(`https://avwx.rest/api/metar/${airportCode}?token=${AVWX_TOKEN}`);
-        if (!response.ok) throw new Error(`Failed to fetch METAR for ${airportCode}`);
-        const data = await response.json();
+        const data = await fetchMetar(airportCode);
 
         const windDirectionTrue = parseInt(data.wind_direction?.value || 0, 10);
         const windSpeed = parseInt(data.wind_speed?.value || 0, 10);
@@ -959,7 +1041,8 @@ async function fetchAirportData(airportCode) {
                 altimeter: data.altimeter?.repr || 'N/A',
                 windDir: windDirectionMag, windSpd: effectiveWindSpeed,
                 wet, ceilingHundreds, ceilingType, visibility,
-                metar: sanitizeMETAR(data.raw)
+                metar: sanitizeMETAR(data.raw),
+                metarSource: data.source
             };
             return 'ok';
         }
@@ -999,6 +1082,7 @@ async function fetchAirportData(airportCode) {
             ceilingHundreds, ceilingType, visibility,
             runways: rwys,
             metar: sanitizeMETAR(data.raw),
+                metarSource: data.source,
             configName: ''
         };
         autoPropose(airportCode);
@@ -1087,7 +1171,7 @@ function renderCardInner(icao) {
                 No runway data available for this airport
             </div>
             <div class="metar-section">
-                <div class="metar-text">${st.metar}</div>
+                <div class="metar-text">${st.metar}${st.metarSource === 'AVWX' ? ' <span class="surface-badge" title="VATSIM METAR unavailable — AVWX backup feed">AVWX backup</span>' : ''}</div>
             </div>
         `;
     }
@@ -1211,7 +1295,7 @@ function renderCardInner(icao) {
         </div>
         ${rateBox}
         <div class="metar-section">
-            <div class="metar-text">${st.metar}</div>
+            <div class="metar-text">${st.metar}${st.metarSource === 'AVWX' ? ' <span class="surface-badge" title="VATSIM METAR unavailable — AVWX backup feed">AVWX backup</span>' : ''}</div>
         </div>
     `;
 }
