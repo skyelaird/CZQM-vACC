@@ -26,12 +26,42 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Check the profiles are valid JSON
+      - name: Check the profiles (valid JSON, update URL, serial raised)
+        # vATIS updates an installed profile from its updateUrl only when the
+        # published updateSerial is higher, so a changed profile with the same
+        # serial would never reach anyone.
+        env:
+          BEFORE: ${{ github.event.before }}
         run: |
-          for f in vATIS/vATIS_Profile_-_Moncton_FIR_2027.json vATIS/vATIS_Profile_-_Moncton_FIR_2027_local.json; do
-            python3 -m json.tool "$f" > /dev/null && echo "ok $f"
-          done
+          python3 - <<'PY'
+          import json, os, subprocess, sys
+          files = ["vATIS/vATIS_Profile_-_Moncton_FIR_2027.json",
+                   "vATIS/vATIS_Profile_-_Moncton_FIR_2027_local.json"]
+          before = os.environ.get("BEFORE", "")
+          ok = True
+          for f in files:
+              d = json.load(open(f, encoding="utf-8"))
+              serial, url = d.get("updateSerial"), d.get("updateUrl", "")
+              if not isinstance(serial, int) or not url.endswith("/" + f.split("/")[-1]):
+                  print(f"::error file={f}::updateSerial must be an integer and updateUrl must point at this file"); ok = False; continue
+              if not before or set(before) == {"0"}:
+                  print(f"ok {f} serial {serial} (no previous commit to compare)"); continue
+              try:
+                  old_txt = subprocess.run(["git", "show", f"{before}:{f}"], capture_output=True, text=True, check=True).stdout
+              except subprocess.CalledProcessError:
+                  print(f"ok {f} serial {serial} (new file)"); continue
+              if old_txt == open(f, encoding="utf-8").read():
+                  print(f"ok {f} unchanged"); continue
+              old = json.loads(old_txt).get("updateSerial")
+              if old is not None and serial <= old:
+                  print(f"::error file={f}::profile changed but updateSerial {serial} is not higher than {old}"); ok = False
+              else:
+                  print(f"ok {f} serial {old} -> {serial}")
+          sys.exit(0 if ok else 1)
+          PY
 
       - name: Publish releases
         env:

@@ -1,6 +1,8 @@
 {
   "name": "Moncton FIR 2027 local",
   "id": "b39b5546-73b7-49ee-a421-39a17642779a",
+  "updateUrl": "https://raw.githubusercontent.com/skyelaird/CZQM-vACC/main/vATIS/vATIS_Profile_-_Moncton_FIR_2027_local.json",
+  "updateSerial": 2026121401,
   "stations": [
     {
       "id": "59672a4e-6d2c-49d2-a8d6-1d1d845c0fd9",
