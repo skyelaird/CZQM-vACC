@@ -2,7 +2,7 @@
   "name": "Moncton FIR 2027",
   "id": "991b99b5-81f0-45c8-bb88-704e155a43fd",
   "updateUrl": "https://raw.githubusercontent.com/skyelaird/CZQM-vACC/main/vATIS/vATIS_Profile_-_Moncton_FIR_2027.json",
-  "updateSerial": 2026121403,
+  "updateSerial": 2026121404,
   "stations": [
     {
       "id": "29050d91-3e64-4ef9-88ef-efc22e254940",
@@ -2289,8 +2289,8 @@
           "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2005&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2005&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2005&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2005&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -2305,8 +2305,8 @@
           "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2014&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2014&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2014&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2014&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -2318,8 +2318,8 @@
           "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2023&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2023&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2023&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2023&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -2334,8 +2334,8 @@
           "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2023%20%28CAT%20II%29&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2023%20%28CAT%20II%29&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2023%20%28CAT%20II%29&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2023%20%28CAT%20II%29&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -2346,8 +2346,8 @@
           "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -2359,8 +2359,8 @@
           "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2005%20%2F%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2005%20%2F%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2005%20%2F%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2005%20%2F%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -2376,8 +2376,8 @@
           "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2005%20%2F%2014&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2005%20%2F%2014&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2005%20%2F%2014&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2005%20%2F%2014&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -2392,8 +2392,8 @@
           "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2023%2F14&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2023%2F14&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2023%2F14&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2023%2F14&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -2408,8 +2408,8 @@
           "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2023%20%2F%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2023%20%2F%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2023%20%2F%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2023%20%2F%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -5083,8 +5083,8 @@
           "template": "CYZX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/text?preset=RWY%2008&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/voice?preset=RWY%2008&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/text?preset=RWY%2008&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/voice?preset=RWY%2008&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -5094,8 +5094,8 @@
           "template": "CYZX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/text?preset=RWY%2012&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/voice?preset=RWY%2012&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/text?preset=RWY%2012&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/voice?preset=RWY%2012&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -5105,8 +5105,8 @@
           "template": "CYZX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/text?preset=RWY%2026&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/voice?preset=RWY%2026&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/text?preset=RWY%2026&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/voice?preset=RWY%2026&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -5116,8 +5116,8 @@
           "template": "CYZX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/text?preset=RWY%2030&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/voice?preset=RWY%2030&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/text?preset=RWY%2030&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/voice?preset=RWY%2030&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         }
       ],
@@ -7697,8 +7697,8 @@
           "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2006&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2006&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2006&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2006&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -7708,8 +7708,8 @@
           "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2011&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2011&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2011&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2011&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -7723,8 +7723,8 @@
           "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2024&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2024&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2024&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2024&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -7734,8 +7734,8 @@
           "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2029&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2029&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2029&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2029&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -7745,8 +7745,8 @@
           "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2006%2F11&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2006%2F11&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2006%2F11&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2006%2F11&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -7756,8 +7756,8 @@
           "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2024%2F29&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2024%2F29&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2024%2F29&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2024%2F29&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -7771,8 +7771,8 @@
           "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2024D%20%2F%2029A&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2024D%20%2F%2029A&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2024D%20%2F%2029A&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2024D%20%2F%2029A&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -10392,8 +10392,8 @@
           "template": "CYFC ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/text?preset=RWY%2009&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/voice?preset=RWY%2009&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/text?preset=RWY%2009&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/voice?preset=RWY%2009&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -10407,8 +10407,8 @@
           "template": "CYFC ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/text?preset=RWY%2015&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/voice?preset=RWY%2015&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/text?preset=RWY%2015&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/voice?preset=RWY%2015&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -10418,8 +10418,8 @@
           "template": "CYFC ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/text?preset=RWY%2027&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/voice?preset=RWY%2027&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/text?preset=RWY%2027&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/voice?preset=RWY%2027&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -10429,8 +10429,8 @@
           "template": "CYFC ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/text?preset=RWY%2033&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/voice?preset=RWY%2033&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/text?preset=RWY%2033&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/voice?preset=RWY%2033&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -13050,8 +13050,8 @@
           "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2010&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2010&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2010&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2010&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -13065,8 +13065,8 @@
           "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2016&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2016&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2016&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2016&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -13077,8 +13077,8 @@
           "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2028&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2028&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2028&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2028&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -13088,8 +13088,8 @@
           "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2034&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2034&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2034&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2034&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -13100,8 +13100,8 @@
           "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2010%20CAT%20II&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2010%20CAT%20II&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2010%20CAT%20II&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2010%20CAT%20II&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -13116,8 +13116,8 @@
           "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2010%20CAT%20III&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2010%20CAT%20III&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2010%20CAT%20III&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2010%20CAT%20III&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -13132,8 +13132,8 @@
           "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2028%20CAT%20II&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2028%20CAT%20II&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2028%20CAT%20II&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2028%20CAT%20II&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -13148,8 +13148,8 @@
           "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2028%20CAT%20III&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2028%20CAT%20III&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2028%20CAT%20III&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2028%20CAT%20III&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -15798,8 +15798,8 @@
           "template": "CYQX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/text?preset=RWY%2003&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/voice?preset=RWY%2003&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/text?preset=RWY%2003&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/voice?preset=RWY%2003&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -15809,8 +15809,8 @@
           "template": "CYQX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/text?preset=RWY%2013&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/voice?preset=RWY%2013&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/text?preset=RWY%2013&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/voice?preset=RWY%2013&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -15820,8 +15820,8 @@
           "template": "CYQX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/text?preset=RWY%2021&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/voice?preset=RWY%2021&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/text?preset=RWY%2021&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/voice?preset=RWY%2021&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -15831,8 +15831,8 @@
           "template": "CYQX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/text?preset=RWY%2031&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/voice?preset=RWY%2031&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/text?preset=RWY%2031&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/voice?preset=RWY%2031&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         }
       ],
@@ -18442,8 +18442,8 @@
           "template": "CYYR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/text?preset=RWY%2008&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/voice?preset=RWY%2008&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/text?preset=RWY%2008&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/voice?preset=RWY%2008&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -18453,8 +18453,8 @@
           "template": "CYYR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/text?preset=RWY%2015&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/voice?preset=RWY%2015&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/text?preset=RWY%2015&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/voice?preset=RWY%2015&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -18464,8 +18464,8 @@
           "template": "CYYR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/text?preset=RWY%2026&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/voice?preset=RWY%2026&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/text?preset=RWY%2026&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/voice?preset=RWY%2026&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         },
         {
@@ -18475,8 +18475,8 @@
           "template": "CYYR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/text?preset=RWY%2033&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/voice?preset=RWY%2033&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/text?preset=RWY%2033&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/voice?preset=RWY%2033&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
           }
         }
       ],

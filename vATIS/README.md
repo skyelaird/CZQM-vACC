@@ -35,8 +35,11 @@ delete it in vATIS and import the standard profile.
 - **Wording comes from the server's copy of the 2027 profile**, not from the
   imported file; voice, speech rate and frequencies still come from the import.
   XPGUARD and the ATFM test line are switched off on the server.
-- **Typed free text is not sent** to the server by vATIS. For a one-off item,
-  switch to the local profile.
+- **Airport conditions and NOTAMs you select or type in vATIS are not sent** to
+  the server yet: it uses its own copy (so LAHSO and other ticked items don't
+  appear). The profile already asks for them (`$arptcond`, `$notams`); a vATIS
+  change adding those variables has been proposed. Until it ships, for a one-off
+  item switch to the local profile.
 - **If the server is unreachable** vATIS reports that it failed to build the
   ATIS: switch to the local profile.
 - `[brackets]` appear as `(parentheses)`.
