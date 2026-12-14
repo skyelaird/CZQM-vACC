@@ -2284,7 +2284,7 @@
           "ordinal": 1,
           "name": "RWY 05",
           "airportConditions": "APCH RNAV Z OR Y OR LOC RWY 05, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 05.",
-          "template": "CYHZ ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -2300,7 +2300,7 @@
           "ordinal": 2,
           "name": "RWY 14",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 14, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 14.",
-          "template": "CYHZ ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -2311,7 +2311,7 @@
           "name": "RWY 23",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 23, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 23.",
           "notams": "",
-          "template": "CYHZ ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -2327,7 +2327,7 @@
           "ordinal": 3,
           "name": "RWY 23 (CAT II)",
           "airportConditions": "APCH ILS CAT 2 RWY 23. LDG AND DEP RWY 23.",
-          "template": "CYHZ ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -2337,7 +2337,7 @@
           "ordinal": 5,
           "name": "RWY 32",
           "airportConditions": "APCH RNAV Z OR Y RWY 32, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 32.",
-          "template": "CYHZ ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -2348,7 +2348,7 @@
           "name": "RWY 05 / 32",
           "airportConditions": "APCH RNAV Z OR Y OR LOC RWY 05, RNAV Z OR Y RWY 32. INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 05 AND 32.",
           "notams": "",
-          "template": "CYHZ ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -2365,7 +2365,7 @@
           "name": "RWY 05 / 14",
           "airportConditions": "APCH RNAV Z OR Y OR LOC RWY 05, RNAV Z OR Y OR ILS RWY 14. INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 05 AND 14.",
           "notams": "",
-          "template": "CYHZ ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -2381,7 +2381,7 @@
           "ordinal": 8,
           "name": "RWY 23/14",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 23, RNAV Z OR Y OR ILS RWY 14. INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 23 AND 14.",
-          "template": "CYHZ ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -2397,7 +2397,7 @@
           "ordinal": 9,
           "name": "RWY 23 / 32",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 23, RNAV Z OR Y RWY 32. INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 23 AND 32.",
-          "template": "CYHZ ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -5022,7 +5022,7 @@
           "id": "dc0f0f41-32e5-4adc-b2f2-f66ba02ef4d6",
           "name": "RWY 08",
           "airportConditions": "APCH RNAV RWY 08. LDG AND DEP RWY 08.",
-          "template": "CYZX ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYZX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -5031,7 +5031,7 @@
           "id": "8f148dee-24c7-418c-90ec-bb59ff7360c2",
           "name": "RWY 12",
           "airportConditions": "APCH RNAV RWY 12. LDG AND DEP RWY 12.",
-          "template": "CYZX ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYZX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -5040,7 +5040,7 @@
           "id": "b3cc75c5-c308-415a-822b-803b8871c3a3",
           "name": "RWY 26",
           "airportConditions": "APCH RNAV OR ILS RWY 26, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 26.",
-          "template": "CYZX ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYZX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -5049,7 +5049,7 @@
           "id": "72eab585-6c8f-416e-989c-a93a8c777e35",
           "name": "RWY 30",
           "airportConditions": "APCH RNAV RWY 30. LDG AND DEP RWY 30.",
-          "template": "CYZX ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYZX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -7578,7 +7578,7 @@
           "id": "c47bd15c-32c4-4140-a947-9cb58bb78526",
           "name": "RWY 06",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 06, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 06.",
-          "template": "CYQM ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -7587,7 +7587,7 @@
           "id": "e540372b-bbd1-4ddc-a73b-3a5d0b85ebce",
           "name": "RWY 11",
           "airportConditions": "APCH RNAV Z OR Y RWY 11, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 11.",
-          "template": "CYQM ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -7602,7 +7602,7 @@
           "id": "1adb1ecc-24eb-429f-8ce1-ff8379ca31e8",
           "name": "RWY 24",
           "airportConditions": "APCH RNAV Z OR Y RWY 24, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 24.",
-          "template": "CYQM ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -7611,7 +7611,7 @@
           "id": "265e74e0-68ae-4953-bf63-61f62392f86d",
           "name": "RWY 29",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 29, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 29.",
-          "template": "CYQM ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -7620,7 +7620,7 @@
           "id": "ecc54dd6-6452-4ce0-bf34-db6fdea4d518",
           "name": "RWY 06/11",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 06, RNAV Z OR Y RWY 11. INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 06 AND 11.",
-          "template": "CYQM ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -7629,7 +7629,7 @@
           "id": "a0bc2949-ffe9-4c56-ad35-aa3c014e0d88",
           "name": "RWY 24/29",
           "airportConditions": "APCH RNAV Z OR Y RWY 24, AND RNAV Z OR Y OR ILS RWY 29. INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 24 AND 29.",
-          "template": "CYQM ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -7644,7 +7644,7 @@
           "id": "3d179d3b-e78c-4abc-9c62-8ec2fc650d20",
           "name": "RWY 24D / 29A",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 29. DEP 24. LAHSO OPERATIONS IN EFFECT - LAND 29 HOLD SHORT 24. INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 24 AND 29.",
-          "template": "CYQM ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -10215,7 +10215,7 @@
           "id": "2be70fd9-d6a5-42cc-a638-49611b248046",
           "name": "RWY 09",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 09, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 09.",
-          "template": "CYFC ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYFC ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -10230,7 +10230,7 @@
           "id": "0bb05ce0-de78-47ad-b40a-b952b0946be8",
           "name": "RWY 15",
           "airportConditions": "APCH RNAV Z OR Y RWY 15, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 15.",
-          "template": "CYFC ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYFC ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10239,7 +10239,7 @@
           "id": "5d0919d3-138f-41ef-b01e-781e41499fad",
           "name": "RWY 27",
           "airportConditions": "APCH RNAV Z OR Y RWY 27, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 27.",
-          "template": "CYFC ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYFC ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10248,7 +10248,7 @@
           "id": "aea0969b-a1e4-4c53-a4a4-13fedd3877db",
           "name": "RWY 33",
           "airportConditions": "APCH RNAV Y RWY 33. LDG AND DEP RWY 33.",
-          "template": "CYFC ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYFC ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -12819,7 +12819,7 @@
           "name": "RWY 10",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 10, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 10.",
           "notams": "",
-          "template": "CYYT ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -12834,7 +12834,7 @@
           "id": "569887ce-4c46-4e1e-95a4-1ccff14eb58c",
           "name": "RWY 16",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 16, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 16.",
-          "template": "CYYT ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -12844,7 +12844,7 @@
           "name": "RWY 28",
           "airportConditions": "APCH RNAV Z OR ILS RWY 28, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 28.",
           "notams": "",
-          "template": "CYYT ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -12853,7 +12853,7 @@
           "id": "a62904ad-5a90-43f7-b9ab-3c09c31c78af",
           "name": "RWY 34",
           "airportConditions": "APCH RNAV Z OR Y RWY 34, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 34.",
-          "template": "CYYT ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -12863,7 +12863,7 @@
           "name": "RWY 10 CAT II",
           "airportConditions": "APCH ILS CAT 2 RWY 10. LDG AND DEP RWY 10.",
           "notams": "",
-          "template": "CYYT ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -12879,7 +12879,7 @@
           "name": "RWY 10 CAT III",
           "airportConditions": "APCH ILS CAT 3 RWY 10. LDG AND DEP RWY 10.",
           "notams": "",
-          "template": "CYYT ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -12895,7 +12895,7 @@
           "name": "RWY 28 CAT II",
           "airportConditions": "APCH ILS CAT 2 RWY 28. LDG AND DEP RWY 28.",
           "notams": "",
-          "template": "CYYT ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -12911,7 +12911,7 @@
           "name": "RWY 28 CAT III",
           "airportConditions": "APCH ILS CAT 3 RWY 28. LDG AND DEP RWY 28.",
           "notams": "",
-          "template": "CYYT ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -15511,7 +15511,7 @@
           "id": "a74c60b0-1985-43af-97af-3947e4b4b537",
           "name": "RWY 03",
           "airportConditions": "APCH RNAV OR ILS RWY 03, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 03.",
-          "template": "CYQX ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -15520,7 +15520,7 @@
           "id": "6c9e254d-f329-4fb8-a0a9-55468697156d",
           "name": "RWY 13",
           "airportConditions": "APCH RNAV OR ILS RWY 13, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 13.",
-          "template": "CYQX ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -15529,7 +15529,7 @@
           "id": "0d126102-be1a-4b48-abb5-7d331374984d",
           "name": "RWY 21",
           "airportConditions": "APCH RNAV RWY 21, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 21.",
-          "template": "CYQX ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -15538,7 +15538,7 @@
           "id": "c425e754-3940-40ca-8c95-b1c172f44f8e",
           "name": "RWY 31",
           "airportConditions": "APCH RNAV RWY 31. LDG AND DEP RWY 31.",
-          "template": "CYQX ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -18097,7 +18097,7 @@
           "id": "443ec7cf-d309-4064-a953-e582c865224e",
           "name": "RWY 08",
           "airportConditions": "APCH RNAV OR ILS RWY 08, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 08.",
-          "template": "CYYR ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -18106,7 +18106,7 @@
           "id": "67ad8736-3cc2-4986-be99-ae675b7e38d8",
           "name": "RWY 15",
           "airportConditions": "APCH RNAV RWY 15. LDG AND DEP RWY 15.",
-          "template": "CYYR ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -18115,7 +18115,7 @@
           "id": "42ef98f6-5e46-4c42-b92c-2631698d73fc",
           "name": "RWY 26",
           "airportConditions": "APCH RNAV RWY 26. LDG AND DEP RWY 26.",
-          "template": "CYYR ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
@@ -18124,7 +18124,7 @@
           "id": "72cd5222-a779-439b-93f8-530d5185db6d",
           "name": "RWY 33",
           "airportConditions": "APCH RNAV RWY 33. LDG AND DEP RWY 33.",
-          "template": "CYYR ARR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false
           }
