@@ -2,7 +2,7 @@
   "name": "Moncton FIR 2027",
   "id": "991b99b5-81f0-45c8-bb88-704e155a43fd",
   "updateUrl": "https://raw.githubusercontent.com/skyelaird/CZQM-vACC/main/vATIS/vATIS_Profile_-_Moncton_FIR_2027.json",
-  "updateSerial": 2026121401,
+  "updateSerial": 2026121402,
   "stations": [
     {
       "id": "29050d91-3e64-4ef9-88ef-efc22e254940",
@@ -2688,7 +2688,7 @@
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6])",
           "text": "$0",
-          "voice": "RSC $runway($1) $2. $3. $4."
+          "voice": "RSC $runway($1). $2. $3. $4."
         },
         {
           "pattern": "CY([ADR])([0-9]+)",
@@ -2699,6 +2699,61 @@
           "pattern": "VALID ([A-Za-z]{3}) ([0-9]{1,2}) ([0-9]{4}) - ([A-Za-z]{3}) ([0-9]{1,2}) ([0-9]{4})",
           "text": "$0",
           "voice": "VALID $1 $2 at $3 until $4 $5 at $6."
+        },
+        {
+          "pattern": "(?<=VALID |until )JAN\\b",
+          "text": "$0",
+          "voice": "JANUARY"
+        },
+        {
+          "pattern": "(?<=VALID |until )FEB\\b",
+          "text": "$0",
+          "voice": "FEBRUARY"
+        },
+        {
+          "pattern": "(?<=VALID |until )MAR\\b",
+          "text": "$0",
+          "voice": "MARCH"
+        },
+        {
+          "pattern": "(?<=VALID |until )APR\\b",
+          "text": "$0",
+          "voice": "APRIL"
+        },
+        {
+          "pattern": "(?<=VALID |until )JUN\\b",
+          "text": "$0",
+          "voice": "JUNE"
+        },
+        {
+          "pattern": "(?<=VALID |until )JUL\\b",
+          "text": "$0",
+          "voice": "JULY"
+        },
+        {
+          "pattern": "(?<=VALID |until )AUG\\b",
+          "text": "$0",
+          "voice": "AUGUST"
+        },
+        {
+          "pattern": "(?<=VALID |until )SEP\\b",
+          "text": "$0",
+          "voice": "SEPTEMBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )OCT\\b",
+          "text": "$0",
+          "voice": "OCTOBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )NOV\\b",
+          "text": "$0",
+          "voice": "NOVEMBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )DEC\\b",
+          "text": "$0",
+          "voice": "DECEMBER"
         }
       ],
       "airportConditionDefinitions": [
@@ -5292,7 +5347,7 @@
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6])",
           "text": "$0",
-          "voice": "RSC $runway($1) $2. $3. $4."
+          "voice": "RSC $runway($1). $2. $3. $4."
         },
         {
           "pattern": "CY([ADR])([0-9]+)",
@@ -5303,6 +5358,61 @@
           "pattern": "VALID ([A-Za-z]{3}) ([0-9]{1,2}) ([0-9]{4}) - ([A-Za-z]{3}) ([0-9]{1,2}) ([0-9]{4})",
           "text": "$0",
           "voice": "VALID $1 $2 at $3 until $4 $5 at $6."
+        },
+        {
+          "pattern": "(?<=VALID |until )JAN\\b",
+          "text": "$0",
+          "voice": "JANUARY"
+        },
+        {
+          "pattern": "(?<=VALID |until )FEB\\b",
+          "text": "$0",
+          "voice": "FEBRUARY"
+        },
+        {
+          "pattern": "(?<=VALID |until )MAR\\b",
+          "text": "$0",
+          "voice": "MARCH"
+        },
+        {
+          "pattern": "(?<=VALID |until )APR\\b",
+          "text": "$0",
+          "voice": "APRIL"
+        },
+        {
+          "pattern": "(?<=VALID |until )JUN\\b",
+          "text": "$0",
+          "voice": "JUNE"
+        },
+        {
+          "pattern": "(?<=VALID |until )JUL\\b",
+          "text": "$0",
+          "voice": "JULY"
+        },
+        {
+          "pattern": "(?<=VALID |until )AUG\\b",
+          "text": "$0",
+          "voice": "AUGUST"
+        },
+        {
+          "pattern": "(?<=VALID |until )SEP\\b",
+          "text": "$0",
+          "voice": "SEPTEMBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )OCT\\b",
+          "text": "$0",
+          "voice": "OCTOBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )NOV\\b",
+          "text": "$0",
+          "voice": "NOVEMBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )DEC\\b",
+          "text": "$0",
+          "voice": "DECEMBER"
         }
       ],
       "airportConditionDefinitions": [],
@@ -7926,7 +8036,7 @@
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6])",
           "text": "$0",
-          "voice": "RSC $runway($1) $2. $3. $4."
+          "voice": "RSC $runway($1). $2. $3. $4."
         },
         {
           "pattern": "CY([ADR])([0-9]+)",
@@ -7937,6 +8047,61 @@
           "pattern": "VALID ([A-Za-z]{3}) ([0-9]{1,2}) ([0-9]{4}) - ([A-Za-z]{3}) ([0-9]{1,2}) ([0-9]{4})",
           "text": "$0",
           "voice": "VALID $1 $2 at $3 until $4 $5 at $6."
+        },
+        {
+          "pattern": "(?<=VALID |until )JAN\\b",
+          "text": "$0",
+          "voice": "JANUARY"
+        },
+        {
+          "pattern": "(?<=VALID |until )FEB\\b",
+          "text": "$0",
+          "voice": "FEBRUARY"
+        },
+        {
+          "pattern": "(?<=VALID |until )MAR\\b",
+          "text": "$0",
+          "voice": "MARCH"
+        },
+        {
+          "pattern": "(?<=VALID |until )APR\\b",
+          "text": "$0",
+          "voice": "APRIL"
+        },
+        {
+          "pattern": "(?<=VALID |until )JUN\\b",
+          "text": "$0",
+          "voice": "JUNE"
+        },
+        {
+          "pattern": "(?<=VALID |until )JUL\\b",
+          "text": "$0",
+          "voice": "JULY"
+        },
+        {
+          "pattern": "(?<=VALID |until )AUG\\b",
+          "text": "$0",
+          "voice": "AUGUST"
+        },
+        {
+          "pattern": "(?<=VALID |until )SEP\\b",
+          "text": "$0",
+          "voice": "SEPTEMBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )OCT\\b",
+          "text": "$0",
+          "voice": "OCTOBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )NOV\\b",
+          "text": "$0",
+          "voice": "NOVEMBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )DEC\\b",
+          "text": "$0",
+          "voice": "DECEMBER"
         }
       ],
       "airportConditionDefinitions": [
@@ -10544,7 +10709,7 @@
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6])",
           "text": "$0",
-          "voice": "RSC $runway($1) $2. $3. $4."
+          "voice": "RSC $runway($1). $2. $3. $4."
         },
         {
           "pattern": "CY([ADR])([0-9]+)",
@@ -10555,6 +10720,61 @@
           "pattern": "VALID ([A-Za-z]{3}) ([0-9]{1,2}) ([0-9]{4}) - ([A-Za-z]{3}) ([0-9]{1,2}) ([0-9]{4})",
           "text": "$0",
           "voice": "VALID $1 $2 at $3 until $4 $5 at $6."
+        },
+        {
+          "pattern": "(?<=VALID |until )JAN\\b",
+          "text": "$0",
+          "voice": "JANUARY"
+        },
+        {
+          "pattern": "(?<=VALID |until )FEB\\b",
+          "text": "$0",
+          "voice": "FEBRUARY"
+        },
+        {
+          "pattern": "(?<=VALID |until )MAR\\b",
+          "text": "$0",
+          "voice": "MARCH"
+        },
+        {
+          "pattern": "(?<=VALID |until )APR\\b",
+          "text": "$0",
+          "voice": "APRIL"
+        },
+        {
+          "pattern": "(?<=VALID |until )JUN\\b",
+          "text": "$0",
+          "voice": "JUNE"
+        },
+        {
+          "pattern": "(?<=VALID |until )JUL\\b",
+          "text": "$0",
+          "voice": "JULY"
+        },
+        {
+          "pattern": "(?<=VALID |until )AUG\\b",
+          "text": "$0",
+          "voice": "AUGUST"
+        },
+        {
+          "pattern": "(?<=VALID |until )SEP\\b",
+          "text": "$0",
+          "voice": "SEPTEMBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )OCT\\b",
+          "text": "$0",
+          "voice": "OCTOBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )NOV\\b",
+          "text": "$0",
+          "voice": "NOVEMBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )DEC\\b",
+          "text": "$0",
+          "voice": "DECEMBER"
         }
       ],
       "airportConditionDefinitions": [],
@@ -13213,7 +13433,7 @@
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6])",
           "text": "$0",
-          "voice": "RSC $runway($1) $2. $3. $4."
+          "voice": "RSC $runway($1). $2. $3. $4."
         },
         {
           "pattern": "CY([ADR])([0-9]+)",
@@ -13224,6 +13444,61 @@
           "pattern": "VALID ([A-Za-z]{3}) ([0-9]{1,2}) ([0-9]{4}) - ([A-Za-z]{3}) ([0-9]{1,2}) ([0-9]{4})",
           "text": "$0",
           "voice": "VALID $1 $2 at $3 until $4 $5 at $6."
+        },
+        {
+          "pattern": "(?<=VALID |until )JAN\\b",
+          "text": "$0",
+          "voice": "JANUARY"
+        },
+        {
+          "pattern": "(?<=VALID |until )FEB\\b",
+          "text": "$0",
+          "voice": "FEBRUARY"
+        },
+        {
+          "pattern": "(?<=VALID |until )MAR\\b",
+          "text": "$0",
+          "voice": "MARCH"
+        },
+        {
+          "pattern": "(?<=VALID |until )APR\\b",
+          "text": "$0",
+          "voice": "APRIL"
+        },
+        {
+          "pattern": "(?<=VALID |until )JUN\\b",
+          "text": "$0",
+          "voice": "JUNE"
+        },
+        {
+          "pattern": "(?<=VALID |until )JUL\\b",
+          "text": "$0",
+          "voice": "JULY"
+        },
+        {
+          "pattern": "(?<=VALID |until )AUG\\b",
+          "text": "$0",
+          "voice": "AUGUST"
+        },
+        {
+          "pattern": "(?<=VALID |until )SEP\\b",
+          "text": "$0",
+          "voice": "SEPTEMBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )OCT\\b",
+          "text": "$0",
+          "voice": "OCTOBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )NOV\\b",
+          "text": "$0",
+          "voice": "NOVEMBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )DEC\\b",
+          "text": "$0",
+          "voice": "DECEMBER"
         }
       ],
       "airportConditionDefinitions": [
@@ -15837,7 +16112,7 @@
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6])",
           "text": "$0",
-          "voice": "RSC $runway($1) $2. $3. $4."
+          "voice": "RSC $runway($1). $2. $3. $4."
         },
         {
           "pattern": "CY([ADR])([0-9]+)",
@@ -15848,6 +16123,61 @@
           "pattern": "VALID ([A-Za-z]{3}) ([0-9]{1,2}) ([0-9]{4}) - ([A-Za-z]{3}) ([0-9]{1,2}) ([0-9]{4})",
           "text": "$0",
           "voice": "VALID $1 $2 at $3 until $4 $5 at $6."
+        },
+        {
+          "pattern": "(?<=VALID |until )JAN\\b",
+          "text": "$0",
+          "voice": "JANUARY"
+        },
+        {
+          "pattern": "(?<=VALID |until )FEB\\b",
+          "text": "$0",
+          "voice": "FEBRUARY"
+        },
+        {
+          "pattern": "(?<=VALID |until )MAR\\b",
+          "text": "$0",
+          "voice": "MARCH"
+        },
+        {
+          "pattern": "(?<=VALID |until )APR\\b",
+          "text": "$0",
+          "voice": "APRIL"
+        },
+        {
+          "pattern": "(?<=VALID |until )JUN\\b",
+          "text": "$0",
+          "voice": "JUNE"
+        },
+        {
+          "pattern": "(?<=VALID |until )JUL\\b",
+          "text": "$0",
+          "voice": "JULY"
+        },
+        {
+          "pattern": "(?<=VALID |until )AUG\\b",
+          "text": "$0",
+          "voice": "AUGUST"
+        },
+        {
+          "pattern": "(?<=VALID |until )SEP\\b",
+          "text": "$0",
+          "voice": "SEPTEMBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )OCT\\b",
+          "text": "$0",
+          "voice": "OCTOBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )NOV\\b",
+          "text": "$0",
+          "voice": "NOVEMBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )DEC\\b",
+          "text": "$0",
+          "voice": "DECEMBER"
         }
       ],
       "airportConditionDefinitions": [],
@@ -18436,7 +18766,7 @@
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6])",
           "text": "$0",
-          "voice": "RSC $runway($1) $2. $3. $4."
+          "voice": "RSC $runway($1). $2. $3. $4."
         },
         {
           "pattern": "CY([ADR])([0-9]+)",
@@ -18447,6 +18777,61 @@
           "pattern": "VALID ([A-Za-z]{3}) ([0-9]{1,2}) ([0-9]{4}) - ([A-Za-z]{3}) ([0-9]{1,2}) ([0-9]{4})",
           "text": "$0",
           "voice": "VALID $1 $2 at $3 until $4 $5 at $6."
+        },
+        {
+          "pattern": "(?<=VALID |until )JAN\\b",
+          "text": "$0",
+          "voice": "JANUARY"
+        },
+        {
+          "pattern": "(?<=VALID |until )FEB\\b",
+          "text": "$0",
+          "voice": "FEBRUARY"
+        },
+        {
+          "pattern": "(?<=VALID |until )MAR\\b",
+          "text": "$0",
+          "voice": "MARCH"
+        },
+        {
+          "pattern": "(?<=VALID |until )APR\\b",
+          "text": "$0",
+          "voice": "APRIL"
+        },
+        {
+          "pattern": "(?<=VALID |until )JUN\\b",
+          "text": "$0",
+          "voice": "JUNE"
+        },
+        {
+          "pattern": "(?<=VALID |until )JUL\\b",
+          "text": "$0",
+          "voice": "JULY"
+        },
+        {
+          "pattern": "(?<=VALID |until )AUG\\b",
+          "text": "$0",
+          "voice": "AUGUST"
+        },
+        {
+          "pattern": "(?<=VALID |until )SEP\\b",
+          "text": "$0",
+          "voice": "SEPTEMBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )OCT\\b",
+          "text": "$0",
+          "voice": "OCTOBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )NOV\\b",
+          "text": "$0",
+          "voice": "NOVEMBER"
+        },
+        {
+          "pattern": "(?<=VALID |until )DEC\\b",
+          "text": "$0",
+          "voice": "DECEMBER"
         }
       ],
       "airportConditionDefinitions": [
