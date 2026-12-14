@@ -21,7 +21,7 @@
           ],
           "template": {
             "text": "{time}Z",
-            "voice": ", {time} ZULU {special}"
+            "voice": ", WEATHER AT {time} ZULU {special}"
           }
         },
         "surfaceWind": {
@@ -2429,11 +2429,6 @@
           "voice": "HALIFAX"
         },
         {
-          "variableName": "",
-          "text": "\u00a0",
-          "voice": " WEATHER AT "
-        },
-        {
           "variableName": "ATIS",
           "text": "ATIS",
           "voice": "INFORMATION"
@@ -2821,7 +2816,7 @@
           ],
           "template": {
             "text": "{time}Z",
-            "voice": ", {time} ZULU {special}"
+            "voice": ", WEATHER AT {time} ZULU {special}"
           }
         },
         "surfaceWind": {
@@ -5138,11 +5133,6 @@
           "voice": "GREENWOOD"
         },
         {
-          "variableName": "",
-          "text": "\u00a0",
-          "voice": " WEATHER AT "
-        },
-        {
           "variableName": "ATIS",
           "text": "ATIS",
           "voice": "INFORMATION"
@@ -5440,7 +5430,7 @@
           ],
           "template": {
             "text": "{time}Z",
-            "voice": ", {time} ZULU {special}"
+            "voice": ", WEATHER AT {time} ZULU {special}"
           }
         },
         "surfaceWind": {
@@ -7802,11 +7792,6 @@
           "voice": "MONCTON"
         },
         {
-          "variableName": "",
-          "text": "\u00a0",
-          "voice": " WEATHER AT "
-        },
-        {
           "variableName": "ATIS",
           "text": "ATIS",
           "voice": "INFORMATION"
@@ -8140,7 +8125,7 @@
           ],
           "template": {
             "text": "{time}Z",
-            "voice": ", {time} ZULU {special}"
+            "voice": ", WEATHER AT {time} ZULU {special}"
           }
         },
         "surfaceWind": {
@@ -10470,11 +10455,6 @@
           "voice": "MONCTON"
         },
         {
-          "variableName": "",
-          "text": "\u00a0",
-          "voice": " WEATHER AT "
-        },
-        {
           "variableName": "ATIS",
           "text": "ATIS",
           "voice": "INFORMATION"
@@ -10802,7 +10782,7 @@
           ],
           "template": {
             "text": "{time}Z",
-            "voice": ", {time} ZULU {special}"
+            "voice": ", WEATHER AT {time} ZULU {special}"
           }
         },
         "surfaceWind": {
@@ -13194,11 +13174,6 @@
           "voice": "GANDER"
         },
         {
-          "variableName": "",
-          "text": "\u00a0",
-          "voice": " WEATHER AT "
-        },
-        {
           "variableName": "ATIS",
           "text": "ATIS",
           "voice": "INFORMATION"
@@ -13556,7 +13531,7 @@
           ],
           "template": {
             "text": "{time}Z",
-            "voice": ", {time} ZULU {special}"
+            "voice": ", WEATHER AT {time} ZULU {special}"
           }
         },
         "surfaceWind": {
@@ -15873,11 +15848,6 @@
           "voice": "GANDER"
         },
         {
-          "variableName": "",
-          "text": "\u00a0",
-          "voice": " WEATHER AT "
-        },
-        {
           "variableName": "ATIS",
           "text": "ATIS",
           "voice": "INFORMATION"
@@ -16205,7 +16175,7 @@
           ],
           "template": {
             "text": "{time}Z",
-            "voice": ", {time} ZULU {special}"
+            "voice": ", WEATHER AT {time} ZULU {special}"
           }
         },
         "surfaceWind": {
@@ -18520,11 +18490,6 @@
           "variableName": "CYYR",
           "text": "CYYR",
           "voice": "GOOSE BAY"
-        },
-        {
-          "variableName": "",
-          "text": "\u00a0",
-          "voice": " WEATHER AT "
         },
         {
           "variableName": "ATIS",
