@@ -2,7 +2,7 @@
   "name": "Moncton FIR 2027 local",
   "id": "b39b5546-73b7-49ee-a421-39a17642779a",
   "updateUrl": "https://raw.githubusercontent.com/skyelaird/CZQM-vACC/main/vATIS/vATIS_Profile_-_Moncton_FIR_2027_local.json",
-  "updateSerial": 2026121402,
+  "updateSerial": 2026121403,
   "stations": [
     {
       "id": "59672a4e-6d2c-49d2-a8d6-1d1d845c0fd9",
@@ -21,7 +21,7 @@
           ],
           "template": {
             "text": "{time}Z",
-            "voice": "{time} ZULU {special}"
+            "voice": ", WEATHER AT {time} ZULU {special}"
           }
         },
         "surfaceWind": {
@@ -2423,11 +2423,6 @@
           "voice": "HALIFAX"
         },
         {
-          "variableName": "",
-          "text": "\u00a0",
-          "voice": " WEATHER AT "
-        },
-        {
           "variableName": "ATIS",
           "text": "ATIS",
           "voice": "INFORMATION"
@@ -2815,7 +2810,7 @@
           ],
           "template": {
             "text": "{time}Z",
-            "voice": "{time} ZULU {special}"
+            "voice": ", WEATHER AT {time} ZULU {special}"
           }
         },
         "surfaceWind": {
@@ -5124,11 +5119,6 @@
           "voice": "GREENWOOD"
         },
         {
-          "variableName": "",
-          "text": "\u00a0",
-          "voice": " WEATHER AT "
-        },
-        {
           "variableName": "ATIS",
           "text": "ATIS",
           "voice": "INFORMATION"
@@ -5426,7 +5416,7 @@
           ],
           "template": {
             "text": "{time}Z",
-            "voice": "{time} ZULU {special}"
+            "voice": ", WEATHER AT {time} ZULU {special}"
           }
         },
         "surfaceWind": {
@@ -7780,11 +7770,6 @@
           "voice": "MONCTON"
         },
         {
-          "variableName": "",
-          "text": "\u00a0",
-          "voice": " WEATHER AT "
-        },
-        {
           "variableName": "ATIS",
           "text": "ATIS",
           "voice": "INFORMATION"
@@ -8118,7 +8103,7 @@
           ],
           "template": {
             "text": "{time}Z",
-            "voice": "{time} ZULU {special}"
+            "voice": ", WEATHER AT {time} ZULU {special}"
           }
         },
         "surfaceWind": {
@@ -10444,11 +10429,6 @@
           "voice": "MONCTON"
         },
         {
-          "variableName": "",
-          "text": "\u00a0",
-          "voice": " WEATHER AT "
-        },
-        {
           "variableName": "ATIS",
           "text": "ATIS",
           "voice": "INFORMATION"
@@ -10776,7 +10756,7 @@
           ],
           "template": {
             "text": "{time}Z",
-            "voice": "{time} ZULU {special}"
+            "voice": ", WEATHER AT {time} ZULU {special}"
           }
         },
         "surfaceWind": {
@@ -13162,11 +13142,6 @@
           "voice": "GANDER"
         },
         {
-          "variableName": "",
-          "text": "\u00a0",
-          "voice": " WEATHER AT "
-        },
-        {
           "variableName": "ATIS",
           "text": "ATIS",
           "voice": "INFORMATION"
@@ -13524,7 +13499,7 @@
           ],
           "template": {
             "text": "{time}Z",
-            "voice": "{time} ZULU {special}"
+            "voice": ", WEATHER AT {time} ZULU {special}"
           }
         },
         "surfaceWind": {
@@ -15833,11 +15808,6 @@
           "voice": "GANDER"
         },
         {
-          "variableName": "",
-          "text": "\u00a0",
-          "voice": " WEATHER AT "
-        },
-        {
           "variableName": "ATIS",
           "text": "ATIS",
           "voice": "INFORMATION"
@@ -16165,7 +16135,7 @@
           ],
           "template": {
             "text": "{time}Z",
-            "voice": "{time} ZULU {special}"
+            "voice": ", WEATHER AT {time} ZULU {special}"
           }
         },
         "surfaceWind": {
@@ -18472,11 +18442,6 @@
           "variableName": "CYYR",
           "text": "CYYR",
           "voice": "GOOSE BAY"
-        },
-        {
-          "variableName": "",
-          "text": "\u00a0",
-          "voice": " WEATHER AT "
         },
         {
           "variableName": "ATIS",
