@@ -1,0 +1,56 @@
+name: Publish vATIS profiles
+
+# Publishes the Moncton FIR vATIS profiles as downloadable release files
+# whenever they change on main.
+#   - "vatis-latest" always holds the current files, so these links never change:
+#       https://github.com/skyelaird/CZQM-vACC/releases/download/vatis-latest/vATIS_Profile_-_Moncton_FIR_2027.json
+#       https://github.com/skyelaird/CZQM-vACC/releases/download/vatis-latest/vATIS_Profile_-_Moncton_FIR_2027_local.json
+#   - a dated release (vatis-YYYY.MM.DD-<sha>) keeps each version.
+# Neither is marked "Latest", so the TopSky release links are unaffected.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'vATIS/*.json'
+      - '.github/workflows/vatis-release.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: vatis-release
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the profiles are valid JSON
+        run: |
+          for f in vATIS/vATIS_Profile_-_Moncton_FIR_2027.json vATIS/vATIS_Profile_-_Moncton_FIR_2027_local.json; do
+            python3 -m json.tool "$f" > /dev/null && echo "ok $f"
+          done
+
+      - name: Publish releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          FILES="vATIS/vATIS_Profile_-_Moncton_FIR_2027.json vATIS/vATIS_Profile_-_Moncton_FIR_2027_local.json"
+          DAY=$(date -u +%Y-%m-%d)
+          VER="vatis-$(date -u +%Y.%m.%d)-${GITHUB_SHA::7}"
+          NOTES="Download and import in vATIS (Profiles → Import).
+
+          - **vATIS_Profile_-_Moncton_FIR_2027.json** — standard profile. The ATIS is built by the CZQM ATIS server (live RSC for the runways in use).
+          - **vATIS_Profile_-_Moncton_FIR_2027_local.json** — fallback, built by vATIS on your PC (server unreachable, or typed free text).
+
+          Stations: CYHZ, CYQM, CYFC, CYZX (CZQM); CYYT, CYQX, CYYR (CZQX). Details: [vATIS/README.md](https://github.com/skyelaird/CZQM-vACC/tree/main/vATIS).
+
+          Source commit: ${GITHUB_SHA::7}."
+          gh release create "$VER" $FILES --title "vATIS profiles ${DAY} (${GITHUB_SHA::7})" \
+            --notes "$NOTES" --target "$GITHUB_SHA" --latest=false
+          gh release delete vatis-latest --yes --cleanup-tag 2>/dev/null || true
+          gh release create vatis-latest $FILES --title "vATIS profiles — Moncton FIR 2027 (current)" \
+            --notes "$NOTES" --target "$GITHUB_SHA" --latest=false

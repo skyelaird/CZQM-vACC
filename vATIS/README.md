@@ -2,6 +2,14 @@
 
 Import in vATIS with **Profiles → Import**. Both can be installed side by side.
 
+**Download** (always the current files):
+- Standard: <https://github.com/skyelaird/CZQM-vACC/releases/download/vatis-latest/vATIS_Profile_-_Moncton_FIR_2027.json>
+- Local fallback: <https://github.com/skyelaird/CZQM-vACC/releases/download/vatis-latest/vATIS_Profile_-_Moncton_FIR_2027_local.json>
+
+These are republished automatically whenever the profiles change on `main`
+(`.github/workflows/vatis-release.yml`); each version is also kept as a dated
+`vatis-…` release.
+
 | File | ATIS built by | Use |
 |---|---|---|
 | `vATIS_Profile_-_Moncton_FIR_2027.json` | the CZQM ATIS server (vATIS external generator) | **Standard profile.** Live RSC for the runways in use, PDC lines only when the issuing unit is online |
