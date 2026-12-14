@@ -2,7 +2,7 @@
   "name": "Moncton FIR 2027",
   "id": "991b99b5-81f0-45c8-bb88-704e155a43fd",
   "updateUrl": "https://raw.githubusercontent.com/skyelaird/CZQM-vACC/main/vATIS/vATIS_Profile_-_Moncton_FIR_2027.json",
-  "updateSerial": 2026121404,
+  "updateSerial": 2026121405,
   "stations": [
     {
       "id": "29050d91-3e64-4ef9-88ef-efc22e254940",
@@ -2625,6 +2625,21 @@
         }
       ],
       "patterns": [
+        {
+          "pattern": "DATALINK PDC/DCL AVAIL FRM CZQM",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE BY DATALINK AVAILABLE FROM MONCTON CENTRE"
+        },
+        {
+          "pattern": "DATALINK PDC/DCL AVAIL FRM CYHZ",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE BY DATALINK AVAILABLE FROM HALIFAX TOWER"
+        },
+        {
+          "pattern": "NO OPS DUE RVR < 600",
+          "text": "$0",
+          "voice": "NO OPERATIONS DUE RVR LESS THAN {600}."
+        },
         {
           "pattern": "\\b1/8IN\\b",
           "text": "$0",
@@ -7963,6 +7978,11 @@
         }
       ],
       "patterns": [
+        {
+          "pattern": "DCL / PDC AVAIL FROM CZQM",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE BY DATALINK AVAILABLE FROM MONCTON CENTRE"
+        },
         {
           "pattern": "\\b1/8IN\\b",
           "text": "$0",
@@ -13351,6 +13371,16 @@
       ],
       "patterns": [
         {
+          "pattern": "DATALINK PDC AVAIL FRM CZQM",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE BY DATALINK AVAILABLE FROM MONCTON CENTRE"
+        },
+        {
+          "pattern": "DATALINK PDC AVAIL FRM CZQX",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE BY DATALINK AVAILABLE FROM GANDER CENTRE"
+        },
+        {
           "pattern": "\\b1/8IN\\b",
           "text": "$0",
           "voice": "ONE EIGHTH INCH"
@@ -18673,6 +18703,11 @@
         }
       ],
       "patterns": [
+        {
+          "pattern": "PDC/DCL AVAIL FRM CZQM",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE BY DATALINK AVAILABLE FROM MONCTON CENTRE"
+        },
         {
           "pattern": "\\b1/8IN\\b",
           "text": "$0",
