@@ -1,12 +1,11 @@
 # vATIS profiles — Moncton FIR (CZQM/CZQX)
 
-Import in vATIS with **Profiles → Import**. Both can be installed side by side.
+Import in vATIS with **Profiles → Import**.
 
 **Download** (always the current files):
 - Standard: <https://github.com/skyelaird/CZQM-vACC/releases/download/vatis-latest/vATIS_Profile_-_Moncton_FIR_2027.json>
-- Local fallback: <https://github.com/skyelaird/CZQM-vACC/releases/download/vatis-latest/vATIS_Profile_-_Moncton_FIR_2027_local.json>
 
-**Updates are automatic.** Both profiles carry an update address and a serial
+**Updates are automatic.** The profile carries an update address and a serial
 (vATIS: General tab, "Profile Serial"). Each time vATIS starts it checks the
 address and replaces the profile when a higher serial is published, keeping
 your voice pack and any name you gave the profile. Copies imported before
@@ -16,36 +15,39 @@ The download links are republished automatically whenever the profiles change on
 (`.github/workflows/vatis-release.yml`); each version is also kept as a dated
 `vatis-…` release.
 
-| File | ATIS built by | Use |
-|---|---|---|
-| `vATIS_Profile_-_Moncton_FIR_2027.json` | the CZQM ATIS server (vATIS external generator) | **Standard profile.** Live RSC for the runways in use, PDC lines only when the issuing unit is online |
-| `vATIS_Profile_-_Moncton_FIR_2027_local.json` | vATIS on the controller's PC | Fallback when the server is unreachable, or for typed free text |
-
 Stations: CYHZ, CYQM, CYFC, CYZX (CZQM); CYYT, CYQX, CYYR (CZQX). Voice UK Female, 120 WPM.
 
-The standard profile keeps the ID of the earlier 2027 profile, so importing it
-replaces that one. `vATIS_Profile_-_Moncton_FIR_2027_beta.json` is superseded
-and kept only so existing links work: if you imported "Moncton FIR 2027 beta",
-delete it in vATIS and import the standard profile.
+**The standard profile is built by vATIS on your PC** (since serial 2026121406):
+what you see in the vATIS window is what is transmitted, ticked airport
+conditions and typed text work as normal.
 
-## Server-built profile: what is different
+`vATIS_Profile_-_Moncton_FIR_2027_local.json` is now the same profile and is
+kept only for existing installs. `vATIS_Profile_-_Moncton_FIR_2027_beta.json`
+is superseded and kept only so existing links work: delete "Moncton FIR 2027
+beta" in vATIS if you have it.
 
-- **RSC** from NAV CANADA NOTAMs is added to the NOTAMs part for the preset's
-  runways and kept current automatically.
-- **Wording comes from the server's copy of the 2027 profile**, not from the
-  imported file; voice, speech rate and frequencies still come from the import.
-  XPGUARD and the ATFM test line are switched off on the server.
-- **Airport conditions and NOTAMs you select or type in vATIS are not sent** to
-  the server yet: it uses its own copy (so LAHSO and other ticked items don't
-  appear). The profile already asks for them (`$arptcond`, `$notams`); a vATIS
-  change adding those variables has been proposed. Until it ships, for a one-off
-  item switch to the local profile.
-- **If the server is unreachable** vATIS reports that it failed to build the
-  ATIS: switch to the local profile.
-- `[brackets]` appear as `(parentheses)`.
+## RSC (runway surface condition)
 
-Server: <https://atfm.momentaryshutter.com> (preview and setup:
-github.com/skyelaird/vatis-atis-generator).
+vATIS cannot fetch NOTAMs, so the RSC goes in the **NOTAMs** box:
+
+1. Open <https://atfm.momentaryshutter.com/rsc.html>, pick the airport and the
+   runways in use, copy the line.
+2. Paste it into the station's NOTAMs free text.
+
+The line is already cut to what pilots set braking for: runway, condition
+codes, contaminant and validity (e.g. `RSC 23 5/5/5 100 PCT WET. VALID DEC 14
+1344 - DEC 14 2144.`); the profile's patterns speak it ("RUNWAY SURFACE
+CONDITION TWO THREE. FIVE. FIVE. FIVE. ONE HUNDRED PERCENT WET. VALID DECEMBER
+14 AT 1344 UNTIL DECEMBER 14 AT 2144."). An automatic version (a EuroScope
+plugin that fills the NOTAMs box for the runway in use) is in development.
+
+## Server-built ATIS (optional, not used by these profiles)
+
+Each preset still carries the CZQM ATIS server's address with the external
+generator switched off. The server builds the same ATIS plus the RSC
+automatically (<https://atfm.momentaryshutter.com>, setup:
+github.com/skyelaird/vatis-atis-generator), but vATIS sends it nothing you
+tick or type, and its window does not show what the server transmitted.
 
 ## Notes for editors
 
@@ -58,5 +60,5 @@ github.com/skyelaird/vatis-atis-generator).
 - RSC voice relies on the station patterns (RSC, fractions of an inch, FT, PCT,
   RWY) and the `RSC` contraction. Check changes in the vATIS Sandbox with a
   real RSC.
-- Wording lives in the server copy (atfm-tools `data/vatis/moncton-fir-2027.json`).
-  Change it there and in the local profile together, or the two drift apart.
+- The ATIS server keeps its own copy (atfm-tools `data/vatis/moncton-fir-2027.json`).
+  Keep it in step if the server-built ATIS is to stay usable.
