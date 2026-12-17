@@ -12,7 +12,11 @@
 
 const mainAirports = ["CYHZ", "CYYT", "CYFC", "CYQM", "CYSJ", "CYQX", "CYZX", "CYYG", "CYYR"];
 const secondaryAirports = ["CYQI", "CYAY", "CYDF", "CYJT", "LFVP"];
-const magneticVariation = 18; // West variation for E Canada — add to true wind
+// Magnetic variation per airport, + = West (add to true wind), - = East.
+// NOAA WMM2025 at 2027.0, rounded to the degree - same table as the atfm-tools
+// AAR page. Any other airport uses 18, the CZQM controller convention.
+const MAG_VAR = { CYHZ: 16, CYOW: 13, CYUL: 13, CYVR: -15, CYWG: -3, CYYC: -13, CYYZ: 10, CYYT: 16, CYFC: 16, CYQM: 16, CYSJ: 16, CYQX: 17, CYZX: 16, CYYG: 16, CYYR: 19, CYQI: 16, CYAY: 18, CYDF: 17, CYJT: 17, LFVP: 17 };
+const magneticVariationFor = icao => (icao in MAG_VAR ? MAG_VAR[icao] : 18);
 
 const PRECIP_CODES = ['RA','SN','DZ','TS','SH','FZ','GR','GS','PL','IC','UP'];
 const MAX_TAILWIND = 5;
@@ -1010,7 +1014,7 @@ async function fetchAirportData(airportCode) {
         const windDirectionTrue = parseInt(data.wind_direction?.value || 0, 10);
         const windSpeed = parseInt(data.wind_speed?.value || 0, 10);
         const gustSpeed = parseInt(data.wind_gust?.value || windSpeed, 10);
-        const windDirectionMag = (windDirectionTrue + magneticVariation + 360) % 360;
+        const windDirectionMag = (windDirectionTrue + magneticVariationFor(airportCode) + 360) % 360;
         const effectiveWindSpeed = gustSpeed > windSpeed ? gustSpeed : windSpeed;
 
         const wet = isWet(data);
