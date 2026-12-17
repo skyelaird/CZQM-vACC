@@ -29,7 +29,7 @@ Real-time runway selection tool considering wind, weather, traffic, and noise ab
 
 - **Status:** Production
 - **For:** All controllers
-- **[Launch Tool →](https://skyelaird.github.io/CZQM-vACC/RunwayAdvisor/)**
+- **[Launch Tool →](https://atfm.momentaryshutter.com/runway-advisor/)**
 
 ### [GroundRadar](GroundRadar/) — Ground Radar Plugin
 EuroScope Ground Radar plugin configurations for surface movement operations.
@@ -100,7 +100,7 @@ No installation required. Works on desktop and mobile.
 - METAR display
 - Works offline after first load
 
-**[🚀 Launch Runway Advisor →](https://skyelaird.github.io/CZQM-vACC/RunwayAdvisor/)**
+**[🚀 Launch Runway Advisor →](https://atfm.momentaryshutter.com/runway-advisor/)**
 
 ### RF Arc Generator — Python Tool
 Generate TopSky map definitions for RNAV approach RF (radius-to-fix) legs.

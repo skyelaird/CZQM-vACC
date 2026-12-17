@@ -1,17 +1,22 @@
 // METAR Runway Advisor — CZQM/CZQX FIR
-// METARs: VATSIM (same source as vATIS), AVWX only as a backup.
+// METARs: atfm-tools /api/v1/metar (VATSIM, the report vATIS broadcasts; AVWX backup
+// server-side, so no key in this page). Direct VATSIM if atfm-tools can't be reached.
+// Hosted at https://atfm.momentaryshutter.com/runway-advisor/ (mirrored from this repo).
 // Card-based view with:
 //  - MATS runway limits (TW ≤ 5kt, XW ≤ 25 dry / 15 wet)
 //  - Wet detection from METAR wx_codes
 //  - Preferred runway per airport
-//  - CAT II / CAT IIIa approach awareness (low-ceiling fallback)
+//  - CAT II / III conditions (MATS ceiling < 200 or RVR < 2600; LVP CAT III only)
 //  - Click runway to cycle role (off → ARR → DEP → A/D → off)
 //  - Auto button: picks best config respecting all constraints
 
 const mainAirports = ["CYHZ", "CYYT", "CYFC", "CYQM", "CYSJ", "CYQX", "CYZX", "CYYG", "CYYR"];
 const secondaryAirports = ["CYQI", "CYAY", "CYDF", "CYJT", "LFVP"];
-const magneticVariation = 18; // West variation for E Canada — add to true wind
-const AVWX_TOKEN = 'vmtkb1D8Tuva2Jw2tXihWcKE3m2sfDJkySBZygVx82I';
+// Magnetic variation per airport, + = West (add to true wind), - = East.
+// NOAA WMM2025 at 2027.0, rounded to the degree - same table as the atfm-tools
+// AAR page. Any other airport uses 18, the CZQM controller convention.
+const MAG_VAR = { CYHZ: 16, CYOW: 13, CYUL: 13, CYVR: -15, CYWG: -3, CYYC: -13, CYYZ: 10, CYYT: 16, CYFC: 16, CYQM: 16, CYSJ: 16, CYQX: 17, CYZX: 16, CYYG: 16, CYYR: 19, CYQI: 16, CYAY: 18, CYDF: 17, CYJT: 17, LFVP: 17 };
+const magneticVariationFor = icao => (icao in MAG_VAR ? MAG_VAR[icao] : 18);
 
 const PRECIP_CODES = ['RA','SN','DZ','TS','SH','FZ','GR','GS','PL','IC','UP'];
 const MAX_TAILWIND = 5;
@@ -27,12 +32,45 @@ const ROLE_CYCLE = ['off', 'A/D', 'A', 'D'];
 // rates (e.g. CYHZ 14/32 18/18), and alternating arrival-departure gives
 // one departure per arrival gap.
 
-// CAT thresholds (ceiling in hundreds of ft per METAR standard):
-//  CAT I min  = 200 ft DH / 1800 RVR — ceiling ≥ 2 means CAT I suffices
-//  CAT II min = 100 ft DH / 1200 RVR — ceiling < 2 needs CAT II
-//  CAT III    = <100 ft DH           — ceiling < 1 needs CAT III
-const CEIL_CAT_I  = 2;  // ceiling < 2 (200 ft) forces CAT II+
-const CEIL_CAT_II = 1;  // ceiling < 1 (100 ft) forces CAT III
+// CAT II/III conditions — same rule as the RSC Link plugin and atfm-tools aar.html:
+//  CAT II  MATS 2.13 TWR (Category II/III ILS Approach Serviceability): ceiling
+//          less than 200 ft, or RVR less than 2600 ft. No RVR: visibility < 1/2 SM.
+//  CAT III RVR 1200 ft or less (LVP): only a CAT III approach may be started
+//          (CAR 602.129(5)). No RVR: visibility < 1/4 SM.
+// Only LVP bars arrivals on a runway without CAT III. In CAT II conditions a CAT I
+// approach is still legal (the approach ban is RVR 1200): the CAT II runway is
+// preferred, nothing is barred.
+const CAT2_CEIL_HUNDREDS = 2;   // ceiling below 200 ft
+const CAT2_RVR = 2600;
+const LVP_RVR = 1200;
+
+// Lowest RVR in the METAR, in feet; null when none. "M0600" counts as 599.
+function metarRvr(raw) {
+    if (!raw) return null;
+    let low = null;
+    for (const m of raw.matchAll(/\bR\d{2}[LCR]?\/([PM]?)(\d{4})(?:V([PM]?)(\d{4}))?(FT)?(?:\/[UDN])?\b/g)) {
+        let v = parseInt(m[2], 10) - (m[1] === 'M' ? 1 : 0);
+        if (m[4]) v = Math.min(v, parseInt(m[4], 10) - (m[3] === 'M' ? 1 : 0));
+        if (!m[5]) v = Math.round(v * 3.28084);
+        low = low === null ? v : Math.min(low, v);
+    }
+    return low;
+}
+
+// 1, 2 or 3 from ceiling (hundreds), RVR (ft) and visibility (SM); nulls = not reported.
+function catConditions(ceilingHundreds, rvrFt, visSm) {
+    let cat = 1;
+    if (rvrFt !== null && rvrFt !== undefined) {
+        if (rvrFt <= LVP_RVR) cat = 3;
+        else if (rvrFt < CAT2_RVR) cat = 2;
+    } else if (visSm !== null && visSm !== undefined) {
+        if (visSm < 0.25) cat = 3;
+        else if (visSm < 0.5) cat = 2;
+    }
+    if (ceilingHundreds !== null && ceilingHundreds !== undefined && ceilingHundreds < CAT2_CEIL_HUNDREDS)
+        cat = Math.max(cat, 2);
+    return cat;
+}
 
 // ===================================================================
 // CONFIGS — runway configurations per airport, mirrors atfm-tools
@@ -427,29 +465,30 @@ function isWet(data) {
 }
 
 // ---------------------------------------------------------------------------
-// METAR source: VATSIM first, AVWX only as a backup.
-// VATSIM's METAR service is what vATIS (and so every ATIS) uses, so the
-// advisor reads the same report the ATIS broadcasts. AVWX is used only when
-// VATSIM returns nothing for an airport; the card then shows "AVWX backup".
-// parseMetar() builds the subset of AVWX's JSON this page reads.
-// ---------------------------------------------------------------------------
+// METAR source: atfm-tools /api/v1/metar first - the VATSIM report (what the
+// ATIS broadcasts), AVWX only server-side when VATSIM has nothing, so the card
+// still shows "AVWX backup" then. Same source and decoder as the atfm-tools AAR
+// page (src/Ingestion/MetarFeed.php is the PHP twin of parseMetar() below - keep
+// them in step). If atfm-tools can't be reached, VATSIM is read directly.
 const VATSIM_METAR_URL = 'https://metar.vatsim.net/';
+const ATFM_BASE = location.hostname === 'atfm.momentaryshutter.com' ? '' : 'https://atfm.momentaryshutter.com';
 
 async function fetchMetar(icao) {
+    // 1. atfm-tools: same report and decoder as its AAR page (relative when hosted there).
     try {
-        const r = await fetch(VATSIM_METAR_URL + encodeURIComponent(icao), { cache: 'no-store' });
+        const r = await fetch(ATFM_BASE + '/api/v1/metar/' + encodeURIComponent(icao), { cache: 'no-store' });
         if (r.ok) {
-            const raw = (await r.text()).trim().split('\n')[0].trim();
-            if (raw.startsWith(icao + ' ')) {
-                const d = parseMetar(raw);
-                if (d) { d.source = 'VATSIM'; return d; }
-            }
+            const d = await r.json();
+            if (d && d.wind_speed) return d;
         }
-    } catch (e) { /* fall through to the backup feed */ }
-    const r = await fetch(`https://avwx.rest/api/metar/${icao}?token=${AVWX_TOKEN}`);
+    } catch (e) { /* fall through to VATSIM direct */ }
+    // 2. VATSIM direct, decoded here.
+    const r = await fetch(VATSIM_METAR_URL + encodeURIComponent(icao), { cache: 'no-store' });
     if (!r.ok) throw new Error(`Failed to fetch METAR for ${icao}`);
-    const d = await r.json();
-    d.source = 'AVWX';
+    const raw = (await r.text()).trim().split('\n')[0].trim();
+    const d = raw.startsWith(icao + ' ') ? parseMetar(raw) : null;
+    if (!d) throw new Error(`No METAR for ${icao}`);
+    d.source = 'VATSIM';
     return d;
 }
 
@@ -614,15 +653,8 @@ function toggleSep(icao) {
 
 // =========== Auto-propose ===========
 
-function requiredCat(ceilingHundreds) {
-    if (ceilingHundreds === null) return 1;
-    // At the category minima (200 ft / 100 ft) you're already committed
-    // to that category — an approach to CAT I minima of 200 ft IS a
-    // CAT I approach, so ceiling ≤ 200 forces CAT II, ceiling ≤ 100
-    // forces CAT III.
-    if (ceilingHundreds <= CEIL_CAT_II) return 3;
-    if (ceilingHundreds <= CEIL_CAT_I)  return 2;
-    return 1;
+function requiredCat(st) {
+    return catConditions(st.ceilingHundreds, st.rvrFt, st.visSm);
 }
 
 function autoPropose(icao) {
@@ -635,7 +667,7 @@ function autoPropose(icao) {
     st.depRate = null;
     st.selectedConfig = null;
 
-    const reqCat = requiredCat(st.ceilingHundreds);
+    const reqCat = requiredCat(st);
     const aptCfg = CONFIGS[icao];
     const preferred = aptCfg?.preferred || null;
     const vmc = (st.rules === 'VFR' || st.rules === 'MVFR');
@@ -683,12 +715,9 @@ function autoPropose(icao) {
             const hwBonus = Math.max(0, primaryArr.hw) * 0.5;
             const ifr = (st.rules === 'IFR' || st.rules === 'LIFR');
             const ilsBonus = (ifr && cfg.ils) ? 3 : 0;
-            // CAT II required when ceiling <200ft (2 hundreds). Keyed
-            // off actual ceiling, not AVWX rules — LIFR covers 100-500ft
-            // ceilings and CAT I ILS still works above 200ft. This keeps
-            // 14 (CAT I only) competitive in the 200-500ft band while
-            // forcing 23 (CAT I+II) below 200ft. Aligned with atfm-tools.
-            const catIiRequired = (st.ceilingHundreds !== null && st.ceilingHundreds < CEIL_CAT_I);
+            // CAT II/III conditions (MATS: ceiling < 200 or RVR < 2600) favour
+            // the CAT II runway. Aligned with atfm-tools aar.html.
+            const catIiRequired = reqCat >= 2;
             const catIiBonus = (catIiRequired && cfg.ils_cat_ii) ? 10 : 0;
             const prefBonus = (vmc && primaryArrId === preferred) ? 10 : 0;
             let score = (cfg.arr || 0) + hwBonus + ilsBonus + catIiBonus + prefBonus;
@@ -768,7 +797,7 @@ function autoPropose(icao) {
         st.runways[leastWorst].role = 'A/D';
         st.configName = `${leastWorst} (over limits)`;
     } else {
-        st.configName = reqCat > 1 ? `No CAT ${reqCat} available` : 'No runway available';
+        st.configName = reqCat >= 3 ? 'LVP: no CAT III runway available' : 'No runway available';
     }
 }
 
@@ -985,7 +1014,7 @@ async function fetchAirportData(airportCode) {
         const windDirectionTrue = parseInt(data.wind_direction?.value || 0, 10);
         const windSpeed = parseInt(data.wind_speed?.value || 0, 10);
         const gustSpeed = parseInt(data.wind_gust?.value || windSpeed, 10);
-        const windDirectionMag = (windDirectionTrue + magneticVariation + 360) % 360;
+        const windDirectionMag = (windDirectionTrue + magneticVariationFor(airportCode) + 360) % 360;
         const effectiveWindSpeed = gustSpeed > windSpeed ? gustSpeed : windSpeed;
 
         const wet = isWet(data);
@@ -1041,24 +1070,28 @@ async function fetchAirportData(airportCode) {
                 altimeter: data.altimeter?.repr || 'N/A',
                 windDir: windDirectionMag, windSpd: effectiveWindSpeed,
                 wet, ceilingHundreds, ceilingType, visibility,
+                rvrFt: metarRvr(data.raw),
                 metar: sanitizeMETAR(data.raw),
                 metarSource: data.source
             };
             return 'ok';
         }
 
-        const reqCat = requiredCat(ceilingHundreds);
+        const rvrFt = metarRvr(data.raw);
+        const visSm = (data.visibility && data.visibility.value !== undefined && data.visibility.value !== null)
+            ? parseFloat(data.visibility.value) : null;
+        const reqCat = catConditions(ceilingHundreds, rvrFt, visSm);
         const rwys = {};
         for (const [ident, info] of Object.entries(meta.rwys)) {
             const wc = calculateWindComponents(windDirectionMag, effectiveWindSpeed, info.hdg);
             const availCheck = rwyAvailable(wc.headwind, wc.crosswindAbs, wet);
             const cat = info.cat || 1;
-            // CAT shortfall: runway can't accept arrivals if its cat < reqCat,
-            // but departures still allowed (takeoff minima are much lower
-            // than landing minima). noArr = true prevents role cycle from
-            // landing on A or A/D.
-            const noArr = cat < reqCat;
-            const noArrReason = noArr ? `CAT ${reqCat} required — arrivals not permitted` : null;
+            // LVP: only CAT III approaches may be started (CAR 602.129(5)), so a
+            // runway without CAT III takes no arrivals; departures still go.
+            // In CAT II conditions nothing is barred - the runway is flagged.
+            const noArr = reqCat >= 3 && cat < 3;
+            const noArrReason = noArr ? 'LVP: CAT III approaches only (CAR 602.129(5)) — no arrivals' : null;
+            const catNote = (!noArr && reqCat >= 2 && cat < 2) ? 'CAT II conditions — no CAT II approach on this runway' : null;
             rwys[ident] = {
                 hdg: info.hdg,
                 cat,
@@ -1069,6 +1102,7 @@ async function fetchAirportData(airportCode) {
                 unavailReason: availCheck.reason,
                 noArr,
                 noArrReason,
+                catNote,
                 role: 'off'
             };
         }
@@ -1079,7 +1113,7 @@ async function fetchAirportData(airportCode) {
             windDir: windDirectionMag,
             windSpd: effectiveWindSpeed,
             wet,
-            ceilingHundreds, ceilingType, visibility,
+            ceilingHundreds, ceilingType, visibility, rvrFt, visSm,
             runways: rwys,
             metar: sanitizeMETAR(data.raw),
                 metarSource: data.source,
@@ -1103,13 +1137,12 @@ function roleBadge(role) {
 }
 
 // CAT badges: always show each capability the runway has (II if cat>=2,
-// III if cat>=3). A badge lights when that category is actually the
-// minimum required for the current ceiling — otherwise it stays dim.
-//   ceiling ≤ 200 ft → CAT II lit
-//   ceiling ≤ 100 ft → CAT II + CAT III lit
-function catBadges(cat, ceilingHundreds) {
+// III if cat>=3). A badge lights when the conditions are that category:
+//   CAT II  ceiling < 200 ft or RVR < 2600 (MATS)
+//   CAT III RVR 1200 or less (LVP)
+function catBadges(cat, st) {
     if (!cat || cat < 2) return '';
-    const reqCat = requiredCat(ceilingHundreds);
+    const reqCat = requiredCat(st);
     const parts = [];
     if (cat >= 2) {
         const lit = reqCat >= 2;
@@ -1145,6 +1178,9 @@ function ceilingVisText(st) {
     if (st.visibility) {
         parts.push(`<span class="ceiling-vis-inline-warning">VIS: ${st.visibility}</span>`);
     }
+    if (st.rvrFt !== null && st.rvrFt !== undefined && st.rvrFt < CAT2_RVR) {
+        parts.push(`<span class="ceiling-vis-inline-warning">RVR: ${st.rvrFt}</span>`);
+    }
     return parts.join(' • ');
 }
 
@@ -1154,7 +1190,7 @@ function renderCardInner(icao) {
 
     const flightRulesClass = (st.rules || '').toLowerCase();
     const cigVis = ceilingVisText(st);
-    const reqCat = requiredCat(st.ceilingHundreds);
+    const reqCat = requiredCat(st);
 
     if (st.noRunway) {
         return `
@@ -1202,7 +1238,7 @@ function renderCardInner(icao) {
         const hwArrow = r.hw >= 0 ? '↓' : '↑';
         const hwAbs = Math.abs(r.hw);
         const xwArrow = r.xw > 0 ? '→' : r.xw < 0 ? '←' : '·';
-        const cat = catBadges(r.cat, st.ceilingHundreds);
+        const cat = catBadges(r.cat, st);
         // LAHSO capability badge: dimmed whenever this runway is LAHSO-capable,
         // lit when actually in effect (flagged by flagLahsoFromTopology).
         const lahsoSpec = runways[icao]?.lahso;
@@ -1217,7 +1253,9 @@ function renderCardInner(icao) {
                        : `UNAVAILABLE: ${r.unavailReason}`)
             : r.noArr
                 ? `${ident} ${r.hdg}°M — ${r.noArrReason}`
-                : `${ident} ${r.hdg}°M — click to toggle role`;
+                : r.catNote
+                    ? `${ident} ${r.hdg}°M — ${r.catNote}. Click to toggle role`
+                    : `${ident} ${r.hdg}°M — click to toggle role`;
         const onclick = (r.avail || atcPick) ? `onclick="toggleRwy('${icao}','${ident}')"` : '';
         return `
             <div class="runway-item ${unavailCls}" ${onclick} title="${tooltip}">
@@ -1248,7 +1286,8 @@ function renderCardInner(icao) {
     const wetBadge = st.wet
         ? '<span class="surface-badge wet">WET</span>'
         : '<span class="surface-badge dry">DRY</span>';
-    const catWarn = reqCat > 1 ? `<span class="cat-required">CAT ${reqCat} required</span>` : '';
+    const catWarn = reqCat >= 3 ? `<span class="cat-required" title="RVR 1200 or less: only CAT III approaches may be started (CAR 602.129(5))">LVP — CAT III only</span>`
+                  : reqCat === 2 ? `<span class="cat-required" title="MATS: ceiling below 200 ft or RVR below 2600">CAT II/III conditions</span>` : '';
 
     // Rate box — show AAR/ADR from selected config if any
     let rateBox = '';
