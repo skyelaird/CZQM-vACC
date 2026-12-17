@@ -2,7 +2,7 @@
   "name": "Moncton FIR 2027 auto",
   "id": "c3703283-33eb-5ba9-ac82-db8eab2665a2",
   "updateUrl": "https://raw.githubusercontent.com/skyelaird/CZQM-vACC/main/vATIS/vATIS_Profile_-_Moncton_FIR_2027_auto.json",
-  "updateSerial": 2026121702,
+  "updateSerial": 2026121703,
   "stations": [
     {
       "id": "29050d91-3e64-4ef9-88ef-efc22e254940",
@@ -2602,7 +2602,7 @@
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM MONCTON CENTRE."
         },
         {
-          "pattern": "DATALINK PDC AVBL FRM CZQX\\.",
+          "pattern": "DATALINK PDC AVBL FRM CDQX\\.",
           "text": "$0",
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GANDER CENTRE."
         },
@@ -5275,17 +5275,12 @@
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GREENWOOD."
         },
         {
-          "pattern": "DATALINK PDC AVBL FRM CYHZ\\.",
-          "text": "$0",
-          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM HALIFAX."
-        },
-        {
           "pattern": "DATALINK PDC AVBL FRM CZQM\\.",
           "text": "$0",
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM MONCTON CENTRE."
         },
         {
-          "pattern": "DATALINK PDC AVBL FRM CZQX\\.",
+          "pattern": "DATALINK PDC AVBL FRM CDQX\\.",
           "text": "$0",
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GANDER CENTRE."
         },
@@ -7991,17 +7986,12 @@
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM MONCTON."
         },
         {
-          "pattern": "DATALINK PDC AVBL FRM CYSJ\\.",
-          "text": "$0",
-          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM SAINT JOHN."
-        },
-        {
           "pattern": "DATALINK PDC AVBL FRM CZQM\\.",
           "text": "$0",
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM MONCTON CENTRE."
         },
         {
-          "pattern": "DATALINK PDC AVBL FRM CZQX\\.",
+          "pattern": "DATALINK PDC AVBL FRM CDQX\\.",
           "text": "$0",
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GANDER CENTRE."
         },
@@ -10667,22 +10657,12 @@
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM FREDERICTON."
         },
         {
-          "pattern": "DATALINK PDC AVBL FRM CYSJ\\.",
-          "text": "$0",
-          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM SAINT JOHN."
-        },
-        {
-          "pattern": "DATALINK PDC AVBL FRM CYQM\\.",
-          "text": "$0",
-          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM MONCTON."
-        },
-        {
           "pattern": "DATALINK PDC AVBL FRM CZQM\\.",
           "text": "$0",
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM MONCTON CENTRE."
         },
         {
-          "pattern": "DATALINK PDC AVBL FRM CZQX\\.",
+          "pattern": "DATALINK PDC AVBL FRM CDQX\\.",
           "text": "$0",
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GANDER CENTRE."
         },
@@ -13408,14 +13388,14 @@
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM SAINT JOHNS."
         },
         {
-          "pattern": "DATALINK PDC AVBL FRM CZQX\\.",
-          "text": "$0",
-          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GANDER CENTRE."
-        },
-        {
           "pattern": "DATALINK PDC AVBL FRM CZQM\\.",
           "text": "$0",
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM MONCTON CENTRE."
+        },
+        {
+          "pattern": "DATALINK PDC AVBL FRM CDQX\\.",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GANDER CENTRE."
         },
         {
           "pattern": "XPGUARD STOP BARS IN USE, SEE XPGUARD\\.NET\\.",
@@ -16081,14 +16061,14 @@
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GANDER."
         },
         {
-          "pattern": "DATALINK PDC AVBL FRM CZQX\\.",
-          "text": "$0",
-          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GANDER CENTRE."
-        },
-        {
           "pattern": "DATALINK PDC AVBL FRM CZQM\\.",
           "text": "$0",
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM MONCTON CENTRE."
+        },
+        {
+          "pattern": "DATALINK PDC AVBL FRM CDQX\\.",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GANDER CENTRE."
         },
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6]) ([^,.]+)\\.",
@@ -18744,14 +18724,14 @@
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GOOSE BAY."
         },
         {
-          "pattern": "DATALINK PDC AVBL FRM CZQX\\.",
-          "text": "$0",
-          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GANDER CENTRE."
-        },
-        {
           "pattern": "DATALINK PDC AVBL FRM CZQM\\.",
           "text": "$0",
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM MONCTON CENTRE."
+        },
+        {
+          "pattern": "DATALINK PDC AVBL FRM CDQX\\.",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GANDER CENTRE."
         },
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6]) ([^,.]+)\\.",
