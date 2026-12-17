@@ -4,7 +4,7 @@ name: Publish vATIS profiles
 # whenever they change on main.
 #   - "vatis-latest" always holds the current files, so these links never change:
 #       https://github.com/skyelaird/CZQM-vACC/releases/download/vatis-latest/vATIS_Profile_-_Moncton_FIR_2027.json
-#       https://github.com/skyelaird/CZQM-vACC/releases/download/vatis-latest/vATIS_Profile_-_Moncton_FIR_2027_local.json
+#       https://github.com/skyelaird/CZQM-vACC/releases/download/vatis-latest/vATIS_Profile_-_Moncton_FIR_2027_auto.json
 #   - a dated release (vatis-YYYY.MM.DD-<sha>) keeps each version.
 # Neither is marked "Latest", so the TopSky release links are unaffected.
 
@@ -29,21 +29,26 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Check the profiles (valid JSON, update URL, serial raised)
+      - name: Check the profiles (valid JSON, update URL, serial raised, auto in step)
         # vATIS updates an installed profile from its updateUrl only when the
         # published updateSerial is higher, so a changed profile with the same
-        # serial would never reach anyone.
+        # serial would never reach anyone. The auto profile is generated from
+        # the standard one; _local is a copy of the standard one, kept so that
+        # profiles installed from it update to the standard profile.
         env:
           BEFORE: ${{ github.event.before }}
         run: |
+          python3 vATIS/tools/make_auto_profile.py --check
+          cmp vATIS/vATIS_Profile_-_Moncton_FIR_2027.json vATIS/vATIS_Profile_-_Moncton_FIR_2027_local.json \
+            || { echo "::error::_local.json must be an exact copy of the standard profile"; exit 1; }
           python3 - <<'PY'
           import json, os, subprocess, sys
           files = ["vATIS/vATIS_Profile_-_Moncton_FIR_2027.json",
-                   "vATIS/vATIS_Profile_-_Moncton_FIR_2027_local.json"]
+                   "vATIS/vATIS_Profile_-_Moncton_FIR_2027_auto.json"]
           before = os.environ.get("BEFORE", "")
           ok = True
           for f in files:
-              d = json.load(open(f, encoding="utf-8"))
+              d = json.load(open(f, encoding="utf-8-sig"))
               serial, url = d.get("updateSerial"), d.get("updateUrl", "")
               if not isinstance(serial, int) or not url.endswith("/" + f.split("/")[-1]):
                   print(f"::error file={f}::updateSerial must be an integer and updateUrl must point at this file"); ok = False; continue
@@ -55,7 +60,7 @@ jobs:
                   print(f"ok {f} serial {serial} (new file)"); continue
               if old_txt == open(f, encoding="utf-8").read():
                   print(f"ok {f} unchanged"); continue
-              old = json.loads(old_txt).get("updateSerial")
+              old = json.loads(old_txt.lstrip("\ufeff")).get("updateSerial")
               if old is not None and serial <= old:
                   print(f"::error file={f}::profile changed but updateSerial {serial} is not higher than {old}"); ok = False
               else:
@@ -68,13 +73,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          FILES="vATIS/vATIS_Profile_-_Moncton_FIR_2027.json vATIS/vATIS_Profile_-_Moncton_FIR_2027_local.json"
+          FILES="vATIS/vATIS_Profile_-_Moncton_FIR_2027.json vATIS/vATIS_Profile_-_Moncton_FIR_2027_auto.json"
           DAY=$(date -u +%Y-%m-%d)
           VER="vatis-$(date -u +%Y.%m.%d)-${GITHUB_SHA::7}"
           NOTES="Download and import in vATIS (Profiles → Import).
 
-          - **vATIS_Profile_-_Moncton_FIR_2027.json** — standard profile. The ATIS is built by the CZQM ATIS server (live RSC for the runways in use).
-          - **vATIS_Profile_-_Moncton_FIR_2027_local.json** — fallback, built by vATIS on your PC (server unreachable, or typed free text).
+          - **vATIS_Profile_-_Moncton_FIR_2027.json** — standard profile, built by vATIS. Airport conditions and NOTAMs as you set them in the vATIS window; RSC pasted from https://atfm.momentaryshutter.com/rsc.html (or written there by the CZQM RSC Link EuroScope plugin).
+          - **vATIS_Profile_-_Moncton_FIR_2027_auto.json** — plain ATIS built by the CZQM ATIS server: weather, the runway preset's approach/departure text and the RSC for the runways in use, automatically. No airport conditions or NOTAMs; anything typed in those boxes is not published.
 
           Stations: CYHZ, CYQM, CYFC, CYZX (CZQM); CYYT, CYQX, CYYR (CZQX). Details: [vATIS/README.md](https://github.com/skyelaird/CZQM-vACC/tree/main/vATIS).
 

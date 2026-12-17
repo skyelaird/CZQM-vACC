@@ -1,9 +1,11 @@
 {
-  "name": "Moncton FIR 2027 beta",
-  "id": "ec0bc5d3-17ca-41c6-9532-f1e7aaf2957b",
+  "name": "Moncton FIR 2027 auto",
+  "id": "c3703283-33eb-5ba9-ac82-db8eab2665a2",
+  "updateUrl": "https://raw.githubusercontent.com/skyelaird/CZQM-vACC/main/vATIS/vATIS_Profile_-_Moncton_FIR_2027_auto.json",
+  "updateSerial": 2026121406,
   "stations": [
     {
-      "id": "e8dd08b0-67bc-4ac3-af3c-36ee2fb790b5",
+      "id": "29050d91-3e64-4ef9-88ef-efc22e254940",
       "ordinal": 0,
       "identifier": "CYHZ",
       "name": "Halifax",
@@ -2280,15 +2282,15 @@
       },
       "presets": [
         {
-          "id": "24c089f5-29db-43de-b2b5-d588705bcdf5",
+          "id": "4b0e5f6b-6b2b-4c77-8f45-eee4c1254ced",
           "ordinal": 1,
           "name": "RWY 05",
           "airportConditions": "APCH RNAV Z OR Y OR LOC RWY 05, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 05.",
-          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2005&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2005&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2005&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2005&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -2296,28 +2298,28 @@
           }
         },
         {
-          "id": "0f491d21-ef70-42ac-b7b9-60cf85cfbab8",
+          "id": "c2f19b62-a646-4ec0-876a-e5a9c2235f76",
           "ordinal": 2,
           "name": "RWY 14",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 14, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 14.",
-          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2014&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2014&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2014&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2014&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "756a574d-8102-45e5-af53-812a5e154f7e",
+          "id": "50626681-8e51-4e75-ba82-f7f2e576173b",
           "ordinal": 3,
           "name": "RWY 23",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 23, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 23.",
           "notams": "",
-          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2023&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2023&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2023&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2023&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -2325,40 +2327,40 @@
           }
         },
         {
-          "id": "cb084e1c-ec94-4fe0-a71b-bd63ba4a3449",
+          "id": "e567db30-d1e8-42d9-9def-a1fd1c459362",
           "ordinal": 3,
           "name": "RWY 23 (CAT II)",
           "airportConditions": "APCH ILS CAT 2 RWY 23. LDG AND DEP RWY 23.",
-          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2023%20%28CAT%20II%29&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2023%20%28CAT%20II%29&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2023%20%28CAT%20II%29&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2023%20%28CAT%20II%29&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "0c7db6d5-2599-4d4b-b5cc-e0f2c69e51e8",
+          "id": "59a6e8b9-fac5-4a35-80a9-cea22803f35c",
           "ordinal": 5,
           "name": "RWY 32",
           "airportConditions": "APCH RNAV Z OR Y RWY 32, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 32.",
-          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "0c75bacb-7a8b-4509-8500-ff2bb1ee5081",
+          "id": "ef7486b4-33d2-4f26-b151-c062f7608a99",
           "ordinal": 6,
           "name": "RWY 05 / 32",
           "airportConditions": "APCH RNAV Z OR Y OR LOC RWY 05, RNAV Z OR Y RWY 32. INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 05 AND 32.",
           "notams": "",
-          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2005%20%2F%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2005%20%2F%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2005%20%2F%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2005%20%2F%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -2366,16 +2368,16 @@
           }
         },
         {
-          "id": "c13ca98a-a675-446a-9492-2b92370ca94a",
+          "id": "736d9755-e9db-4100-87f4-7a7499868779",
           "ordinal": 7,
           "name": "RWY 05 / 14",
           "airportConditions": "APCH RNAV Z OR Y OR LOC RWY 05, RNAV Z OR Y OR ILS RWY 14. INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 05 AND 14.",
           "notams": "",
-          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2005%20%2F%2014&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2005%20%2F%2014&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2005%20%2F%2014&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2005%20%2F%2014&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -2383,15 +2385,15 @@
           }
         },
         {
-          "id": "b52b834e-d42c-4c99-8b82-54b3f02268fd",
+          "id": "bd0c583a-6f4d-4522-a3f2-83b498941dcd",
           "ordinal": 8,
           "name": "RWY 23/14",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 23, RNAV Z OR Y OR ILS RWY 14. INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 23 AND 14.",
-          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2023%2F14&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2023%2F14&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2023%2F14&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2023%2F14&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -2399,15 +2401,15 @@
           }
         },
         {
-          "id": "130276f7-ba3d-46b3-853a-6eff0f6fcb43",
+          "id": "9ef06e9d-86c0-443f-bf12-c3c9de4cfb64",
           "ordinal": 9,
           "name": "RWY 23 / 32",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 23, RNAV Z OR Y RWY 32. INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 23 AND 32.",
-          "template": "CYHZ ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYHZ ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2023%20%2F%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2023%20%2F%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/text?preset=RWY%2023%20%2F%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYHZ/voice?preset=RWY%2023%20%2F%2032&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -2764,47 +2766,7 @@
           "voice": "DECEMBER"
         }
       ],
-      "airportConditionDefinitions": [
-        {
-          "text": "LAHSO IN EFFECT, INFORM ATC ON INITIAL CTC IF UNABLE.",
-          "ordinal": 1,
-          "enabled": false
-        },
-        {
-          "text": "DATALINK PDC/DCL AVAIL FRM CZQM",
-          "ordinal": 2,
-          "onlineCondition": "CZQM_CTR",
-          "enabled": true
-        },
-        {
-          "text": "DATALINK PDC/DCL AVAIL FRM CYHZ",
-          "ordinal": 3,
-          "onlineCondition": "CYHZ_TWR",
-          "enabled": true
-        },
-        {
-          "text": "XPGUARD LIGHTS / BARS IN USE [XPGUARD.NET FOR INFO]",
-          "ordinal": 4,
-          "enabled": true
-        },
-        {
-          "text": "LOW VISIBILITY PROCEDURES IN EFFECT",
-          "ordinal": 5,
-          "weatherCondition": "rvr <= 1200ft AND rvr > 600ft",
-          "enabled": true
-        },
-        {
-          "text": "NO OPS DUE RVR < 600",
-          "ordinal": 6,
-          "weatherCondition": "rvr < 600ft",
-          "enabled": true
-        },
-        {
-          "text": "AIR TRAFFIC FLOW MANAGEMENT TOOL BEING TESTED - UPDATE YOUR TOBT ON URL VATS.IM/VDGS",
-          "ordinal": 8,
-          "enabled": true
-        }
-      ],
+      "airportConditionDefinitions": [],
       "notamDefinitions": [],
       "datisTextReplacements": [],
       "datisPrependAirportConditions": "",
@@ -2813,7 +2775,7 @@
       "datisAppendNotams": ""
     },
     {
-      "id": "6db67afa-aa6c-4d1c-aa21-6ab36a6de733",
+      "id": "a3a9fe3f-dc5b-4c83-8ec0-50a50121e38a",
       "ordinal": 0,
       "identifier": "CYZX",
       "name": "CFB Greenwood",
@@ -5090,47 +5052,47 @@
       },
       "presets": [
         {
-          "id": "b842a824-1d92-4001-9e04-36048ef23c6f",
+          "id": "c3ac7d18-8da4-44f7-adb3-0b6e2eeb96e4",
           "name": "RWY 08",
           "airportConditions": "APCH RNAV RWY 08. LDG AND DEP RWY 08.",
-          "template": "CYZX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYZX ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/text?preset=RWY%2008&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/voice?preset=RWY%2008&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/text?preset=RWY%2008&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/voice?preset=RWY%2008&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "10928d2c-5b84-47e7-abdf-6d0e7f94b678",
+          "id": "1af97a28-ce40-40f2-a36f-46cb67f9b775",
           "name": "RWY 12",
           "airportConditions": "APCH RNAV RWY 12. LDG AND DEP RWY 12.",
-          "template": "CYZX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYZX ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/text?preset=RWY%2012&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/voice?preset=RWY%2012&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/text?preset=RWY%2012&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/voice?preset=RWY%2012&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "1efa641b-26fa-4042-a694-96fc8db8ba2d",
+          "id": "ac98502b-f6bf-4d76-aca0-388f62f08795",
           "name": "RWY 26",
           "airportConditions": "APCH RNAV OR ILS RWY 26, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 26.",
-          "template": "CYZX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYZX ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/text?preset=RWY%2026&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/voice?preset=RWY%2026&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/text?preset=RWY%2026&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/voice?preset=RWY%2026&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "9b6b9fdd-7176-4119-b0df-50bdb5d1c14e",
+          "id": "69f3c1ae-7d98-4bdf-a9c9-c95ef52bb123",
           "name": "RWY 30",
           "airportConditions": "APCH RNAV RWY 30. LDG AND DEP RWY 30.",
-          "template": "CYZX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYZX ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/text?preset=RWY%2030&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/voice?preset=RWY%2030&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/text?preset=RWY%2030&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYZX/voice?preset=RWY%2030&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         }
       ],
@@ -5427,7 +5389,7 @@
       "datisAppendNotams": ""
     },
     {
-      "id": "2a3eac59-9b59-44b1-b638-4c1efa6f7db4",
+      "id": "196f68ad-d71d-4970-9aba-fe535935faac",
       "ordinal": 0,
       "identifier": "CYQM",
       "name": "Moncton",
@@ -7704,25 +7666,25 @@
       },
       "presets": [
         {
-          "id": "25d9457c-d947-4473-99a3-21d8e22efac3",
+          "id": "f4305ea3-e4e3-4769-9d42-2298219c8688",
           "name": "RWY 06",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 06, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 06.",
-          "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQM ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2006&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2006&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2006&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2006&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "36501754-c2d2-4da1-a904-8bd16cf9acb1",
+          "id": "045eb287-c584-4e76-9c57-b71326cdf97a",
           "name": "RWY 11",
           "airportConditions": "APCH RNAV Z OR Y RWY 11, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 11.",
-          "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQM ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2011&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2011&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2011&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2011&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -7730,47 +7692,47 @@
           }
         },
         {
-          "id": "ae82f690-54a9-40dd-9242-9f2a55b84bea",
+          "id": "29ade10f-2fd5-46a0-bc2f-9c325f2b2a06",
           "name": "RWY 24",
           "airportConditions": "APCH RNAV Z OR Y RWY 24, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 24.",
-          "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQM ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2024&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2024&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2024&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2024&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "c903499d-0a87-4713-ab97-f603338b3819",
+          "id": "33a05ca7-7ab8-44e2-92b0-00f12d52bcb9",
           "name": "RWY 29",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 29, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 29.",
-          "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQM ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2029&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2029&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2029&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2029&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "089e1000-3db9-4e58-ae28-a873a50657bb",
+          "id": "136079d7-bd95-466f-a697-052494443a4d",
           "name": "RWY 06/11",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 06, RNAV Z OR Y RWY 11. INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 06 AND 11.",
-          "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQM ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2006%2F11&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2006%2F11&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2006%2F11&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2006%2F11&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "f0ff10fd-16ba-4d82-a4d6-0ecbcf54bbc5",
+          "id": "96581f70-13c2-4984-b87c-47d20d680638",
           "name": "RWY 24/29",
           "airportConditions": "APCH RNAV Z OR Y RWY 24, AND RNAV Z OR Y OR ILS RWY 29. INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 24 AND 29.",
-          "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQM ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2024%2F29&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2024%2F29&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2024%2F29&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2024%2F29&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -7778,14 +7740,14 @@
           }
         },
         {
-          "id": "9e25d1c6-751b-4c0e-b422-870551fe2c28",
+          "id": "d66ccce4-7ef9-4661-a1d7-a004e9cb7e12",
           "name": "RWY 24D / 29A",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 29. DEP 24. LAHSO OPERATIONS IN EFFECT - LAND 29 HOLD SHORT 24. INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 24 AND 29.",
-          "template": "CYQM ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQM ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2024D%20%2F%2029A&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2024D%20%2F%2029A&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/text?preset=RWY%2024D%20%2F%2029A&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQM/voice?preset=RWY%2024D%20%2F%2029A&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -8107,18 +8069,7 @@
           "voice": "DECEMBER"
         }
       ],
-      "airportConditionDefinitions": [
-        {
-          "text": "LAHSO IN EFFECT, INFORM ATC ON INITIAL CTC IF UNABLE.",
-          "ordinal": 1,
-          "enabled": false
-        },
-        {
-          "text": "DCL / PDC AVAIL FROM CZQM",
-          "ordinal": 2,
-          "enabled": true
-        }
-      ],
+      "airportConditionDefinitions": [],
       "notamDefinitions": [],
       "datisTextReplacements": [],
       "datisPrependAirportConditions": "",
@@ -8127,7 +8078,7 @@
       "datisAppendNotams": ""
     },
     {
-      "id": "e67c8f84-364f-4570-aab0-1206ad63ce5f",
+      "id": "cb2c2d9b-cdc5-4685-b8d5-2135d58f79a2",
       "ordinal": 0,
       "identifier": "CYFC",
       "name": "Fredericton",
@@ -10404,14 +10355,14 @@
       },
       "presets": [
         {
-          "id": "2576a67a-07a5-4753-92fe-18b73f735a76",
+          "id": "2a654b1a-c49c-49cc-84e1-3d66d2ce2aa1",
           "name": "RWY 09",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 09, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 09.",
-          "template": "CYFC ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYFC ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/text?preset=RWY%2009&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/voice?preset=RWY%2009&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/text?preset=RWY%2009&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/voice?preset=RWY%2009&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -10419,36 +10370,36 @@
           }
         },
         {
-          "id": "429af763-aca8-4d0e-ba5d-adc4a2815bbb",
+          "id": "76c9d825-c062-4d1b-bfed-aae1b43617bd",
           "name": "RWY 15",
           "airportConditions": "APCH RNAV Z OR Y RWY 15, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 15.",
-          "template": "CYFC ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYFC ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/text?preset=RWY%2015&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/voice?preset=RWY%2015&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/text?preset=RWY%2015&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/voice?preset=RWY%2015&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "c30b35a3-22a2-4790-9a9d-c704b05bcd16",
+          "id": "df22fab5-a4c8-4a69-b16f-328d83e20cda",
           "name": "RWY 27",
           "airportConditions": "APCH RNAV Z OR Y RWY 27, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 27.",
-          "template": "CYFC ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYFC ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/text?preset=RWY%2027&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/voice?preset=RWY%2027&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/text?preset=RWY%2027&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/voice?preset=RWY%2027&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "6d8342ba-6c28-4b9c-a9ee-ddc947b524db",
+          "id": "a91a99f6-79a3-4ba0-9326-97476e48d0ee",
           "name": "RWY 33",
           "airportConditions": "APCH RNAV Y RWY 33. LDG AND DEP RWY 33.",
-          "template": "CYFC ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYFC ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/text?preset=RWY%2033&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/voice?preset=RWY%2033&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/text?preset=RWY%2033&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYFC/voice?preset=RWY%2033&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -10784,7 +10735,7 @@
       "datisAppendNotams": ""
     },
     {
-      "id": "d5f3e8c1-e378-453b-934f-7fe1d3c93764",
+      "id": "4d733383-67b4-4805-befb-941669a0fa7f",
       "ordinal": 0,
       "identifier": "CYYT",
       "name": "St Johns",
@@ -13061,15 +13012,15 @@
       },
       "presets": [
         {
-          "id": "272ff566-acc7-4371-953e-a81434488aa8",
+          "id": "b580d671-b79d-49ee-8d0b-9bbde4c5df19",
           "name": "RWY 10",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 10, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 10.",
           "notams": "",
-          "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYT ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2010&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2010&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2010&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2010&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -13077,49 +13028,49 @@
           }
         },
         {
-          "id": "ae68dfa9-a1d6-42fd-a0a1-36f7dccf09e6",
+          "id": "bce71b1c-057d-451f-8240-5857921ef804",
           "name": "RWY 16",
           "airportConditions": "APCH RNAV Z OR Y OR ILS RWY 16, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 16.",
-          "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYT ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2016&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2016&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2016&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2016&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "7c063bed-57f9-459f-9c34-d59a021cdec6",
+          "id": "04a03ef4-0621-4bbb-b69f-a404231ab066",
           "name": "RWY 28",
           "airportConditions": "APCH RNAV Z OR ILS RWY 28, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 28.",
           "notams": "",
-          "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYT ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2028&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2028&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2028&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2028&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "d79d9944-3a42-4281-9d92-a3d076b94d83",
+          "id": "7afe92bd-51b1-4bc3-b2a9-a7108417a0be",
           "name": "RWY 34",
           "airportConditions": "APCH RNAV Z OR Y RWY 34, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 34.",
-          "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYT ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2034&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2034&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2034&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2034&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "036f8084-16f2-4aa0-8d67-73ffbbaca0d0",
+          "id": "55b0e225-7d5d-4c9f-9e13-b63a6a932ba5",
           "name": "RWY 10 CAT II",
           "airportConditions": "APCH ILS CAT 2 RWY 10. LDG AND DEP RWY 10.",
           "notams": "",
-          "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYT ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2010%20CAT%20II&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2010%20CAT%20II&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2010%20CAT%20II&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2010%20CAT%20II&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -13127,15 +13078,15 @@
           }
         },
         {
-          "id": "68882335-9f0c-49d0-a1e3-36b07db8568b",
+          "id": "cd7d7617-25a5-4e11-9eec-99129d6aa34a",
           "name": "RWY 10 CAT III",
           "airportConditions": "APCH ILS CAT 3 RWY 10. LDG AND DEP RWY 10.",
           "notams": "",
-          "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYT ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2010%20CAT%20III&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2010%20CAT%20III&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2010%20CAT%20III&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2010%20CAT%20III&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -13143,15 +13094,15 @@
           }
         },
         {
-          "id": "9bd39d42-56d7-4d56-aa7e-52a6d820624c",
+          "id": "dcb45201-27c7-430a-83e6-cddba6063006",
           "name": "RWY 28 CAT II",
           "airportConditions": "APCH ILS CAT 2 RWY 28. LDG AND DEP RWY 28.",
           "notams": "",
-          "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYT ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2028%20CAT%20II&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2028%20CAT%20II&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2028%20CAT%20II&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2028%20CAT%20II&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -13159,15 +13110,15 @@
           }
         },
         {
-          "id": "70f81d3c-43e6-45ef-b7f5-dcf24069390b",
+          "id": "c05b1626-f7fa-4f9f-9591-8396dcf7f583",
           "name": "RWY 28 CAT III",
           "airportConditions": "APCH ILS CAT 3 RWY 28. LDG AND DEP RWY 28.",
           "notams": "",
-          "template": "CYYT ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYT ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2028%20CAT%20III&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2028%20CAT%20III&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/text?preset=RWY%2028%20CAT%20III&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYT/voice?preset=RWY%2028%20CAT%20III&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
             "arrival": "",
             "departure": "",
             "approaches": "",
@@ -13504,37 +13455,7 @@
           "voice": "DECEMBER"
         }
       ],
-      "airportConditionDefinitions": [
-        {
-          "text": "DATALINK PDC AVAIL FRM CZQX",
-          "ordinal": 1,
-          "onlineCondition": "CZQX_CTR",
-          "enabled": true
-        },
-        {
-          "text": "DATALINK PDC AVAIL FRM CZQM",
-          "ordinal": 2,
-          "onlineCondition": "CZQM_CTR",
-          "enabled": true
-        },
-        {
-          "text": "XPGUARD LIGHTS / BARS IN OPERATION",
-          "ordinal": 3,
-          "enabled": true
-        },
-        {
-          "text": "LOW VISIBILITY OPERATIONS IN EFFECT",
-          "ordinal": 4,
-          "weatherCondition": "rvr <= 1200ft AND rvr > 600ft",
-          "enabled": true
-        },
-        {
-          "text": "ARRIVALS / DEPARTURES NOT AUTH",
-          "ordinal": 5,
-          "weatherCondition": "rvr < 600ft",
-          "enabled": true
-        }
-      ],
+      "airportConditionDefinitions": [],
       "notamDefinitions": [],
       "datisTextReplacements": [],
       "datisPrependAirportConditions": "",
@@ -13543,7 +13464,7 @@
       "datisAppendNotams": ""
     },
     {
-      "id": "37fdc651-f107-4e2e-b9ab-69533d6e75e1",
+      "id": "25717516-a269-4b58-99f9-13be3d33021d",
       "ordinal": 0,
       "identifier": "CYQX",
       "name": "Gander",
@@ -15820,47 +15741,47 @@
       },
       "presets": [
         {
-          "id": "34092585-7ef4-4ecd-a5bd-f79bc3a89328",
+          "id": "bcc1f70e-b68f-46cc-a283-a1bfbbef8c43",
           "name": "RWY 03",
           "airportConditions": "APCH RNAV OR ILS RWY 03, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 03.",
-          "template": "CYQX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQX ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/text?preset=RWY%2003&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/voice?preset=RWY%2003&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/text?preset=RWY%2003&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/voice?preset=RWY%2003&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "322832c4-a03d-4aa6-9d08-8fff63e81f40",
+          "id": "0d33abba-ebb5-4acc-83a5-c685e0973acf",
           "name": "RWY 13",
           "airportConditions": "APCH RNAV OR ILS RWY 13, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 13.",
-          "template": "CYQX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQX ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/text?preset=RWY%2013&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/voice?preset=RWY%2013&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/text?preset=RWY%2013&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/voice?preset=RWY%2013&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "49d935a9-43b7-4447-b11b-525da87100d0",
+          "id": "5870ceb8-a084-4f45-8d54-fe8d246e16b3",
           "name": "RWY 21",
           "airportConditions": "APCH RNAV RWY 21, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 21.",
-          "template": "CYQX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQX ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/text?preset=RWY%2021&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/voice?preset=RWY%2021&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/text?preset=RWY%2021&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/voice?preset=RWY%2021&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "70ddf7f7-56a8-4dcf-b556-0df45b0c1aa8",
+          "id": "efd120a4-eb8e-4a1d-af8d-2ed29d6edf24",
           "name": "RWY 31",
           "airportConditions": "APCH RNAV RWY 31. LDG AND DEP RWY 31.",
-          "template": "CYQX ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYQX ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/text?preset=RWY%2031&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/voice?preset=RWY%2031&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/text?preset=RWY%2031&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYQX/voice?preset=RWY%2031&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         }
       ],
@@ -16187,7 +16108,7 @@
       "datisAppendNotams": ""
     },
     {
-      "id": "b9f634f0-10ed-4f27-b77d-60bad0541d20",
+      "id": "fabd4269-f136-4b48-b42d-3d13f8fb1e6a",
       "ordinal": 0,
       "identifier": "CYYR",
       "name": "CFB Goose Bay",
@@ -18464,47 +18385,47 @@
       },
       "presets": [
         {
-          "id": "2fbef027-04cd-408c-8a43-d045ee0c1971",
+          "id": "295eb805-d571-478f-9d52-2a1710e6f714",
           "name": "RWY 08",
           "airportConditions": "APCH RNAV OR ILS RWY 08, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 08.",
-          "template": "CYYR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYR ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/text?preset=RWY%2008&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/voice?preset=RWY%2008&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/text?preset=RWY%2008&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/voice?preset=RWY%2008&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "1c2557d0-31b7-4dbd-8698-33070523c5a7",
+          "id": "7e2cd84d-a8cc-4709-a8cf-a1402a3f1fdb",
           "name": "RWY 15",
           "airportConditions": "APCH RNAV RWY 15. LDG AND DEP RWY 15.",
-          "template": "CYYR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYR ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/text?preset=RWY%2015&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/voice?preset=RWY%2015&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/text?preset=RWY%2015&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/voice?preset=RWY%2015&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "44698fc6-289a-4290-97d5-d4f891c4df71",
+          "id": "a1b0ab0a-7b69-4d19-9d33-82a3f1c518e6",
           "name": "RWY 26",
           "airportConditions": "APCH RNAV RWY 26. LDG AND DEP RWY 26.",
-          "template": "CYYR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYR ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/text?preset=RWY%2026&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/voice?preset=RWY%2026&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/text?preset=RWY%2026&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/voice?preset=RWY%2026&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         },
         {
-          "id": "a713fcb4-c2ea-4bd6-bf81-d7f6697aaa0f",
+          "id": "f5ab6e92-a48b-4193-bd93-62abc3ef93c0",
           "name": "RWY 33",
           "airportConditions": "APCH RNAV RWY 33. LDG AND DEP RWY 33.",
-          "template": "CYYR ATIS [ATIS_CODE]\u00a0[OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
+          "template": "CYYR ATIS [ATIS_CODE] [OBS_TIME] [FULL_WX_STRING] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": true,
-            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/text?preset=RWY%2033&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams",
-            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/voice?preset=RWY%2033&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&arptcond=$arptcond&notams=$notams"
+            "textUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/text?preset=RWY%2033&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1",
+            "voiceUrl": "https://atfm.momentaryshutter.com/api/v1/atis/CYYR/voice?preset=RWY%2033&metar=$metar&letter=$atiscode&arr=$arrrwy&dep=$deprwy&plain=1"
           }
         }
       ],
@@ -18832,13 +18753,7 @@
           "voice": "DECEMBER"
         }
       ],
-      "airportConditionDefinitions": [
-        {
-          "text": "PDC/DCL AVAIL FRM CZQM",
-          "ordinal": 1,
-          "enabled": true
-        }
-      ],
+      "airportConditionDefinitions": [],
       "notamDefinitions": [],
       "datisTextReplacements": [],
       "datisPrependAirportConditions": "",
