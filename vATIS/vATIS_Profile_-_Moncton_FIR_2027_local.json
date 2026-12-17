@@ -2,7 +2,7 @@
   "name": "Moncton FIR 2027",
   "id": "991b99b5-81f0-45c8-bb88-704e155a43fd",
   "updateUrl": "https://raw.githubusercontent.com/skyelaird/CZQM-vACC/main/vATIS/vATIS_Profile_-_Moncton_FIR_2027.json",
-  "updateSerial": 2026121601,
+  "updateSerial": 2026121701,
   "stations": [
     {
       "id": "29050d91-3e64-4ef9-88ef-efc22e254940",
@@ -2784,12 +2784,12 @@
         {
           "text": "XPGUARD STOP BARS IN USE, SEE XPGUARD.NET.",
           "ordinal": 4,
-          "enabled": true
+          "enabled": false
         },
         {
           "text": "ATFM IN USE, UPDATE YOUR TOBT AT VATS.IM/VDGS.",
           "ordinal": 5,
-          "enabled": true
+          "enabled": false
         }
       ],
       "notamDefinitions": [
@@ -5092,7 +5092,7 @@
         {
           "id": "c3ac7d18-8da4-44f7-adb3-0b6e2eeb96e4",
           "name": "RWY 08",
-          "airportConditions": "APCH RNAV RWY 08. LDG AND DEP RWY 08.",
+          "airportConditions": "APCH RNAV RWY 08, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 08.",
           "template": "CYZX ATIS [ATIS_CODE] [OBS_TIME] [WIND] [VIS] [PRESENT_WX] [CLOUDS] [TEMP] [DEW] [PRESSURE] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
@@ -5104,7 +5104,7 @@
         {
           "id": "1af97a28-ce40-40f2-a36f-46cb67f9b775",
           "name": "RWY 12",
-          "airportConditions": "APCH RNAV RWY 12. LDG AND DEP RWY 12.",
+          "airportConditions": "APCH RNAV RWY 12, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 12.",
           "template": "CYZX ATIS [ATIS_CODE] [OBS_TIME] [WIND] [VIS] [PRESENT_WX] [CLOUDS] [TEMP] [DEW] [PRESSURE] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
@@ -5128,7 +5128,7 @@
         {
           "id": "69f3c1ae-7d98-4bdf-a9c9-c95ef52bb123",
           "name": "RWY 30",
-          "airportConditions": "APCH RNAV RWY 30. LDG AND DEP RWY 30.",
+          "airportConditions": "APCH RNAV RWY 30, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 30.",
           "template": "CYZX ATIS [ATIS_CODE] [OBS_TIME] [WIND] [VIS] [PRESENT_WX] [CLOUDS] [TEMP] [DEW] [PRESSURE] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
@@ -10528,7 +10528,7 @@
         {
           "id": "a91a99f6-79a3-4ba0-9326-97476e48d0ee",
           "name": "RWY 33",
-          "airportConditions": "APCH RNAV Y RWY 33. LDG AND DEP RWY 33.",
+          "airportConditions": "APCH RNAV Y RWY 33, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 33.",
           "template": "CYFC ATIS [ATIS_CODE] [OBS_TIME] [WIND] [VIS] [PRESENT_WX] [CLOUDS] [TEMP] [DEW] [PRESSURE] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
@@ -13642,7 +13642,7 @@
         {
           "text": "XPGUARD STOP BARS IN USE, SEE XPGUARD.NET.",
           "ordinal": 4,
-          "enabled": true
+          "enabled": false
         }
       ],
       "notamDefinitions": [
@@ -15969,7 +15969,7 @@
         {
           "id": "5870ceb8-a084-4f45-8d54-fe8d246e16b3",
           "name": "RWY 21",
-          "airportConditions": "APCH RNAV RWY 21. LDG AND DEP RWY 21.",
+          "airportConditions": "APCH RNAV RWY 21, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 21.",
           "template": "CYQX ATIS [ATIS_CODE] [OBS_TIME] [WIND] [VIS] [PRESENT_WX] [CLOUDS] [TEMP] [DEW] [PRESSURE] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
@@ -15981,7 +15981,7 @@
         {
           "id": "efd120a4-eb8e-4a1d-af8d-2ed29d6edf24",
           "name": "RWY 31",
-          "airportConditions": "APCH RNAV RWY 31. LDG AND DEP RWY 31.",
+          "airportConditions": "APCH RNAV RWY 31, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 31.",
           "template": "CYQX ATIS [ATIS_CODE] [OBS_TIME] [WIND] [VIS] [PRESENT_WX] [CLOUDS] [TEMP] [DEW] [PRESSURE] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
@@ -18639,7 +18639,7 @@
         {
           "id": "7e2cd84d-a8cc-4709-a8cf-a1402a3f1fdb",
           "name": "RWY 15",
-          "airportConditions": "APCH RNAV RWY 15. LDG AND DEP RWY 15.",
+          "airportConditions": "APCH RNAV RWY 15, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 15.",
           "template": "CYYR ATIS [ATIS_CODE] [OBS_TIME] [WIND] [VIS] [PRESENT_WX] [CLOUDS] [TEMP] [DEW] [PRESSURE] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
@@ -18651,7 +18651,7 @@
         {
           "id": "a1b0ab0a-7b69-4d19-9d33-82a3f1c518e6",
           "name": "RWY 26",
-          "airportConditions": "APCH RNAV RWY 26. LDG AND DEP RWY 26.",
+          "airportConditions": "APCH RNAV RWY 26, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 26.",
           "template": "CYYR ATIS [ATIS_CODE] [OBS_TIME] [WIND] [VIS] [PRESENT_WX] [CLOUDS] [TEMP] [DEW] [PRESSURE] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,
@@ -18663,7 +18663,7 @@
         {
           "id": "f5ab6e92-a48b-4193-bd93-62abc3ef93c0",
           "name": "RWY 33",
-          "airportConditions": "APCH RNAV RWY 33. LDG AND DEP RWY 33.",
+          "airportConditions": "APCH RNAV RWY 33, INFORM ATC OF REQ APCH ON INITIAL CTC. LDG AND DEP RWY 33.",
           "template": "CYYR ATIS [ATIS_CODE] [OBS_TIME] [WIND] [VIS] [PRESENT_WX] [CLOUDS] [TEMP] [DEW] [PRESSURE] [ARPT_COND] [NOTAMS]",
           "externalGenerator": {
             "enabled": false,

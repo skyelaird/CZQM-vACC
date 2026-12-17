@@ -42,7 +42,9 @@ AIRPORTS = {
 CENTRE_VOICE = {"CZQM": "MONCTON CENTRE", "CZQX": "GANDER CENTRE"}
 
 # Approaches advertised per runway (checked against AIRAC 2612 navdata).
-# More than one option -> pilots are asked for their requested approach (MATS 2.13 RNAV Approaches on ATIS).
+# RNAV advertised -> pilots inform ATC of their requested approach on initial contact (MATS 2.13
+# "RNAV Approaches on ATIS"). Wording stays generic ("ATC", no unit or frequency): vACC positions
+# and frequencies differ from real world, and the line keeps its MATS place before the runways.
 APCH = {
     "CYHZ": {"05": "RNAV Z OR Y OR LOC", "14": "RNAV Z OR Y OR ILS", "23": "RNAV Z OR Y OR ILS", "32": "RNAV Z OR Y"},
     "CYZX": {"08": "RNAV", "12": "RNAV", "26": "RNAV OR ILS", "30": "RNAV"},
@@ -77,13 +79,12 @@ def preset_text(icao, name):
         dep = [r for r, f in rwys if f == "D"][0]
         arr = [r for r, f in rwys if f == "A"][0]
         a = APCH[icao][arr]
-        req = f", {REQ}" if " OR " in a else ""
+        req = f", {REQ}" if "RNAV" in a else ""
         return f"APCH {a} RWY {arr}{req}. LDG RWY {arr}, DEP RWY {dep}."
     rs = [r for r, _ in rwys]
     parts = [f"{APCH[icao][r]} RWY {r}" for r in rs]
-    choice = len(rs) > 1 or " OR " in parts[0]
     apch = "APCH " + ", ".join(parts)
-    if choice:
+    if any("RNAV" in APCH[icao][r] for r in rs):
         apch += (", " if len(rs) == 1 else ". ") + REQ
     rw = " AND ".join(rs)
     return f"{apch}. LDG AND DEP RWY {rw}."
@@ -224,13 +225,13 @@ def definitions(icao, old):
     # Stop bars (XPGuard) where the profile had them, same wording everywhere.
     xp = [x for x in old if "XPGUARD" in (x.get("text") or "")]
     if xp:
-        add("XPGUARD STOP BARS IN USE, SEE XPGUARD.NET.", enabled=xp[0].get("enabled", True))
+        add("XPGUARD STOP BARS IN USE, SEE XPGUARD.NET.", enabled=False)  # off by default: most controllers don't run it
         pats.append((r"XPGUARD STOP BARS IN USE, SEE XPGUARD\.NET\.",
                      "STOP BARS IN USE."))
     # ATFM tool notice, kept as it was set (on/off), spoken properly.
     at = [x for x in old if re.search(r"\bATFM\b|FLOW MANAGEMENT", x.get("text") or "")]
     if at:
-        add("ATFM IN USE, UPDATE YOUR TOBT AT VATS.IM/VDGS.", enabled=at[0].get("enabled", True))
+        add("ATFM IN USE, UPDATE YOUR TOBT AT VATS.IM/VDGS.", enabled=False)  # off by default: tick when ATFM is running
         pats.append((r"ATFM IN USE, UPDATE YOUR TOBT AT VATS\.IM/VDGS\.",
                      "AIR TRAFFIC FLOW MANAGEMENT IN USE, UPDATE YOUR TARGET OFF BLOCK TIME, SEE VATS DOT I M SLASH V D G S."))
     # Low visibility (MATS 2.13 item 8): a NOTAM definition so it follows the RSC, at the
