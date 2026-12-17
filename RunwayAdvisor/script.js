@@ -1,5 +1,7 @@
 // METAR Runway Advisor — CZQM/CZQX FIR
-// METARs: VATSIM (same source as vATIS), AVWX only as a backup.
+// METARs: atfm-tools /api/v1/metar (VATSIM, the report vATIS broadcasts; AVWX backup
+// server-side, so no key in this page). Direct VATSIM if atfm-tools can't be reached.
+// Hosted at https://atfm.momentaryshutter.com/runway-advisor/ (mirrored from this repo).
 // Card-based view with:
 //  - MATS runway limits (TW ≤ 5kt, XW ≤ 25 dry / 15 wet)
 //  - Wet detection from METAR wx_codes
@@ -11,7 +13,6 @@
 const mainAirports = ["CYHZ", "CYYT", "CYFC", "CYQM", "CYSJ", "CYQX", "CYZX", "CYYG", "CYYR"];
 const secondaryAirports = ["CYQI", "CYAY", "CYDF", "CYJT", "LFVP"];
 const magneticVariation = 18; // West variation for E Canada — add to true wind
-const AVWX_TOKEN = 'vmtkb1D8Tuva2Jw2tXihWcKE3m2sfDJkySBZygVx82I';
 
 const PRECIP_CODES = ['RA','SN','DZ','TS','SH','FZ','GR','GS','PL','IC','UP'];
 const MAX_TAILWIND = 5;
@@ -460,29 +461,30 @@ function isWet(data) {
 }
 
 // ---------------------------------------------------------------------------
-// METAR source: VATSIM first, AVWX only as a backup.
-// VATSIM's METAR service is what vATIS (and so every ATIS) uses, so the
-// advisor reads the same report the ATIS broadcasts. AVWX is used only when
-// VATSIM returns nothing for an airport; the card then shows "AVWX backup".
-// parseMetar() builds the subset of AVWX's JSON this page reads.
-// ---------------------------------------------------------------------------
+// METAR source: atfm-tools /api/v1/metar first - the VATSIM report (what the
+// ATIS broadcasts), AVWX only server-side when VATSIM has nothing, so the card
+// still shows "AVWX backup" then. Same source and decoder as the atfm-tools AAR
+// page (src/Ingestion/MetarFeed.php is the PHP twin of parseMetar() below - keep
+// them in step). If atfm-tools can't be reached, VATSIM is read directly.
 const VATSIM_METAR_URL = 'https://metar.vatsim.net/';
+const ATFM_BASE = location.hostname === 'atfm.momentaryshutter.com' ? '' : 'https://atfm.momentaryshutter.com';
 
 async function fetchMetar(icao) {
+    // 1. atfm-tools: same report and decoder as its AAR page (relative when hosted there).
     try {
-        const r = await fetch(VATSIM_METAR_URL + encodeURIComponent(icao), { cache: 'no-store' });
+        const r = await fetch(ATFM_BASE + '/api/v1/metar/' + encodeURIComponent(icao), { cache: 'no-store' });
         if (r.ok) {
-            const raw = (await r.text()).trim().split('\n')[0].trim();
-            if (raw.startsWith(icao + ' ')) {
-                const d = parseMetar(raw);
-                if (d) { d.source = 'VATSIM'; return d; }
-            }
+            const d = await r.json();
+            if (d && d.wind_speed) return d;
         }
-    } catch (e) { /* fall through to the backup feed */ }
-    const r = await fetch(`https://avwx.rest/api/metar/${icao}?token=${AVWX_TOKEN}`);
+    } catch (e) { /* fall through to VATSIM direct */ }
+    // 2. VATSIM direct, decoded here.
+    const r = await fetch(VATSIM_METAR_URL + encodeURIComponent(icao), { cache: 'no-store' });
     if (!r.ok) throw new Error(`Failed to fetch METAR for ${icao}`);
-    const d = await r.json();
-    d.source = 'AVWX';
+    const raw = (await r.text()).trim().split('\n')[0].trim();
+    const d = raw.startsWith(icao + ' ') ? parseMetar(raw) : null;
+    if (!d) throw new Error(`No METAR for ${icao}`);
+    d.source = 'VATSIM';
     return d;
 }
 
