@@ -29,17 +29,37 @@ PROFILE = Path(__file__).resolve().parent.parent / "vATIS_Profile_-_Moncton_FIR_
 # name: spoken aerodrome name. var: magnetic variation applied to the wind (deg W). vATIS adds it
 # without rounding, and the ATIS gives the wind to the nearest 10 degrees, so this is the CFS
 # variation (17-20 W here) rounded to 10: 20 everywhere.
-# fir: centre for PDC; backup: centre covering it when the first is offline.
 AIRPORTS = {
-    "CYHZ": dict(name="HALIFAX INTERNATIONAL", city="HALIFAX", var=20, fir="CZQM", backup=None, lvp=True),
-    "CYZX": dict(name="GREENWOOD", city="GREENWOOD", var=20, fir="CZQM", backup=None, lvp=False),
-    "CYQM": dict(name="MONCTON INTERNATIONAL", city="MONCTON", var=20, fir="CZQM", backup=None, lvp=False),
-    "CYFC": dict(name="FREDERICTON INTERNATIONAL", city="FREDERICTON", var=20, fir="CZQM", backup=None, lvp=False),
-    "CYYT": dict(name="SAINT JOHNS INTERNATIONAL", city="SAINT JOHNS", var=20, fir="CZQX", backup="CZQM", lvp=True),
-    "CYQX": dict(name="GANDER INTERNATIONAL", city="GANDER", var=20, fir="CZQX", backup="CZQM", lvp=False),
-    "CYYR": dict(name="GOOSE BAY", city="GOOSE BAY", var=20, fir="CZQX", backup="CZQM", lvp=False),
+    "CYHZ": dict(name="HALIFAX INTERNATIONAL", city="HALIFAX", var=20, lvp=True),
+    "CYZX": dict(name="GREENWOOD", city="GREENWOOD", var=20, lvp=False),
+    "CYQM": dict(name="MONCTON INTERNATIONAL", city="MONCTON", var=20, lvp=False),
+    "CYFC": dict(name="FREDERICTON INTERNATIONAL", city="FREDERICTON", var=20, lvp=False),
+    "CYYT": dict(name="SAINT JOHNS INTERNATIONAL", city="SAINT JOHNS", var=20, lvp=True),
+    "CYQX": dict(name="GANDER INTERNATIONAL", city="GANDER", var=20, lvp=False),
+    "CYYR": dict(name="GOOSE BAY", city="GOOSE BAY", var=20, lvp=False),
 }
-CENTRE_VOICE = {"CZQM": "MONCTON CENTRE", "CZQX": "GANDER CENTRE"}
+# Who owns each airport, in EuroScope's order: the owner chains of the airport's DEL, GND and TWR
+# sectors in the vACC .ese (CZQQ-CZQM-CZQX 2605-0001). The first one online owns the airport, so it
+# is the unit that would issue a PDC. Local DEL/GND/TWR take a wildcard (relief logins such as
+# CYHZ_1_TWR); every other position is matched exactly, because high, oceanic and specialty
+# sectors with the same prefix (CZQM_1_CTR, CZQM_DG_CTR, CYHZ_FI_APP ...) own no airport.
+OWNERS = {
+    "CYHZ": ["CYHZ_*DEL", "CYHZ_*GND", "CYHZ_*TWR", "CYHZ_APP", "CZQM_L_APP", "CZQM_CTR", "CZQX_CTR"],
+    "CYZX": ["CYZX_*DEL", "CYZX_*GND", "CYZX_*TWR", "CYZX_APP", "CYHZ_APP", "CZQM_L_APP", "CZQM_CTR", "CZQX_CTR"],
+    "CYQM": ["CYQM_*GND", "CYQM_*TWR", "CYQM_APP", "CYSJ_APP", "CZQM_L_APP", "CZQM_CTR", "CZQX_CTR",
+             "CZQM_C_CTR", "CZQM_R_CTR"],
+    "CYFC": ["CYFC_*GND", "CYFC_*TWR", "CYSJ_APP", "CYQM_APP", "CZQM_L_APP", "CZQM_CTR", "CZQX_CTR"],
+    "CYYT": ["CYYT_*GND", "CYYT_*TWR", "CYYT_APP", "CZQX_L_CTR", "CZQX_S_CTR", "CZQX_CTR", "CZQX_N_CTR",
+             "CZQM_CTR", "CZQM_R_CTR"],
+    "CYQX": ["CYQX_*GND", "CYQX_*TWR", "CYQX_APP", "CZQX_L_CTR", "CZQX_S_CTR", "CZQX_N_CTR", "CZQX_CTR",
+             "CZQM_CTR", "CZQM_R_CTR"],
+    "CYYR": ["CYYR_*DEL", "CYYR_*GND", "CYYR_*TWR", "CYYR_APP", "CZQX_L_CTR", "CZQX_N_CTR", "CZQX_CTR",
+             "CZQM_CTR", "CZQM_R_CTR"],
+}
+# PDC is offered "FROM" the owning unit's callsign prefix (the station a pilot asks by datalink).
+UNIT_VOICE = {"CYHZ": "HALIFAX", "CYZX": "GREENWOOD", "CYQM": "MONCTON", "CYSJ": "SAINT JOHN",
+              "CYFC": "FREDERICTON", "CYYT": "SAINT JOHNS", "CYQX": "GANDER", "CYYR": "GOOSE BAY",
+              "CZQM": "MONCTON CENTRE", "CZQX": "GANDER CENTRE"}
 
 # Approaches advertised per runway (checked against AIRAC 2612 navdata).
 # RNAV advertised -> pilots inform ATC of their requested approach on initial contact (MATS 2.13
@@ -194,7 +214,6 @@ LAHSO = {"CYHZ": None, "CYQM": ("29", "24")}
 # ---------------------------------------------------------------- airport conditions
 def definitions(icao, old):
     a = AIRPORTS[icao]
-    local = ", ".join(f"{icao}_*{u}" for u in ("DEL", "GND", "TWR", "APP"))
     defs, pats = [], []
 
     def add(text, cond=None, wx=None, enabled=True):
@@ -210,18 +229,22 @@ def definitions(icao, old):
         pair = LAHSO[icao]
         hs = f" LDG RWY {pair[0]} HOLD SHORT RWY {pair[1]}," if pair else ""
         add(f"LAHSO IN EFFECT,{hs} INFORM ATC ON INITIAL CTC IF UNABLE.", wx=LAHSO_WX, enabled=False)
-    # One PDC line at a time: the airport's own unit, else its centre, else the backup centre.
-    add(f"DATALINK PDC AVBL FRM {icao}.", cond=local)
-    pats.append((rf"DATALINK PDC AVBL FRM {icao}\.",
-                 f"PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM {a['city']}."))
-    add(f"DATALINK PDC AVBL FRM {a['fir']}.", cond=f"{a['fir']}_*CTR NOT ({local})")
-    pats.append((rf"DATALINK PDC AVBL FRM {a['fir']}\.",
-                 f"PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM {CENTRE_VOICE[a['fir']]}."))
-    if a["backup"]:
-        b = a["backup"]
-        add(f"DATALINK PDC AVBL FRM {b}.", cond=f"{b}_*CTR NOT ({a['fir']}_*CTR, {local})")
-        pats.append((rf"DATALINK PDC AVBL FRM {b}\.",
-                     f"PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM {CENTRE_VOICE[b]}."))
+    # One PDC line at a time, from whichever unit owns the airport (OWNERS order).
+    chain = OWNERS[icao]
+    units = []                       # prefix -> list of "(these) NOT (earlier)" terms
+    for i, cs in enumerate(chain):
+        unit = cs.split("_")[0]
+        if not units or units[-1][0] != unit:
+            units.append((unit, [], chain[:i]))
+        units[-1][1].append(cs)
+    terms = {}
+    for unit, mine, earlier in units:
+        t = "(" + ", ".join(mine) + ")" + (" NOT (" + ", ".join(earlier) + ")" if earlier else "")
+        terms.setdefault(unit, []).append(t)
+    for unit, ts in terms.items():
+        add(f"DATALINK PDC AVBL FRM {unit}.", cond=ts[0] if len(ts) == 1 else " OR ".join(f"({t})" for t in ts))
+        pats.append((rf"DATALINK PDC AVBL FRM {unit}\.",
+                     f"PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM {UNIT_VOICE[unit]}."))
     # Stop bars (XPGuard) where the profile had them, same wording everywhere.
     xp = [x for x in old if "XPGUARD" in (x.get("text") or "")]
     if xp:

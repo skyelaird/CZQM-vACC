@@ -79,9 +79,12 @@ tables at the top of that script, not the profile, then run it.
 
 - Approaches per runway come from the `APCH` table (AIRAC navdata). More than
   one approach on offer → "INFORM ATC OF REQ APCH ON INITIAL CTC".
-- PDC: one line at a time — the airport's own unit (DEL/GND/TWR/APP) if
-  online, else its centre, else the backup centre (CZQM for Gander airports).
-  Callsigns use wildcards (`CZQM_*CTR`), so split sectors count.
+- PDC: one line at a time, from the unit that owns the airport — the owner
+  chains of the airport's DEL/GND/TWR sectors in the vACC .ese (`OWNERS`
+  table), first online wins. Exact callsigns, so high and specialty sectors
+  (CZQM_1_CTR, CZQM_DG_CTR, CYHZ_FI_APP …) never trigger it; relief logins of
+  the airport's own DEL/GND/TWR (CYHZ_1_TWR) do. Update `OWNERS` when the
+  .ese ownership changes.
 - LAHSO: ticked by the controller, and shown only with ceiling ≥ 1000 ft,
   visibility ≥ 3 SM and no precipitation reported.
 - Low visibility procedures (CYHZ, CYYT): automatic from RVR, placed after the

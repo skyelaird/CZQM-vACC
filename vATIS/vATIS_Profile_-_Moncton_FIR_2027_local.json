@@ -2,7 +2,7 @@
   "name": "Moncton FIR 2027",
   "id": "991b99b5-81f0-45c8-bb88-704e155a43fd",
   "updateUrl": "https://raw.githubusercontent.com/skyelaird/CZQM-vACC/main/vATIS/vATIS_Profile_-_Moncton_FIR_2027.json",
-  "updateSerial": 2026121701,
+  "updateSerial": 2026121702,
   "stations": [
     {
       "id": "29050d91-3e64-4ef9-88ef-efc22e254940",
@@ -2602,6 +2602,11 @@
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM MONCTON CENTRE."
         },
         {
+          "pattern": "DATALINK PDC AVBL FRM CZQX\\.",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GANDER CENTRE."
+        },
+        {
           "pattern": "XPGUARD STOP BARS IN USE, SEE XPGUARD\\.NET\\.",
           "text": "$0",
           "voice": "STOP BARS IN USE."
@@ -2773,22 +2778,28 @@
           "text": "DATALINK PDC AVBL FRM CYHZ.",
           "ordinal": 2,
           "enabled": true,
-          "onlineCondition": "CYHZ_*DEL, CYHZ_*GND, CYHZ_*TWR, CYHZ_*APP"
+          "onlineCondition": "(CYHZ_*DEL, CYHZ_*GND, CYHZ_*TWR, CYHZ_APP)"
         },
         {
           "text": "DATALINK PDC AVBL FRM CZQM.",
           "ordinal": 3,
           "enabled": true,
-          "onlineCondition": "CZQM_*CTR NOT (CYHZ_*DEL, CYHZ_*GND, CYHZ_*TWR, CYHZ_*APP)"
+          "onlineCondition": "(CZQM_L_APP, CZQM_CTR) NOT (CYHZ_*DEL, CYHZ_*GND, CYHZ_*TWR, CYHZ_APP)"
+        },
+        {
+          "text": "DATALINK PDC AVBL FRM CZQX.",
+          "ordinal": 4,
+          "enabled": true,
+          "onlineCondition": "(CZQX_CTR) NOT (CYHZ_*DEL, CYHZ_*GND, CYHZ_*TWR, CYHZ_APP, CZQM_L_APP, CZQM_CTR)"
         },
         {
           "text": "XPGUARD STOP BARS IN USE, SEE XPGUARD.NET.",
-          "ordinal": 4,
+          "ordinal": 5,
           "enabled": false
         },
         {
           "text": "ATFM IN USE, UPDATE YOUR TOBT AT VATS.IM/VDGS.",
-          "ordinal": 5,
+          "ordinal": 6,
           "enabled": false
         }
       ],
@@ -5312,9 +5323,19 @@
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GREENWOOD."
         },
         {
+          "pattern": "DATALINK PDC AVBL FRM CYHZ\\.",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM HALIFAX."
+        },
+        {
           "pattern": "DATALINK PDC AVBL FRM CZQM\\.",
           "text": "$0",
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM MONCTON CENTRE."
+        },
+        {
+          "pattern": "DATALINK PDC AVBL FRM CZQX\\.",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GANDER CENTRE."
         },
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6]) ([^,.]+)\\.",
@@ -5467,13 +5488,25 @@
           "text": "DATALINK PDC AVBL FRM CYZX.",
           "ordinal": 1,
           "enabled": true,
-          "onlineCondition": "CYZX_*DEL, CYZX_*GND, CYZX_*TWR, CYZX_*APP"
+          "onlineCondition": "(CYZX_*DEL, CYZX_*GND, CYZX_*TWR, CYZX_APP)"
+        },
+        {
+          "text": "DATALINK PDC AVBL FRM CYHZ.",
+          "ordinal": 2,
+          "enabled": true,
+          "onlineCondition": "(CYHZ_APP) NOT (CYZX_*DEL, CYZX_*GND, CYZX_*TWR, CYZX_APP)"
         },
         {
           "text": "DATALINK PDC AVBL FRM CZQM.",
-          "ordinal": 2,
+          "ordinal": 3,
           "enabled": true,
-          "onlineCondition": "CZQM_*CTR NOT (CYZX_*DEL, CYZX_*GND, CYZX_*TWR, CYZX_*APP)"
+          "onlineCondition": "(CZQM_L_APP, CZQM_CTR) NOT (CYZX_*DEL, CYZX_*GND, CYZX_*TWR, CYZX_APP, CYHZ_APP)"
+        },
+        {
+          "text": "DATALINK PDC AVBL FRM CZQX.",
+          "ordinal": 4,
+          "enabled": true,
+          "onlineCondition": "(CZQX_CTR) NOT (CYZX_*DEL, CYZX_*GND, CYZX_*TWR, CYZX_APP, CYHZ_APP, CZQM_L_APP, CZQM_CTR)"
         }
       ],
       "notamDefinitions": [],
@@ -8031,9 +8064,19 @@
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM MONCTON."
         },
         {
+          "pattern": "DATALINK PDC AVBL FRM CYSJ\\.",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM SAINT JOHN."
+        },
+        {
           "pattern": "DATALINK PDC AVBL FRM CZQM\\.",
           "text": "$0",
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM MONCTON CENTRE."
+        },
+        {
+          "pattern": "DATALINK PDC AVBL FRM CZQX\\.",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GANDER CENTRE."
         },
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6]) ([^,.]+)\\.",
@@ -8192,13 +8235,25 @@
           "text": "DATALINK PDC AVBL FRM CYQM.",
           "ordinal": 2,
           "enabled": true,
-          "onlineCondition": "CYQM_*DEL, CYQM_*GND, CYQM_*TWR, CYQM_*APP"
+          "onlineCondition": "(CYQM_*GND, CYQM_*TWR, CYQM_APP)"
+        },
+        {
+          "text": "DATALINK PDC AVBL FRM CYSJ.",
+          "ordinal": 3,
+          "enabled": true,
+          "onlineCondition": "(CYSJ_APP) NOT (CYQM_*GND, CYQM_*TWR, CYQM_APP)"
         },
         {
           "text": "DATALINK PDC AVBL FRM CZQM.",
-          "ordinal": 3,
+          "ordinal": 4,
           "enabled": true,
-          "onlineCondition": "CZQM_*CTR NOT (CYQM_*DEL, CYQM_*GND, CYQM_*TWR, CYQM_*APP)"
+          "onlineCondition": "((CZQM_L_APP, CZQM_CTR) NOT (CYQM_*GND, CYQM_*TWR, CYQM_APP, CYSJ_APP)) OR ((CZQM_C_CTR, CZQM_R_CTR) NOT (CYQM_*GND, CYQM_*TWR, CYQM_APP, CYSJ_APP, CZQM_L_APP, CZQM_CTR, CZQX_CTR))"
+        },
+        {
+          "text": "DATALINK PDC AVBL FRM CZQX.",
+          "ordinal": 5,
+          "enabled": true,
+          "onlineCondition": "(CZQX_CTR) NOT (CYQM_*GND, CYQM_*TWR, CYQM_APP, CYSJ_APP, CZQM_L_APP, CZQM_CTR)"
         }
       ],
       "notamDefinitions": [],
@@ -10716,9 +10771,24 @@
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM FREDERICTON."
         },
         {
+          "pattern": "DATALINK PDC AVBL FRM CYSJ\\.",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM SAINT JOHN."
+        },
+        {
+          "pattern": "DATALINK PDC AVBL FRM CYQM\\.",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM MONCTON."
+        },
+        {
           "pattern": "DATALINK PDC AVBL FRM CZQM\\.",
           "text": "$0",
           "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM MONCTON CENTRE."
+        },
+        {
+          "pattern": "DATALINK PDC AVBL FRM CZQX\\.",
+          "text": "$0",
+          "voice": "PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM GANDER CENTRE."
         },
         {
           "pattern": "RSC (\\d{1,2}[LCR]?) ([0-6])/([0-6])/([0-6]) ([^,.]+)\\.",
@@ -10871,13 +10941,31 @@
           "text": "DATALINK PDC AVBL FRM CYFC.",
           "ordinal": 1,
           "enabled": true,
-          "onlineCondition": "CYFC_*DEL, CYFC_*GND, CYFC_*TWR, CYFC_*APP"
+          "onlineCondition": "(CYFC_*GND, CYFC_*TWR)"
+        },
+        {
+          "text": "DATALINK PDC AVBL FRM CYSJ.",
+          "ordinal": 2,
+          "enabled": true,
+          "onlineCondition": "(CYSJ_APP) NOT (CYFC_*GND, CYFC_*TWR)"
+        },
+        {
+          "text": "DATALINK PDC AVBL FRM CYQM.",
+          "ordinal": 3,
+          "enabled": true,
+          "onlineCondition": "(CYQM_APP) NOT (CYFC_*GND, CYFC_*TWR, CYSJ_APP)"
         },
         {
           "text": "DATALINK PDC AVBL FRM CZQM.",
-          "ordinal": 2,
+          "ordinal": 4,
           "enabled": true,
-          "onlineCondition": "CZQM_*CTR NOT (CYFC_*DEL, CYFC_*GND, CYFC_*TWR, CYFC_*APP)"
+          "onlineCondition": "(CZQM_L_APP, CZQM_CTR) NOT (CYFC_*GND, CYFC_*TWR, CYSJ_APP, CYQM_APP)"
+        },
+        {
+          "text": "DATALINK PDC AVBL FRM CZQX.",
+          "ordinal": 5,
+          "enabled": true,
+          "onlineCondition": "(CZQX_CTR) NOT (CYFC_*GND, CYFC_*TWR, CYSJ_APP, CYQM_APP, CZQM_L_APP, CZQM_CTR)"
         }
       ],
       "notamDefinitions": [],
@@ -13625,19 +13713,19 @@
           "text": "DATALINK PDC AVBL FRM CYYT.",
           "ordinal": 1,
           "enabled": true,
-          "onlineCondition": "CYYT_*DEL, CYYT_*GND, CYYT_*TWR, CYYT_*APP"
+          "onlineCondition": "(CYYT_*GND, CYYT_*TWR, CYYT_APP)"
         },
         {
           "text": "DATALINK PDC AVBL FRM CZQX.",
           "ordinal": 2,
           "enabled": true,
-          "onlineCondition": "CZQX_*CTR NOT (CYYT_*DEL, CYYT_*GND, CYYT_*TWR, CYYT_*APP)"
+          "onlineCondition": "(CZQX_L_CTR, CZQX_S_CTR, CZQX_CTR, CZQX_N_CTR) NOT (CYYT_*GND, CYYT_*TWR, CYYT_APP)"
         },
         {
           "text": "DATALINK PDC AVBL FRM CZQM.",
           "ordinal": 3,
           "enabled": true,
-          "onlineCondition": "CZQM_*CTR NOT (CZQX_*CTR, CYYT_*DEL, CYYT_*GND, CYYT_*TWR, CYYT_*APP)"
+          "onlineCondition": "(CZQM_CTR, CZQM_R_CTR) NOT (CYYT_*GND, CYYT_*TWR, CYYT_APP, CZQX_L_CTR, CZQX_S_CTR, CZQX_CTR, CZQX_N_CTR)"
         },
         {
           "text": "XPGUARD STOP BARS IN USE, SEE XPGUARD.NET.",
@@ -16325,19 +16413,19 @@
           "text": "DATALINK PDC AVBL FRM CYQX.",
           "ordinal": 1,
           "enabled": true,
-          "onlineCondition": "CYQX_*DEL, CYQX_*GND, CYQX_*TWR, CYQX_*APP"
+          "onlineCondition": "(CYQX_*GND, CYQX_*TWR, CYQX_APP)"
         },
         {
           "text": "DATALINK PDC AVBL FRM CZQX.",
           "ordinal": 2,
           "enabled": true,
-          "onlineCondition": "CZQX_*CTR NOT (CYQX_*DEL, CYQX_*GND, CYQX_*TWR, CYQX_*APP)"
+          "onlineCondition": "(CZQX_L_CTR, CZQX_S_CTR, CZQX_N_CTR, CZQX_CTR) NOT (CYQX_*GND, CYQX_*TWR, CYQX_APP)"
         },
         {
           "text": "DATALINK PDC AVBL FRM CZQM.",
           "ordinal": 3,
           "enabled": true,
-          "onlineCondition": "CZQM_*CTR NOT (CZQX_*CTR, CYQX_*DEL, CYQX_*GND, CYQX_*TWR, CYQX_*APP)"
+          "onlineCondition": "(CZQM_CTR, CZQM_R_CTR) NOT (CYQX_*GND, CYQX_*TWR, CYQX_APP, CZQX_L_CTR, CZQX_S_CTR, CZQX_N_CTR, CZQX_CTR)"
         }
       ],
       "notamDefinitions": [],
@@ -19007,19 +19095,19 @@
           "text": "DATALINK PDC AVBL FRM CYYR.",
           "ordinal": 1,
           "enabled": true,
-          "onlineCondition": "CYYR_*DEL, CYYR_*GND, CYYR_*TWR, CYYR_*APP"
+          "onlineCondition": "(CYYR_*DEL, CYYR_*GND, CYYR_*TWR, CYYR_APP)"
         },
         {
           "text": "DATALINK PDC AVBL FRM CZQX.",
           "ordinal": 2,
           "enabled": true,
-          "onlineCondition": "CZQX_*CTR NOT (CYYR_*DEL, CYYR_*GND, CYYR_*TWR, CYYR_*APP)"
+          "onlineCondition": "(CZQX_L_CTR, CZQX_N_CTR, CZQX_CTR) NOT (CYYR_*DEL, CYYR_*GND, CYYR_*TWR, CYYR_APP)"
         },
         {
           "text": "DATALINK PDC AVBL FRM CZQM.",
           "ordinal": 3,
           "enabled": true,
-          "onlineCondition": "CZQM_*CTR NOT (CZQX_*CTR, CYYR_*DEL, CYYR_*GND, CYYR_*TWR, CYYR_*APP)"
+          "onlineCondition": "(CZQM_CTR, CZQM_R_CTR) NOT (CYYR_*DEL, CYYR_*GND, CYYR_*TWR, CYYR_APP, CZQX_L_CTR, CZQX_N_CTR, CZQX_CTR)"
         }
       ],
       "notamDefinitions": [],
