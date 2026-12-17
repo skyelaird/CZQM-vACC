@@ -79,9 +79,10 @@ tables at the top of that script, not the profile, then run it.
 
 - Approaches per runway come from the `APCH` table (AIRAC navdata). More than
   one approach on offer → "INFORM ATC OF REQ APCH ON INITIAL CTC".
-- PDC: one line at a time — the airport's own unit (DEL/GND/TWR/APP) if
-  online, else its centre, else the backup centre (CZQM for Gander airports).
-  Callsigns use wildcards (`CZQM_*CTR`), so split sectors count.
+- PDC: three lines at every airport, all off by default — the airport's code,
+  CZQM and CDQX (Gander). Whoever runs the ATIS ticks their own logon code if they
+  issue PDC (local controllers may not be equipped, or may be students;
+  centre level only applies when no local is online).
 - LAHSO: ticked by the controller, and shown only with ceiling ≥ 1000 ft,
   visibility ≥ 3 SM and no precipitation reported.
 - Low visibility procedures (CYHZ, CYYT): automatic from RVR, placed after the

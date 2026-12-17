@@ -29,17 +29,17 @@ PROFILE = Path(__file__).resolve().parent.parent / "vATIS_Profile_-_Moncton_FIR_
 # name: spoken aerodrome name. var: magnetic variation applied to the wind (deg W). vATIS adds it
 # without rounding, and the ATIS gives the wind to the nearest 10 degrees, so this is the CFS
 # variation (17-20 W here) rounded to 10: 20 everywhere.
-# fir: centre for PDC; backup: centre covering it when the first is offline.
 AIRPORTS = {
-    "CYHZ": dict(name="HALIFAX INTERNATIONAL", city="HALIFAX", var=20, fir="CZQM", backup=None, lvp=True),
-    "CYZX": dict(name="GREENWOOD", city="GREENWOOD", var=20, fir="CZQM", backup=None, lvp=False),
-    "CYQM": dict(name="MONCTON INTERNATIONAL", city="MONCTON", var=20, fir="CZQM", backup=None, lvp=False),
-    "CYFC": dict(name="FREDERICTON INTERNATIONAL", city="FREDERICTON", var=20, fir="CZQM", backup=None, lvp=False),
-    "CYYT": dict(name="SAINT JOHNS INTERNATIONAL", city="SAINT JOHNS", var=20, fir="CZQX", backup="CZQM", lvp=True),
-    "CYQX": dict(name="GANDER INTERNATIONAL", city="GANDER", var=20, fir="CZQX", backup="CZQM", lvp=False),
-    "CYYR": dict(name="GOOSE BAY", city="GOOSE BAY", var=20, fir="CZQX", backup="CZQM", lvp=False),
+    "CYHZ": dict(name="HALIFAX INTERNATIONAL", city="HALIFAX", var=20, lvp=True),
+    "CYZX": dict(name="GREENWOOD", city="GREENWOOD", var=20, lvp=False),
+    "CYQM": dict(name="MONCTON INTERNATIONAL", city="MONCTON", var=20, lvp=False),
+    "CYFC": dict(name="FREDERICTON INTERNATIONAL", city="FREDERICTON", var=20, lvp=False),
+    "CYYT": dict(name="SAINT JOHNS INTERNATIONAL", city="SAINT JOHNS", var=20, lvp=True),
+    "CYQX": dict(name="GANDER INTERNATIONAL", city="GANDER", var=20, lvp=False),
+    "CYYR": dict(name="GOOSE BAY", city="GOOSE BAY", var=20, lvp=False),
 }
-CENTRE_VOICE = {"CZQM": "MONCTON CENTRE", "CZQX": "GANDER CENTRE"}
+# PDC logon codes: the airport (local controller) or a centre (CZQM / CDQX) when no local is online.
+CENTRE_VOICE = {"CZQM": "MONCTON CENTRE", "CDQX": "GANDER CENTRE"}  # PDC logon codes
 
 # Approaches advertised per runway (checked against AIRAC 2612 navdata).
 # RNAV advertised -> pilots inform ATC of their requested approach on initial contact (MATS 2.13
@@ -194,7 +194,6 @@ LAHSO = {"CYHZ": None, "CYQM": ("29", "24")}
 # ---------------------------------------------------------------- airport conditions
 def definitions(icao, old):
     a = AIRPORTS[icao]
-    local = ", ".join(f"{icao}_*{u}" for u in ("DEL", "GND", "TWR", "APP"))
     defs, pats = [], []
 
     def add(text, cond=None, wx=None, enabled=True):
@@ -210,18 +209,14 @@ def definitions(icao, old):
         pair = LAHSO[icao]
         hs = f" LDG RWY {pair[0]} HOLD SHORT RWY {pair[1]}," if pair else ""
         add(f"LAHSO IN EFFECT,{hs} INFORM ATC ON INITIAL CTC IF UNABLE.", wx=LAHSO_WX, enabled=False)
-    # One PDC line at a time: the airport's own unit, else its centre, else the backup centre.
-    add(f"DATALINK PDC AVBL FRM {icao}.", cond=local)
+    # PDC: ticked by whoever runs the ATIS and issues PDC (a local controller may not be
+    # equipped, or may be a student). Their own logon code: the airport, or CZQM / CDQX at centre level.
+    add(f"DATALINK PDC AVBL FRM {icao}.", enabled=False)
     pats.append((rf"DATALINK PDC AVBL FRM {icao}\.",
                  f"PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM {a['city']}."))
-    add(f"DATALINK PDC AVBL FRM {a['fir']}.", cond=f"{a['fir']}_*CTR NOT ({local})")
-    pats.append((rf"DATALINK PDC AVBL FRM {a['fir']}\.",
-                 f"PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM {CENTRE_VOICE[a['fir']]}."))
-    if a["backup"]:
-        b = a["backup"]
-        add(f"DATALINK PDC AVBL FRM {b}.", cond=f"{b}_*CTR NOT ({a['fir']}_*CTR, {local})")
-        pats.append((rf"DATALINK PDC AVBL FRM {b}\.",
-                     f"PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM {CENTRE_VOICE[b]}."))
+    for c, v in CENTRE_VOICE.items():
+        add(f"DATALINK PDC AVBL FRM {c}.", enabled=False)
+        pats.append((rf"DATALINK PDC AVBL FRM {c}\.", f"PRE DEPARTURE CLEARANCE AVAILABLE BY DATALINK FROM {v}."))
     # Stop bars (XPGuard) where the profile had them, same wording everywhere.
     xp = [x for x in old if "XPGUARD" in (x.get("text") or "")]
     if xp:
