@@ -64,11 +64,38 @@ not published** — vATIS does not send those boxes to an external generator.
 Change runways by changing the preset. If the server can't be reached, vATIS
 reports the error and publishes no ATIS: switch to the standard profile.
 
+## One construct for every station
+
+All seven stations follow one construct, NAV CANADA MATS 2.13 (TWR) *ATIS
+Format*: aerodrome name and letter; weather (time, wind with gusts, visibility,
+weather, sky with ceiling, temperature, dew point, altimeter); approach in use;
+landing and departing runways; airport conditions; RSC; low visibility
+procedures; "INFORM A-T-C THAT YOU HAVE INFORMATION …". No RVR on the ATIS.
+
+`tools/normalize_profile.py` owns that construct: the shared ATIS format, the
+contractions and patterns, the preset names and approach text, and the
+airport-condition definitions (PDC, LAHSO, XPGuard, ATFM, LVP). Change the
+tables at the top of that script, not the profile, then run it.
+
+- Approaches per runway come from the `APCH` table (AIRAC navdata). More than
+  one approach on offer → "INFORM ATC OF REQ APCH ON INITIAL CTC".
+- PDC: one line at a time — the airport's own unit (DEL/GND/TWR/APP) if
+  online, else its centre, else the backup centre (CZQM for Gander airports).
+  Callsigns use wildcards (`CZQM_*CTR`), so split sectors count.
+- LAHSO: ticked by the controller, and shown only with ceiling ≥ 1000 ft,
+  visibility ≥ 3 SM and no precipitation reported.
+- Low visibility procedures (CYHZ, CYYT): automatic from RVR, placed after the
+  RSC.
+- Magnetic variation 20° W at every station: vATIS applies it unrounded and the
+  wind is given to 10°, so the CFS values (17–20° W) round to 20.
+
 ## Notes for editors
 
-- **Edit the standard profile only.** The auto profile is generated from it:
-  run `python3 vATIS/tools/make_auto_profile.py` and commit both files. The
-  publish workflow fails if the auto profile is out of step.
+- **Edit the standard profile only, through the normaliser.**
+  `python3 vATIS/tools/normalize_profile.py`, then
+  `python3 vATIS/tools/make_auto_profile.py`, then copy to `_local`, and
+  commit all three. The publish workflow fails if the standard profile is not
+  normalised or the auto profile is out of step.
 - **Raise `updateSerial` in the standard profile on every change** (format
   `YYYYMMDDnn`, e.g. `2026121402`); the auto profile takes the same serial.
   The workflow fails if a profile changes without a higher serial, because

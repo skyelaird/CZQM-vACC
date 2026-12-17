@@ -29,7 +29,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Check the profiles (valid JSON, update URL, serial raised, auto in step)
+      - name: Check the profiles (normalised, valid JSON, update URL, serial raised, auto in step)
         # vATIS updates an installed profile from its updateUrl only when the
         # published updateSerial is higher, so a changed profile with the same
         # serial would never reach anyone. The auto profile is generated from
@@ -38,6 +38,7 @@ jobs:
         env:
           BEFORE: ${{ github.event.before }}
         run: |
+          python3 vATIS/tools/normalize_profile.py --check
           python3 vATIS/tools/make_auto_profile.py --check
           cmp vATIS/vATIS_Profile_-_Moncton_FIR_2027.json vATIS/vATIS_Profile_-_Moncton_FIR_2027_local.json \
             || { echo "::error::_local.json must be an exact copy of the standard profile"; exit 1; }
