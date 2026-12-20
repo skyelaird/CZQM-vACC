@@ -62,3 +62,7 @@ scratch/
 
 # Office lock files
 ~$*
+
+# Crash dumps and debug symbols (never commit or package)
+*.dmp
+*.pdb
