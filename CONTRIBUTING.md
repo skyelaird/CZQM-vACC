@@ -12,7 +12,7 @@ Found something broken? Let us know!
 **[Open an Issue →](https://github.com/skyelaird/CZQM-vACC/issues/new)**
 
 **When reporting, please include:**
-- Product and version (e.g., "TopSky Complete v0.9.0")
+- GNG package name and AIRAC (e.g., "CZQM-CZQX-FULL-PACKAGE, 2612")
 - EuroScope version
 - Operating system
 - Steps to reproduce
@@ -187,12 +187,7 @@ Fixes #123
 
 ### Adding New Files
 
-**TopSky ASR Profiles:**
-```
-TopSky/source/TS_Beta/ASR/
-├── [POSITION]/              # e.g., YHZ, CTR
-│   └── [POSITION]_[TYPE].asr
-```
+**ASR profiles and settings:** these are maintained in the GNG package, not in this repository. Attach your file to an issue.
 
 **Ground Radar Profiles:**
 ```
@@ -276,8 +271,6 @@ We use labels to organize issues:
 
 By contributing, you agree that your contributions will be licensed under the same license as the project (GPL-3.0).
 
-See [LICENSE](LICENSE) for details.
-
 ---
 
 ## 🙋 Questions?
@@ -310,7 +303,7 @@ Significant contributions may earn:
 
 ## 📧 Contact
 
-**Maintainer:** Joel Laird (VE1ATM)  
+**Maintainer:** Joel Morin (VE1ATM)  
 **VATSIM:** VATCAN Division  
 **vACC:** CZQM/CZQX
 

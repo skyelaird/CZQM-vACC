@@ -10,6 +10,10 @@ and AIRAC dating (YYYY.MM) for data updates.
 
 ## [Unreleased]
 
+### Repository
+- EuroScope packages are now distributed only through [GNG](https://files.aero-nav.com/CZQQ). The TopSky Complete, TopSky Data and Ground Radar releases are obsolete
+- Removed `releases/`, `TopSky/source/TS_Beta/`, the GNG test packages and the release build scripts. They remain in git history
+
 ### RunwayAdvisor — rates and runway selection (aligned with atfm-tools v0.7.83–v0.7.84)
 - Removed the 12/hr departure cap on single-runway A/D configurations: declared single-runway rates now apply as published (e.g. CYHZ 14/32 18/18), and an unmatched A/D runway alternates arrival-departure (ADR = AAR)
 - Runway-separation switch for a single runway used for both arrivals and departures: **AUTO** = IFR rule (departure rolling before the arrival is 2 NM out); **OVR** = tower runway separation, one aircraft on the runway, accepted in VMC only (IFR applies again if the weather drops to IMC). OVR scales the declared rate by a first-principles cycle model (ROT 58 s, line-up 20 s, takeoff roll 36 s, 140 kt final)
