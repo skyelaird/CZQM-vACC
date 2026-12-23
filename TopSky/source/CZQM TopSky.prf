@@ -57,9 +57,9 @@ Sounds	Sound16	\CZQQ\sounds\handoff_refused.wav
 Sounds	Sound17	\CZQQ\sounds\pointout.wav
 Sounds	Sound18	\CZQQ\sounds\startup.wav
 LastSession	callsign	CYHZ_I_TWR
-LastSession	realname	Joel Morin
-LastSession	certificate	810489
-LastSession	password	674368
+LastSession	realname	
+LastSession	certificate	
+LastSession	password	
 LastSession	facility	4
 LastSession	rating	7
 LastSession	server	AUTOMATIC

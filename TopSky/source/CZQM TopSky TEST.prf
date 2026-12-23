@@ -57,9 +57,9 @@ Sounds	Sound16	\TS_Beta\sounds\handoff_refused.wav
 Sounds	Sound17	\TS_Beta\sounds\pointout.wav
 Sounds	Sound18	\TS_Beta\sounds\startup.wav
 LastSession	callsign	CZQM_TMU
-LastSession	realname	Joel Morin
-LastSession	certificate	810489
-LastSession	password	674368
+LastSession	realname	
+LastSession	certificate	
+LastSession	password	
 LastSession	facility	6
 LastSession	rating	7
 LastSession	server	AUTOMATIC
