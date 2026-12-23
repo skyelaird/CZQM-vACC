@@ -1,31 +1,32 @@
 # AIRPORT:A:ArrRwyList:NotArrRwyList:D:DepRwyList:NotDepRwyList:DependentRwyList:Rate_RateLvo
-# CYHZ CYOW CYUL CYVR CYWG CYYC CYYZ: April 2026 snapshot of atfm-tools data/runway-configs.json (declared_dep_rate).
-# LVO rate = 0.4 x normal rate. CYYT CYQX CYYR CYEG: unchanged from the February 2026 file.
+# CYHZ CYOW CYUL CYVR CYWG CYYC: April 2026 snapshot of atfm-tools data/runway-configs.json (declared_dep_rate).
+# LVO rate = 0.4 x normal rate. CYYZ CYYT CYQX CYYR CYEG: unchanged from the February 2026 file.
 # The first matching line wins, so keep each airport's catch-all last.
 # Keep comments on their own line. A colon in a comment after a rate makes the plugin skip that line.
 # An airport with no line here is not treated as a CDM airport.
 
 # --- CYHZ ---
+# All four ends are dependent because 05/23 and 14/32 cross. Departures share one sequence.
 # 05 Single
-CYHZ:A:05:*:D:05:*:*:22_9
-# 05 Arr / 14 Dep (LAHSO) [dry/VMC]
-CYHZ:A:05:*:D:14:*:05,14:30_12
-# 05 Arr / 32 Dep (LAHSO) [dry/VMC]
-CYHZ:A:05:*:D:32:*:05,32:30_12
+CYHZ:A:05:*:D:05:*:05,14,23,32:22_9
+# 05 Arr / 14 Dep. 22 not 30, because the plugin cannot check for dry/VMC (LAHSO)
+CYHZ:A:05:*:D:14:*:05,14,23,32:22_9
+# 05 Arr / 32 Dep. 22 not 30, because the plugin cannot check for dry/VMC (LAHSO)
+CYHZ:A:05:*:D:32:*:05,14,23,32:22_9
 # 23 Single (ILS CAT I+II)
-CYHZ:A:23:*:D:23:*:*:22_9
+CYHZ:A:23:*:D:23:*:05,14,23,32:22_9
 # 14 Single
-CYHZ:A:14:*:D:14:*:*:18_7
+CYHZ:A:14:*:D:14:*:05,14,23,32:18_7
 # 14 Arr / 05 Dep (dependent)
-CYHZ:A:14:*:D:05:*:*:22_9
+CYHZ:A:14:*:D:05:*:05,14,23,32:22_9
 # 14 Arr / 23 Dep (dependent)
-CYHZ:A:14:*:D:23:*:*:22_9
+CYHZ:A:14:*:D:23:*:05,14,23,32:22_9
 # 32 Single
-CYHZ:A:32:*:D:32:*:*:18_7
+CYHZ:A:32:*:D:32:*:05,14,23,32:18_7
 # 32 Arr / 05 Dep (dependent)
-CYHZ:A:32:*:D:05:*:*:22_9
+CYHZ:A:32:*:D:05:*:05,14,23,32:22_9
 # catch-all, calm wind 23
-CYHZ:A:*:*:D:*:*:*:22_9
+CYHZ:A:*:*:D:*:*:05,14,23,32:22_9
 
 # --- CYOW ---
 # 25 Single
@@ -100,16 +101,8 @@ CYYC:A:11:*:D:11:*:*:20_8
 CYYC:A:*:*:D:*:*:*:30_12
 
 # --- CYYZ ---
-# 06 Direction
-CYYZ:A:05,06R:*:D:05,06L:*:06L,06R:30_12,30_12
-# 24 Direction
-CYYZ:A:23,24L:*:D:23,24R:*:24L,24R:30_12,30_12
-# 15 Direction
-CYYZ:A:15R:*:D:15L:*:15L,15R:30_12
-# 33 Direction
-CYYZ:A:33L:*:D:33R:*:33L,33R:30_12
-# catch-all, calm wind 24
-CYYZ:A:*:*:D:*:*:*:30_12
+# February rate kept until the atfm-tools airport totals are split per departure runway
+CYYZ:A:*:*:D:*:*:*:40_16
 
 # --- CYYT ---
 CYYT:A:*:*:D:*:*:*:20_10
