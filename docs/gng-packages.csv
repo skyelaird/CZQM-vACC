@@ -77,6 +77,11 @@ Other/Liveatc.txt,x,x,x,,,x,x,GitHub
 Other/Login profiles.txt,x,x,x,,,x,x,GitHub
 Plugins/221013-185940.png,,,,,,,x,GNG upload
 Plugins/CANscope.dll,,,,,,,x,GNG upload
+Plugins/CDM/CDM.dll,x,x,x,,,x,,GitHub
+Plugins/CDM/CDMconfig.xml,x,x,x,,,x,,GitHub
+Plugins/CDM/colors.txt,x,x,x,,,x,,GitHub
+Plugins/CDM/LICENSE.txt,x,x,x,,,x,,GitHub
+Plugins/CDM/README.txt,x,x,x,,,x,,GitHub
 Plugins/GRP/Ground Radar plugin for EuroScope - Developer Guide.pdf,x,x,x,,,x,,GitHub
 Plugins/GRP/Ground Radar plugin for EuroScope - General.pdf,x,x,x,,,x,,GitHub
 Plugins/GRP/Ground Radar plugin for EuroScope - Version History.pdf,x,x,x,,,x,,GitHub

@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<CDM>
+	<rate ops="24" />
+	<rateLvo ops="12" />
+	<realMode mode="false" />
+	<bmi mode="false" />
+	<pilotTobt mode="true" />
+	<autoAtot mode="true" />
+	<invalidateAtTsat mode="asrt" />
+	<invalidateAtTobt mode="false" />
+	<readySetTsac mode="true" />
+	<Rates url="https://raw.githubusercontent.com/skyelaird/CZQM-vACC/refs/heads/main/CDM/rates.txt" />
+	<Taxizones url="https://raw.githubusercontent.com/skyelaird/CZQM-vACC/refs/heads/main/CDM/taxizones.txt" />
+	<Slots url="" />
+	<sidInterval url="" />
+	<DefaultTaxiTime minutes="8" />
+	<DeIceTimes light="4" medium="4" heavy="8" super="15"/>
+	<DeIceRemTaxi rem1Name="PAD" rem1="2" />
+	<eventModeMin time="5" />
+	<RefreshTime seconds="10" />
+	<Debug mode="false" />
+	<customRestricted url="" />
+	<vdgsFileType type="3"/>
+	<ftpHost host="" />
+	<ftpUser user="" />
+	<ftpPassword password="" />
+	<sftpConnection mode="false" />
+	<Server mode="true" />
+	<Su_Wait mode="false" />
+	<flashingMode tobtLastMin= "true" tsatFirstMin="true" tsatLastMin= "true"/>
+	<reqTobtPriority mode="false" />
+	<eventPriority mode="false" />
+	<autoSetTobtFromEvSlot mode="false" />
+	<remarksOptionCtot mode="false" />
+	<disableTobtReqAfterAsrt mode="true" />
+	<PrivateMessage text="[CDM MSG] PLEASE, MONITOR https://vats.im/vdgs FOR CDM AND ATFCM UPDATES. [END OF CDM MSG]" />
+	<loading text="...." />
+	<nonCdmEarlyClearenceColor minutes="0" />
+	<AtfcmPrivateMessage
+		fls="[ATFCM MSG] OFF-BLOCK TIME EXPIRED - {CALLSIGN} ({EOBT} - {TOBT}). Please update your off-block time."
+        slot="[ATFCM MSG] SLOT ALLOCATION - {CALLSIGN} ({EOBT} - {TOBT}) CTOT:{CTOT} REGUL:{REGUL}. Please monitor for updates."
+	/>
+	<recalculateOnTobtUpdate mode="true" />
+	<runwayPressure minutes="-1" />
+</CDM>

@@ -1,6 +1,6 @@
 # GNG package source
 
-This folder holds the files that GNG takes from GitHub for the CZQQ packages: the supported plugins (TopSky, ground radar, MAESTRO, RDF, VCH, XPGuard), their displays and settings, and the sounds.
+This folder holds the files that GNG takes from GitHub for the CZQQ packages: the supported plugins (TopSky, ground radar, MAESTRO, CDM, RDF, VCH, XPGuard), their displays and settings, and the sounds.
 
 `CZQM-CZQX-FULL-PACKAGE`, `CZQM_TopSky` and `CZQM-CZQX-UPDATE` are built every AIRAC. [`docs/gng-packages.csv`](../docs/gng-packages.csv) lists each file, where it comes from and the packages it goes in.
 
@@ -37,6 +37,12 @@ GNG generates `NavData/`, `ICAO/`, the sector files and `Settings/VoiceChannels.
 `ICAO/` is the only copy of the airline, aircraft and airport lists (`.txt`). GNG updates it every AIRAC. TopSky and GRP files of the same name hold one line that points to it, so don't put the data in a plugin folder. GRP reads only the airline list.
 
 `ICAO_Aircraft.json` is different: GNG does not generate it and each plugin needs its own copy. `ICAO_Airlines_Virtual.txt` holds only the few callsigns that GNG lacks; pick the rest in GNG under Fictional/Historic Airlines.
+
+## CDM
+
+`Plugins/CDM/` holds the plugin (2.32) and our `CDMconfig.xml`. Rates and taxi zones stay in [`CDM/`](../CDM/) and are read live from `main`, so don't copy them here. SID intervals are switched off in the config.
+
+**To update the plugin:** replace `CDM.dll` and `colors.txt` with the files from the [official release](https://github.com/rpuig2001/CDM/releases), check the release notes for new config lines, and update `README.txt`. Leave out `CDM.pdb`. The licence is GPL v3, so keep `LICENSE.txt` and the source link with it.
 
 ## MSAW
 
