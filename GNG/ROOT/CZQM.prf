@@ -1,0 +1,45 @@
+Settings	alias	\CZQQ\Alias\alias.txt
+Settings	airlines	\CZQQ\ICAO\ICAO_Airlines.txt
+Settings	aircraft	\CZQQ\ICAO\ICAO_Aircraft.txt
+Settings	airports	\CZQQ\ICAO\ICAO_Airports.txt
+Settings	airways	\CZQQ\NavData\airway.txt
+Settings	AtisFolder	\CZQQ\ATIS\Atis_Canada.txt
+Settings	Settingsfile	\CZQQ\Settings\CSIT General settings.txt
+Settings	SettingsfileSCREEN	\CZQQ\Settings\CSIT Screen layout.txt
+Settings	SettingsfileSYMBOLOGY	\CZQQ\Settings\CSIT Symbology.txt
+Settings	SettingsfileTAGS	\CZQQ\Settings\CSIT TAG definations.txt
+Settings	SettingsfileSIL	\CZQQ\Settings\CSIT Sector inbound list configuration.txt
+Settings	SettingsfileSEL	\CZQQ\Settings\CSIT Sector exit list configuration.txt
+Settings	SettingsfileDEP	\CZQQ\Settings\CSIT Departure list configuration.txt
+Settings	SettingsfilePLUGINS	\CZQQ\Settings\CSIT Plug-in settings.txt
+Settings	SettingsfileARR	\CZQQ\Settings\CSIT Arrival list configuration.txt
+Settings	SettingsfileFP	\CZQQ\Settings\CSIT Flight Plan list configuration.txt
+Plugins	Plugin0	\CZQQ\Plugins\CANscope.dll
+Plugins	Plugin0Display0	Standard ES radar screen
+Plugins	Plugin1Display0	Standard ES radar screen
+Plugins	Plugin2Display0	Standard ES radar screen
+Sounds	Sound0	\CZQQ\Sounds\handoff_request.wav
+Sounds	Sound1	\CZQQ\Sounds\handoff_accept.wav
+Sounds	Sound2	\CZQQ\Sounds\conflict_alert.wav
+Sounds	Sound3	\CZQQ\Sounds\radio_message.wav
+Sounds	Sound4	\CZQQ\Sounds\private_message.wav
+Sounds	Sound5	\CZQQ\Sounds\atc_message.wav
+Sounds	Sound6	\CZQQ\Sounds\broadcast_message.wav
+Sounds	Sound7	\CZQQ\Sounds\landline_request.wav
+Sounds	Sound8	\CZQQ\Sounds\supervisor_message.wav
+Sounds	Sound9	\CZQQ\Sounds\connected.wav
+Sounds	Sound10	\CZQQ\Sounds\disconnected.wav
+Sounds	Sound11	\CZQQ\Sounds\ongoing_request.wav
+Sounds	Sound12	\CZQQ\Sounds\ongoing_accepted.wav
+Sounds	Sound13	\CZQQ\Sounds\ongoing_refused.wav
+Sounds	Sound14	\CZQQ\Sounds\ongoing_manual.wav
+Sounds	Sound15	\CZQQ\Sounds\new_atis.wav
+Sounds	Sound16	\CZQQ\Sounds\handoff_refused.wav
+Sounds	Sound17	\CZQQ\Sounds\pointout.wav
+Sounds	Sound18	\CZQQ\Sounds\startup.wav
+Settings	SettingsfilePROFILE	\CZQQ\Other\Login profiles.txt
+Settings	SettingsfileVOICE	\CZQQ\Settings\VoiceChannels.txt
+LastSession	atis_url0	https://vatatis.nz/gen?apptype=ILS&arr=$arrrwy($atisairportA)&dep=$deprwy($atisairportA)&metar=$metar($atisairportA)&info=$atiscodeA
+LastSession	atis_url1	https://vatatis.nz/gen?apptype=ILS&arr=$arrrwy($atisairportB)&dep=$deprwy($atisairportB)&metar=$metar($atisairportB)&info=$atiscodeB
+LastSession	atis_url2	https://vatatis.nz/gen?apptype=ILS&arr=$arrrwy($atisairportC)&dep=$deprwy($atisairportC)&metar=$metar($atisairportC)&info=$atiscodeC
+LastSession	atis_url3	https://vatatis.nz/gen?apptype=ILS&arr=$arrrwy($atisairportD)&dep=$deprwy($atisairportD)&metar=$metar($atisairportD)&info=$atiscodeD
