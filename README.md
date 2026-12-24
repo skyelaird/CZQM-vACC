@@ -54,6 +54,6 @@ Maintained by Joel Morin (VE1ATM), CZQM/CZQX vACC.
 
 For flight simulation on the VATSIM network only. Not for real-world air traffic control or navigation.
 
-This project is licensed under the GNU General Public License v3.0. TopSky, MAESTRO, Ground Radar, EuroScope and the other plugins are copyright of their respective authors.
+This project is licensed under the [GNU General Public License v3.0](LICENSE). That covers the vACC's own files, not the plugins: TopSky, MAESTRO, Ground Radar, EuroScope and the other plugins are copyright of their respective authors.
 
 Airspace data and procedures are based on publicly available NAV CANADA data.
