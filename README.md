@@ -29,15 +29,14 @@ The TopSky Complete, TopSky Data and Ground Radar releases that used to be publi
 
 | Folder | Contents |
 |---|---|
-| `GNG/` | The source of the GNG packages: plugins, displays, settings, sounds and profiles ([how it works](GNG/)) |
-| `TopSky/Tools/rf-arc-generator/` | Builds TopSky maps for RNAV approach RF legs ([guide](TopSky/Tools/rf-arc-generator/TopSky_RF_Generator_Usage_Guide.md)) |
+| `GNG/` | The supported files in the GNG packages: plugins, displays, settings and sounds ([how it works](GNG/)) |
+| `TopSky/Tools/rf-arc-generator/` | Draws RNAV approaches with RF legs as TopSky maps ([guide](TopSky/Tools/rf-arc-generator/)) |
 | `CDM/` | Rates, taxi zones and SID intervals for the CDM plugin |
 | `vATIS/` | vATIS profiles |
 | `Airspace3D/` | 3D airspace viewer |
 | `RunwayAdvisor/` | Redirect to the Runway Advisor |
-| `GroundRadar/` | Ground radar map builder, tools and reference material |
-| `MAESTRO/` | Shared arrival sequencing, in development |
-| `docs/` | Notes and logos |
+| `GroundRadar/` | Tools that build the ground radar maps and stands, and their design notes |
+| `docs/` | [List of files in each GNG package](docs/gng-packages.csv), TopSky walkthrough and logos |
 
 ### For maintainers
 

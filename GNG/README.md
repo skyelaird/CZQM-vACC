@@ -2,13 +2,13 @@
 
 This folder holds the files that GNG takes from GitHub for the CZQQ packages: the supported plugins (TopSky, ground radar, MAESTRO, RDF, VCH, XPGuard), their displays and settings, and the sounds.
 
-`CZQM-CZQX-FULL-PACKAGE`, `CZQM_TopSky` and `CZQM-CZQX-UPDATE` are built every AIRAC. [`packages.csv`](packages.csv) lists each file, where it comes from and the packages it goes in.
+`CZQM-CZQX-FULL-PACKAGE`, `CZQM_TopSky` and `CZQM-CZQX-UPDATE` are built every AIRAC. [`docs/gng-packages.csv`](../docs/gng-packages.csv) lists each file, where it comes from and the packages it goes in.
 
 ## Changing a supported file
 
-1. Change it here and merge to `main`.
+1. Change it here through a pull request and merge it to `main`.
 2. In GNG (CZQQ), open **Files > Upload** and click **Download GITHUB**. GNG does not update by itself.
-3. If the file is new, tick it for the right packages on the same page and add it to `packages.csv`. Existing ticks are kept.
+3. If the file is new, tick it for the right packages on the same page and add it to `docs/gng-packages.csv`. Existing ticks are kept.
 4. Rebuild the packages, check them, then publish.
 
 GNG settings (**NAV > Settings**, CZQQ): `Github_url` = `https://github.com/skyelaird/CZQM-vACC/zipball/main`, `Github_path` = `GNG/`. If the address is set but nothing has been downloaded yet, GNG's package lists fail to load.

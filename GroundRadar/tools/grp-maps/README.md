@@ -35,4 +35,4 @@ copy changes back there before running. OSM responses are cached in `tools\osm_c
 Suggested order after a new sector file: build_ground, lvp_routes, helipads, nav_stands, stand_markers,
 twy_restrict, uncontrolled (+ cyhz_uncontrolled, cyqm_unc, cyfc_aprons, cyyr_unc), hold_lines, displaced, rwy_overrun, fixed_maps. Run `fixed_maps.py extract` after hand-editing any of its blocks in the live file.
 
-`../../grp-live/` holds a snapshot of the installed plugin files and GRP ASRs.
+The finished files are in `GNG/Plugins/GRP/` and `GNG/ASR/GRP/`. Copy them there from the live folder after a rebuild.

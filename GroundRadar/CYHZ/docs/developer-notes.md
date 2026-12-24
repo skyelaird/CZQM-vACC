@@ -1,5 +1,7 @@
 # CYHZ GRP — Developer Notes
 
+> **Older notes, May 2026.** The `reference docs` folder mentioned here has been removed. The plugin manuals and current files are in `GNG/Plugins/GRP/`, the displays in `GNG/ASR/GRP/`. Sector files come from GNG and are not kept here.
+
 Living document for future maintainers of the CYHZ Ground Radar Plugin configuration. Started 2026-05-15.
 
 ## Project location
