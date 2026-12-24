@@ -36,7 +36,7 @@ The TopSky Complete, TopSky Data and Ground Radar releases that used to be publi
 | `vATIS/` | vATIS profiles |
 | `Airspace3D/` | 3D airspace viewer |
 | `RunwayAdvisor/` | Redirect to the Runway Advisor |
-| `GroundRadar/` | Ground radar reference material |
+| `GroundRadar/` | Ground radar map builder, tools and reference material |
 | `MAESTRO/` | Shared arrival sequencing, in development |
 | `docs/` | Notes and logos |
 
