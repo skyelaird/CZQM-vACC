@@ -47,7 +47,12 @@ These files are newer here than in GNG (23 December 2026). Remove each line once
 - `Plugins/TopSky2.6/TopSkyMSAW.txt`: 6 November build. GNG still has the September version, which gives false alerts. The approach path altitudes (`APM_VERT_LIM`) are provisional.
 - `Plugins/TopSky2.6/TopSkySoundSTCA.wav`
 - `ASR/CZQM_CTR_TS.asr`, `ASR/NF_APP_TS.asr`, `ASR/QM_LO_APP_TS.asr`
+- `ASR/GND/CYQM_GND.asr`, `ASR/GND/CYHZ_GRP_GND.asr`
 - `Settings/QM/General.txt`
+
+## Legacy displays
+
+The CSiT and CAATS profiles, with the displays and settings they use, are kept for visitors who want them. They are not supported and not updated, and some of their boundary names no longer exist in the sector file. They go in `CZQM-CZQX-FULL-PACKAGE` only. Leave them in this folder as they are, so the repository and GNG hold the same copy.
 
 ## Rules
 

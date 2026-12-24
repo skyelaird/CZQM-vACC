@@ -19,6 +19,8 @@ and AIRAC dating (YYYY.MM) for data updates.
 ### Displays and settings
 - `NF_APP_TS`: Goose Bay boundary updated to its current name, so it draws again
 - `CZQM_CTR_TS` and `QM_LO_APP_TS`: added Halifax Class D; removed unused labels
+- `CYQM_GND`: current Moncton ground layout; removed labels for other airports
+- `CYHZ_GRP_GND`: ground radar map only, without the sector file layout underneath
 - TopSky profile: direct beyond COPX off, accept pilot squawk for correlation on
 - STCA sound is now the conflict alert sound
 
