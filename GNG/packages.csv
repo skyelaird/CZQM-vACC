@@ -88,6 +88,7 @@ Plugins/GRP/GRpluginStands.txt,x,x,x,,,x,,yes
 Plugins/GRP/ICAO_Aircraft.json,x,x,x,,,x,,yes
 Plugins/GRP/ICAO_Aircraft.txt,x,,x,,,x,,yes
 Plugins/GRP/ICAO_Airlines.txt,x,,x,,,x,,yes
+Plugins/GRP/ICAO_Airlines_Virtual.txt,x,,x,,,x,,yes
 Plugins/GRP/ICAO_Airports.txt,x,,x,,,x,,yes
 Plugins/isec.txt,x,,,,,,x,no
 Plugins/Maestroplugin_1.1/Documentation/Controller/MAESTRO plugin for EuroScope - General.pdf,x,x,x,,,x,,yes
