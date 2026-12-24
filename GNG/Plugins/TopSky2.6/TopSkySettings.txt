@@ -40,6 +40,8 @@ System_Oceanic=1
 System_MagModel_Type=1
 System_MagModel_Year=2026
 System_TransferConfirmation=0
+// 20261223 - ICAO_Airlines_Virtual.txt wins over ICAO_Airlines.txt (CXA = Canadian Express, not Xiamen)
+System_LocalCSfirst=1
 
 System_FPASD_MinState=1
 // min concerned
