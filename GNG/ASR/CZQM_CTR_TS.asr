@@ -1,8 +1,9 @@
 DisplayTypeName:Standard ES radar screen
 DisplayTypeNeedRadarContent:1
 DisplayTypeGeoReferenced:1
-
-Airports:CCQ3:name
+SECTORFILE:
+SECTORTITLE:
+ARTCC low boundary:Airspace D CYHZ Halifax TW CZ:
 Airports:CCQ3:symbol
 Airports:CYAW:symbol
 Airports:CYAY:name
@@ -14,7 +15,6 @@ Airports:CYDP:symbol
 Airports:CYFC:symbol
 Airports:CYQM:symbol
 Airports:CYQX:symbol
-Airports:CYQY:name
 Airports:CYQY:symbol
 Airports:CYSJ:symbol
 Airports:CYYG:name
@@ -22,9 +22,7 @@ Airports:CYYG:symbol
 Airports:CYYR:symbol
 Airports:CYYT:symbol
 Airports:CYZX:symbol
-Airports:LFVP:name
 Airports:LFVP:symbol
-Fixes:IKDEM:name
 Free Text:CYFC CYFC TAXIWAY\A:freetext
 Free Text:CYFC CYFC TAXIWAY\B:freetext
 Free Text:CYFC CYFC TAXIWAY\C:freetext

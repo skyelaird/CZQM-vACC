@@ -16,6 +16,12 @@ and AIRAC dating (YYYY.MM) for data updates.
 - `GNG/` now holds the files of the CZQQ packages, checked against GNG on 23 December 2026, with a list of which file goes in which package (`GNG/packages.csv`)
 - Removed `TopSky/source/`: its plugin copies dated from May and no longer matched GNG
 
+### Displays and settings
+- `NF_APP_TS`: Goose Bay boundary updated to its current name, so it draws again
+- `CZQM_CTR_TS` and `QM_LO_APP_TS`: added Halifax Class D; removed unused labels
+- TopSky profile: direct beyond COPX off, accept pilot squawk for correlation on
+- STCA sound is now the conflict alert sound
+
 ### TopSky
 - MSAW: replaced `TopSkyMSAW.txt` with the 6 November 2026 build (terrain grid, 51 aerodrome inhibit areas, approach path monitoring for seven towered aerodromes). Approach path altitudes are provisional
 

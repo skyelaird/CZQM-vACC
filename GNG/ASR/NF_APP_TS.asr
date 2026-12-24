@@ -1,9 +1,10 @@
 DisplayTypeName:Standard ES radar screen
 DisplayTypeNeedRadarContent:1
 DisplayTypeGeoReferenced:1
-
+SECTORFILE:
+SECTORTITLE:
 ARTCC low boundary:CYQX Gander Terminal:
-ARTCC low boundary:CYYR Goose Bay Terminal:
+ARTCC low boundary:CYYR Goose Bay RaTcon:
 ARTCC low boundary:CYYT St. Johns Terminal:
 ARTCC low boundary:LFVP St Pierre:
 Airports:CYAY:name
@@ -119,7 +120,6 @@ DISABLEZOOMING:0
 DisplayRotation:18.00000
 TAGFAMILY:TopSky_QM
 WINDOWAREA:49.404838:-68.226272:56.094376:-49.910918
-
 PLUGIN:Virtual Controller Assistant:ANTIALIAS:1
 PLUGIN:Virtual Controller Assistant:CDSHOW:1
 PLUGIN:Virtual Controller Assistant:CDXPOS:100
