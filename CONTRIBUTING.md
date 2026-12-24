@@ -27,7 +27,7 @@ This repository is public.
 
 - **No passwords or logon codes.** Never add `TopSkyCPDLChoppieCode.txt`, `xpguard-token.txt`, or a `.prf` or settings file with your login. The one exception is the shared MAESTRO login in `MAESTROsettings.txt`, which is there on purpose.
 - **No Navigraph data or sector files** (`.sct`, `.ese`, `isec.txt`).
-- **No plugin files (`.dll`) without their author's agreement.**
+- **No plugin files (`.dll`) without their author's agreement.** An open-source licence that allows it counts, as long as the licence and a link to the source go with the plugin.
 - **Displays:** leave the `SECTORFILE:` and `SECTORTITLE:` lines blank. EuroScope fills them with a path from your computer.
 - **Settings:** EuroScope saves your own window positions and list layouts in these files. Copy in only the lines you meant to change.
 - **New file in `GNG/`:** add it to [`docs/gng-packages.csv`](docs/gng-packages.csv) with the packages it belongs in.
