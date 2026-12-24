@@ -8,8 +8,8 @@ System_Delay_Time_1=3
 
 System_Web_Path_DL=https://maestro.joelmorin.com
 System_Web_Path_UL=https://maestro.joelmorin.com
-System_Web_User_UL=a2127498
-System_Web_Password_UL=czqm2026_for_Maestro
+System_Web_User_UL=
+System_Web_Password_UL=
 System_Web_Auth_UL=1
 System_Web_Auth_DL=0
 System_LoadInterval_Web=30
