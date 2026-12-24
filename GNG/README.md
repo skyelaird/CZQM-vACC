@@ -49,6 +49,7 @@ These files are newer here than in GNG (23 December 2026). Remove each line once
 - `ASR/CZQM_CTR_TS.asr`, `ASR/NF_APP_TS.asr`, `ASR/QM_LO_APP_TS.asr`
 - `ASR/GND/CYQM_GND.asr`, `ASR/GND/CYHZ_GRP_GND.asr`
 - `Settings/QM/General.txt`
+- `Plugins/GRP/ICAO_Airlines_Virtual.txt`: new, so it also has to be ticked for its packages.
 
 ## Legacy displays
 
