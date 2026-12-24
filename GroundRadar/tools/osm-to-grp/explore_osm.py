@@ -50,7 +50,7 @@ def fetch_overpass() -> dict:
             data=data,
             headers={
                 "Content-Type": "text/plain; charset=utf-8",
-                "User-Agent": "CZQM-vACC-GroundRadar-OSM-Explorer/0.1 (joel@joelmorin.com)",
+                "User-Agent": "CZQM-vACC-GroundRadar-OSM-Explorer/0.1 (+https://github.com/skyelaird/CZQM-vACC)",
             },
         )
         print(f"POST {url} ({len(data)} bytes)")

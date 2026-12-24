@@ -139,7 +139,7 @@ def fetch_or_cache(bbox: dict, cache_path: Path, refresh: bool) -> dict:
             url, data=data,
             headers={
                 "Content-Type": "text/plain; charset=utf-8",
-                "User-Agent": "CZQM-vACC-GroundRadar-OSM/0.1 (joel@joelmorin.com)",
+                "User-Agent": "CZQM-vACC-GroundRadar-OSM/0.1 (+https://github.com/skyelaird/CZQM-vACC)",
             },
         )
         t0 = time.time()
@@ -449,7 +449,7 @@ HEADER = """\
 // Surface fills + linework: SCTFILEDATA pulling from the AeroNav AIRAC sector file
 //   (hand-drawn, sweatbox-validated, multi-coloured REGIONS for grass/apron/hard/helipad/building)
 // Overlays + tagging: OpenStreetMap (ODbL) via Overpass API
-// Pattern reference: pinatacolada/topskylppc (LPPC) — GPL-3.0, in reference docs/portugal/
+// Pattern reference: pinatacolada/topskylppc (LPPC) — GPL-3.0, https://github.com/pinatacolada/topskylppc
 // DO NOT EDIT BY HAND — regenerate with `python extract.py config/<icao>.yaml`
 // Hand edits will be lost on next run.
 
