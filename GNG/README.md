@@ -32,6 +32,12 @@ GNG keeps uploads and GitHub files separately and lists both. A file that is in 
 
 GNG generates `NavData/`, `ICAO/`, the sector files and `Settings/VoiceChannels.txt`.
 
+## ICAO files
+
+`ICAO/` is the only copy of the airline, aircraft and airport lists (`.txt`). GNG updates it every AIRAC. TopSky and GRP files of the same name hold one line that points to it, so don't put the data in a plugin folder. GRP reads only the airline list.
+
+`ICAO_Aircraft.json` is different: GNG does not generate it and each plugin needs its own copy. `ICAO_Airlines_Virtual.txt` holds only the few callsigns that GNG lacks; pick the rest in GNG under Fictional/Historic Airlines.
+
 ## MSAW
 
 `Plugins/TopSky2.6/TopSkyMSAW.txt` is the 6 November 2026 build. It is not ticked in any package yet. The approach path altitudes (`APM_VERT_LIM`) are provisional.
