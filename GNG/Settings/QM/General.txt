@@ -46,7 +46,7 @@ m_AutoProxyMode:1
 m_TransparentAcListSelectedBackground:0
 m_TransparentDetailedTagBackground:0
 m_TransparentDetailedTagSelectedItemBackground:0
-m_AllowDirectBeyondCOPX:1
+m_AllowDirectBeyondCOPX:0
 m_ShowAtisLetterInMETAR:1
 m_ShowCLAMWarnings:1
 m_ShowRAMWarning:1
@@ -114,7 +114,7 @@ m_STCA_PlaySoundOnCFL:0
 m_STCA_PlaySoundOnTrackedOnly:1
 m_AutoCorrelateDisabledSQs:0000,1000,1200,2000,2200,7000,7700,7600,7500
 m_DontAutoCorrelateDuplicated:1
-m_AcceptPilotSquawkForCorrelation:0
+m_AcceptPilotSquawkForCorrelation:1
 m_MTCA_Floor:2500
 m_MTCA_AltitudeDifference:800
 m_MTCA_Distance:4.0

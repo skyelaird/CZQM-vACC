@@ -1,6 +1,9 @@
 DisplayTypeName:Standard ES radar screen
 DisplayTypeNeedRadarContent:1
 DisplayTypeGeoReferenced:1
+SECTORFILE:
+SECTORTITLE:
+ARTCC low boundary:Airspace D CYHZ Halifax TW CZ:
 Airports:CCQ3:name
 Airports:CCQ3:symbol
 Airports:CYAW:symbol
@@ -20,6 +23,7 @@ Airports:CZBF:name
 Airports:CZBF:symbol
 Fixes:ACADN:name
 Fixes:ACADN:symbol
+Fixes:IGTAS:name
 Fixes:KELNO:name
 Fixes:KELNO:symbol
 Free Text:CYFC CYFC TAXIWAY\A:freetext
@@ -32,19 +36,6 @@ Free Text:CYQM CYQM TAXIWAY\C:freetext
 Free Text:CYQM CYQM TAXIWAY\D:freetext
 Free Text:CYQM CYQM TAXIWAY\E:freetext
 Free Text:CYQM CYQM TAXIWAY\F:freetext
-Free Text:CYZX CYZX TAXIWAY\A:freetext
-Free Text:CYZX CYZX TAXIWAY\B:freetext
-Free Text:CYZX CYZX TAXIWAY\C:freetext
-Free Text:CYZX CYZX TAXIWAY\D:freetext
-Free Text:CYZX CYZX TAXIWAY\E:freetext
-Free Text:CYZX CYZX TAXIWAY\F:freetext
-Free Text:CYZX CYZX TAXIWAY\G:freetext
-Free Text:CYZX CYZX TAXIWAY\H:freetext
-Free Text:CYZX CYZX TAXIWAY\J:freetext
-Free Text:CYZX CYZX TAXIWAY\K:freetext
-Free Text:CYZX CYZX TAXIWAY\L:freetext
-Free Text:CYZX CYZX TAXIWAY\M:freetext
-Free Text:CYZX CYZX TAXIWAY\R:freetext
 Geo:CYFC Groundlayout Fredericton:
 Geo:CYHZ Groundlayout Halifax:
 Geo:CYQM Groundlayout Moncton:
@@ -87,9 +78,9 @@ Runways:CYZX 12-30:centerline
 Runways:CYZX 12-30:extended centerline 1
 Runways:CYZX 12-30:extended centerline 2
 Runways:CYZX 12-30:name
-VORs:UZX:name
-VORs:UZX:symbol
 VORs:YHZ:symbol
+VORs:YQY:frequency
+VORs:YQY:name
 VORs:YYG:symbol
 SHOWC:1
 SHOWSB:1
@@ -105,14 +96,3 @@ DISABLEZOOMING:0
 DisplayRotation:18.00000
 TAGFAMILY:TopSky_QM
 WINDOWAREA:43.099668:-68.813164:45.828534:-61.594506
-
-PLUGIN:Virtual Controller Assistant:ANTIALIAS:1
-PLUGIN:Virtual Controller Assistant:CDSHOW:1
-PLUGIN:Virtual Controller Assistant:CDXPOS:100
-PLUGIN:Virtual Controller Assistant:CDYPOS:100
-PLUGIN:Virtual Controller Assistant:DEGRADINGTRAIL:0
-PLUGIN:Virtual Controller Assistant:FADETRAIL:0
-PLUGIN:Virtual Controller Assistant:MAXTRAIL:6
-PLUGIN:Virtual Controller Assistant:TRAILCOLOUR:1344255
-PLUGIN:Virtual Controller Assistant:TRAILSHOW:1
-PLUGIN:Virtual Controller Assistant:TRAILTYPE:2

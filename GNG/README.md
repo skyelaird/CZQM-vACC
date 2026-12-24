@@ -42,13 +42,22 @@ GNG also holds old files that are in no released package (vSMR, CANscope.dll, a 
 
 ## Not in GNG yet
 
-`Plugins/TopSky2.6/TopSkyMSAW.txt` here is the 6 November 2026 build. GNG still has the September version, which gives false alerts. The approach path altitudes (`APM_VERT_LIM`) are provisional.
+These files are newer here than in GNG (23 December 2026). Remove each line once GNG has the file.
 
-Remove this section once GNG has the new file.
+- `Plugins/TopSky2.6/TopSkyMSAW.txt`: 6 November build. GNG still has the September version, which gives false alerts. The approach path altitudes (`APM_VERT_LIM`) are provisional.
+- `Plugins/TopSky2.6/TopSkySoundSTCA.wav`
+- `ASR/CZQM_CTR_TS.asr`, `ASR/NF_APP_TS.asr`, `ASR/QM_LO_APP_TS.asr`
+- `ASR/GND/CYQM_GND.asr`, `ASR/GND/CYHZ_GRP_GND.asr`
+- `Settings/QM/General.txt`
+
+## Legacy displays
+
+The CSiT and CAATS profiles, with the displays and settings they use, are kept for visitors who want them. They are not supported and not updated, and some of their boundary names no longer exist in the sector file. They go in `CZQM-CZQX-FULL-PACKAGE` only. Leave them in this folder as they are, so the repository and GNG hold the same copy.
 
 ## Rules
 
 - **This repository is public.** Never add `TopSkyCPDLChoppieCode.txt`, `xpguard-token.txt`, or a `.prf` or settings file with a saved login. The vSMR password on line 26 of `CAATS Plug-in settings.txt` and `CSIT Plug-in settings.txt` is blank on purpose.
 - `MAESTROsettings.txt` includes the shared MAESTRO login on purpose. Controllers need it to run as MASTER. If the password changes on the server, change it here and rebuild the packages.
 - Git keeps these files byte for byte, including line endings.
-- In 30 ASR files the `SECTORFILE` path is blank. GNG blanks it anyway when it builds a package.
+- Every ASR must have its `SECTORFILE:` and `SECTORTITLE:` lines blank or absent. They otherwise carry a path from someone's computer.
+- Don't copy a live file over blindly. EuroScope saves your own window positions and list layouts in it.
