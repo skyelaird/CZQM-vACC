@@ -16,6 +16,9 @@ and AIRAC dating (YYYY.MM) for data updates.
 - `GNG/` now holds the files of the CZQQ packages, checked against GNG on 23 December 2026, with a list of which file goes in which package (`GNG/packages.csv`)
 - Removed `TopSky/source/`: its plugin copies dated from May and no longer matched GNG
 
+### TopSky
+- MSAW: replaced `TopSkyMSAW.txt` with the 6 November 2026 build (terrain grid, 51 aerodrome inhibit areas, approach path monitoring for seven towered aerodromes). Approach path altitudes are provisional
+
 ### RunwayAdvisor — rates and runway selection (aligned with atfm-tools v0.7.83–v0.7.84)
 - Removed the 12/hr departure cap on single-runway A/D configurations: declared single-runway rates now apply as published (e.g. CYHZ 14/32 18/18), and an unmatched A/D runway alternates arrival-departure (ADR = AAR)
 - Runway-separation switch for a single runway used for both arrivals and departures: **AUTO** = IFR rule (departure rolling before the arrival is 2 NM out); **OVR** = tower runway separation, one aircraft on the runway, accepted in VMC only (IFR applies again if the weather drops to IMC). OVR scales the declared rate by a first-principles cycle model (ROT 58 s, line-up 20 s, takeoff roll 36 s, 140 kt final)

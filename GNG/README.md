@@ -40,6 +40,12 @@ Set these in **NAV > Settings**, for each FIR:
 
 GNG also holds old files that are in no released package (vSMR, CANscope.dll, a screenshot and `~` backups). They are not kept here.
 
+## Not in GNG yet
+
+`Plugins/TopSky2.6/TopSkyMSAW.txt` here is the 6 November 2026 build. GNG still has the September version, which gives false alerts. The approach path altitudes (`APM_VERT_LIM`) are provisional.
+
+Remove this section once GNG has the new file.
+
 ## Rules
 
 - **This repository is public.** Never add `TopSkyCPDLChoppieCode.txt`, `xpguard-token.txt`, or a `.prf` or settings file with a saved login. The vSMR password on line 26 of `CAATS Plug-in settings.txt` and `CSIT Plug-in settings.txt` is blank on purpose.
