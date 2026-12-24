@@ -42,6 +42,8 @@ System_MagModel_Year=2026
 System_TransferConfirmation=0
 // 20261223 - ICAO_Airlines_Virtual.txt wins over ICAO_Airlines.txt (CXA = Canadian Express, not Xiamen)
 System_LocalCSfirst=1
+// 20261224 - label field-18 mark shows when the pilot states a callsign in the remarks (default was RMK/,STS/)
+Label_Field18_Flag_Items=CS/,CALLSIGN
 
 System_FPASD_MinState=1
 // min concerned
