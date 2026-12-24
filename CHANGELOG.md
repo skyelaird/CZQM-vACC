@@ -15,6 +15,7 @@ and AIRAC dating (YYYY.MM) for data updates.
 - Removed `releases/`, `TopSky/source/TS_Beta/`, the GNG test packages and the release build scripts. They remain in git history
 - `GNG/` now holds the files of the CZQQ packages, checked against GNG on 23 December 2026, with a list of which file goes in which package (`GNG/packages.csv`)
 - Removed `TopSky/source/`: its plugin copies dated from May and no longer matched GNG
+- GNG now takes the supported files in `GNG/` from GitHub. The legacy CSiT, CAATS and CANscope files and the VATCAN plugins are kept as uploads in GNG and are no longer in this folder
 
 ### Displays and settings
 - `NF_APP_TS`: Goose Bay boundary updated to its current name, so it draws again
