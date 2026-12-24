@@ -34,7 +34,7 @@ for url in OVERPASS_ENDPOINTS:
     req = urllib.request.Request(
         url, data=data,
         headers={"Content-Type": "text/plain; charset=utf-8",
-                 "User-Agent": "CZQM-vACC-GroundRadar-OSM/0.1 (joel@joelmorin.com)"},
+                 "User-Agent": "CZQM-vACC-GroundRadar-OSM/0.1 (+https://github.com/skyelaird/CZQM-vACC)"},
     )
     t0 = time.time()
     try:
