@@ -34,7 +34,6 @@ Set these in **NAV > Settings**, for each FIR:
 
 | File | Why | Where it comes from |
 |---|---|---|
-| `Plugins/Maestroplugin_1.1/MAESTROsettings.txt` | Holds the shared upload login | GNG upload. Copy [`MAESTROsettings.template.txt`](MAESTROsettings.template.txt) and fill in the two `System_Web_..._UL` lines |
 | `Plugins/XPGuard/XPGuardES.dll` | Not published here without its author's agreement | GNG upload |
 | `Plugins/isec.txt` | Navigraph data | GNG upload |
 | `NavData/`, `ICAO/`, sector files, `Settings/VoiceChannels.txt` | GNG generates them for each AIRAC | GNG |
@@ -43,6 +42,7 @@ GNG also holds old files that are in no released package (vSMR, CANscope.dll, a 
 
 ## Rules
 
-- **This repository is public.** Never add `TopSkyCPDLChoppieCode.txt`, `MAESTROsettings.txt`, `xpguard-token.txt`, or a `.prf` or settings file with a saved login. The vSMR password on line 26 of `CAATS Plug-in settings.txt` and `CSIT Plug-in settings.txt` is blank on purpose.
+- **This repository is public.** Never add `TopSkyCPDLChoppieCode.txt`, `xpguard-token.txt`, or a `.prf` or settings file with a saved login. The vSMR password on line 26 of `CAATS Plug-in settings.txt` and `CSIT Plug-in settings.txt` is blank on purpose.
+- `MAESTROsettings.txt` includes the shared MAESTRO login on purpose. Controllers need it to run as MASTER. If the password changes on the server, change it here and rebuild the packages.
 - Git keeps these files byte for byte, including line endings.
 - In 30 ASR files the `SECTORFILE` path is blank. GNG blanks it anyway when it builds a package.

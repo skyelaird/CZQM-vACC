@@ -99,7 +99,7 @@ Plugins/Maestroplugin_1.1/Documentation/Developer/MAESTROapi.h,x,x,,,,x,,yes
 Plugins/Maestroplugin_1.1/Documentation/Developer/MAESTROsettings_example.txt,x,x,x,,,x,,yes
 Plugins/Maestroplugin_1.1/ICAO_Aircraft.json,x,x,x,,,x,,yes
 Plugins/Maestroplugin_1.1/MAESTRO.dll,x,x,x,,,x,,yes
-Plugins/Maestroplugin_1.1/MAESTROsettings.txt,x,x,x,,,x,,no
+Plugins/Maestroplugin_1.1/MAESTROsettings.txt,x,x,x,,,x,,yes
 Plugins/RDF/RDFPlugin.dll,x,x,x,,,x,,yes
 Plugins/RDFPlugin.dll,x,x,,,,,x,yes
 Plugins/SectorFileProviderDescriptor.txt,,,,,,,,no
