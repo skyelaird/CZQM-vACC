@@ -1,0 +1,49 @@
+DisplayTypeName:Standard ES radar screen
+DisplayTypeNeedRadarContent:1
+DisplayTypeGeoReferenced:1
+SECTORFILE:
+Download\CZQQ\CZQQ-CZQM-CZQX_20230618180031-230601-0001.sct
+SECTORTITLE:
+ARTCC high boundary:AoR CTR KZBW Boston North East Sector:
+ARTCC high boundary:AoR CTR KZBW Boston South East Sector:
+ARTCC high boundary:CZQM CZQM-NY South Transition:
+ARTCC high boundary:CZQM QM HIGH:
+ARTCC high boundary:CZQM ZV:
+ARTCC high boundary:CZQX CZQX_CTR:
+ARTCC high boundary:CZQX GOTA_N_E:
+ARTCC high boundary:FIR border CZQM MTL_HI_ALL:
+ARTCC low boundary:CYAY St Anthony Class E:
+ARTCC low boundary:CYDF DeerLake Class E:
+ARTCC low boundary:CYJT Stephenville Class E:
+ARTCC low boundary:CYQX Gander Terminal:
+ARTCC low boundary:CYQX Gander TWR CZ:
+ARTCC low boundary:CYYT ST Johns TWR CZ:
+ARTCC low boundary:CYYT St. Johns Terminal:
+ARTCC low boundary:CZQM CAPE BRETON:
+Geo:CZQM Coastline:
+VORs:YAY:name
+VORs:YAY:symbol
+VORs:YDF:name
+VORs:YDF:symbol
+VORs:YJT:name
+VORs:YJT:symbol
+VORs:YQX:name
+VORs:YQX:symbol
+VORs:YQY:name
+VORs:YQY:symbol
+VORs:YYT:name
+VORs:YYT:symbol
+SHOWC:1
+SHOWSB:0
+BELOW:0
+ABOVE:0
+LEADER:5
+SHOWLEADER:1
+TURNLEADER:0
+HISTORY_DOTS:5
+SIMULATION_MODE:1
+DISABLEPANNING:0
+DISABLEZOOMING:0
+DisplayRotation:18.00000
+TAGFAMILY:CSiT
+WINDOWAREA:0.000000:0.000000:0.000000:0.000000

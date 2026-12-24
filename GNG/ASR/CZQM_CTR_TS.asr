@@ -1,0 +1,96 @@
+DisplayTypeName:Standard ES radar screen
+DisplayTypeNeedRadarContent:1
+DisplayTypeGeoReferenced:1
+
+Airports:CCQ3:name
+Airports:CCQ3:symbol
+Airports:CYAW:symbol
+Airports:CYAY:name
+Airports:CYAY:symbol
+Airports:CYDF:name
+Airports:CYDF:symbol
+Airports:CYDP:name
+Airports:CYDP:symbol
+Airports:CYFC:symbol
+Airports:CYQM:symbol
+Airports:CYQX:symbol
+Airports:CYQY:name
+Airports:CYQY:symbol
+Airports:CYSJ:symbol
+Airports:CYYG:name
+Airports:CYYG:symbol
+Airports:CYYR:symbol
+Airports:CYYT:symbol
+Airports:CYZX:symbol
+Airports:LFVP:name
+Airports:LFVP:symbol
+Fixes:IKDEM:name
+Free Text:CYFC CYFC TAXIWAY\A:freetext
+Free Text:CYFC CYFC TAXIWAY\B:freetext
+Free Text:CYFC CYFC TAXIWAY\C:freetext
+Free Text:CYFC CYFC TAXIWAY\D:freetext
+Free Text:CYQM CYQM TAXIWAY\A:freetext
+Free Text:CYQM CYQM TAXIWAY\B:freetext
+Free Text:CYQM CYQM TAXIWAY\C:freetext
+Free Text:CYQM CYQM TAXIWAY\D:freetext
+Free Text:CYQM CYQM TAXIWAY\E:freetext
+Free Text:CYQM CYQM TAXIWAY\F:freetext
+Free Text:CYQX CYQX TAXIWAY\1:freetext
+Free Text:CYQX CYQX TAXIWAY\2:freetext
+Free Text:CYQX CYQX TAXIWAY\3:freetext
+Free Text:CYQX CYQX TAXIWAY\A:freetext
+Free Text:CYQX CYQX TAXIWAY\B:freetext
+Free Text:CYQX CYQX TAXIWAY\C:freetext
+Free Text:CYQX CYQX TAXIWAY\D:freetext
+Free Text:CYQX CYQX TAXIWAY\E:freetext
+Free Text:CYQX CYQX TAXIWAY\F:freetext
+Free Text:CYQX CYQX TAXIWAY\G:freetext
+Free Text:CYYR CYYR TAXIWAY\A:freetext
+Free Text:CYYR CYYR TAXIWAY\A1:freetext
+Free Text:CYYR CYYR TAXIWAY\B:freetext
+Free Text:CYYR CYYR TAXIWAY\C:freetext
+Free Text:CYYR CYYR TAXIWAY\D:freetext
+Free Text:CYYR CYYR TAXIWAY\F:freetext
+Free Text:CYYR CYYR TAXIWAY\G:freetext
+Free Text:CYYR CYYR TAXIWAY\H:freetext
+Free Text:CYYR CYYR TAXIWAY\J:freetext
+Free Text:CYYR CYYR TAXIWAY\M:freetext
+Free Text:CYYR CYYR TAXIWAY\N:freetext
+Free Text:CYYR CYYR TAXIWAY\P:freetext
+Free Text:CYYR CYYR TAXIWAY\Q:freetext
+Free Text:CYYT CYYT TAXIWAY\B:freetext
+Free Text:CYYT CYYT TAXIWAY\C:freetext
+Free Text:CYYT CYYT TAXIWAY\D:freetext
+Free Text:CYYT CYYT TAXIWAY\G:freetext
+Free Text:CYYT CYYT TAXIWAY\H:freetext
+Free Text:CYYT CYYT TAXIWAY\J:freetext
+Free Text:CYYT CYYT TAXIWAY\K:freetext
+Free Text:CYYT CYYT TAXIWAY\M:freetext
+Geo:CYFC Groundlayout Fredericton:
+Geo:CYHZ Groundlayout Halifax:
+Geo:CYQX Groundlayout Gander:
+Geo:CYYR Groundlayout Goose Bay:
+Geo:CYYT Groundlayout ST JOHNS:
+Geo:GEO:
+Regions:CYFC Fredericton:polygon
+Regions:CYHZ Halifax:polygon
+Regions:CYQM Moncton:polygon
+Regions:CYQX Gander:polygon
+Regions:CYYR Goose Bay:polygon
+Regions:CYYT St Johns:polygon
+Regions:CYZX Greenwood:polygon
+VORs:YHZ:symbol
+SHOWC:1
+SHOWSB:1
+BELOW:0
+ABOVE:0
+LEADER:3
+SHOWLEADER:1
+TURNLEADER:0
+HISTORY_DOTS:0
+SIMULATION_MODE:1
+DISABLEPANNING:0
+DISABLEZOOMING:0
+DisplayRotation:18.00000
+TAGFAMILY:TopSky_QM
+WINDOWAREA:43.173306:-67.951008:46.573489:-58.911930

@@ -1,0 +1,118 @@
+DisplayTypeName:Standard ES radar screen
+DisplayTypeNeedRadarContent:1
+DisplayTypeGeoReferenced:1
+Airports:CCQ3:name
+Airports:CCQ3:symbol
+Airports:CYAW:symbol
+Airports:CYCH:name
+Airports:CYFC:symbol
+Airports:CYHZ:symbol
+Airports:CYQM:symbol
+Airports:CYQY:name
+Airports:CYQY:symbol
+Airports:CYSU:name
+Airports:CYSU:symbol
+Airports:CYYG:name
+Airports:CYYG:symbol
+Airports:CYYR:name
+Airports:CYYR:symbol
+Airports:CZBF:name
+Airports:CZBF:symbol
+Fixes:ACADN:name
+Fixes:ACADN:symbol
+Fixes:KELNO:name
+Fixes:KELNO:symbol
+Free Text:CYFC CYFC TAXIWAY\A:freetext
+Free Text:CYFC CYFC TAXIWAY\B:freetext
+Free Text:CYFC CYFC TAXIWAY\C:freetext
+Free Text:CYFC CYFC TAXIWAY\D:freetext
+Free Text:CYQM CYQM TAXIWAY\A:freetext
+Free Text:CYQM CYQM TAXIWAY\B:freetext
+Free Text:CYQM CYQM TAXIWAY\C:freetext
+Free Text:CYQM CYQM TAXIWAY\D:freetext
+Free Text:CYQM CYQM TAXIWAY\E:freetext
+Free Text:CYQM CYQM TAXIWAY\F:freetext
+Free Text:CYZX CYZX TAXIWAY\A:freetext
+Free Text:CYZX CYZX TAXIWAY\B:freetext
+Free Text:CYZX CYZX TAXIWAY\C:freetext
+Free Text:CYZX CYZX TAXIWAY\D:freetext
+Free Text:CYZX CYZX TAXIWAY\E:freetext
+Free Text:CYZX CYZX TAXIWAY\F:freetext
+Free Text:CYZX CYZX TAXIWAY\G:freetext
+Free Text:CYZX CYZX TAXIWAY\H:freetext
+Free Text:CYZX CYZX TAXIWAY\J:freetext
+Free Text:CYZX CYZX TAXIWAY\K:freetext
+Free Text:CYZX CYZX TAXIWAY\L:freetext
+Free Text:CYZX CYZX TAXIWAY\M:freetext
+Free Text:CYZX CYZX TAXIWAY\R:freetext
+Geo:CYFC Groundlayout Fredericton:
+Geo:CYHZ Groundlayout Halifax:
+Geo:CYQM Groundlayout Moncton:
+Geo:CYYG Groundlayout Charlottetown:
+Geo:GEO:
+Regions:CYFC Fredericton:polygon
+Regions:CYQM Moncton:polygon
+Regions:CYZX Greenwood:polygon
+Runways:CYFC 09-27:centerline
+Runways:CYFC 09-27:extended centerline 1
+Runways:CYFC 09-27:extended centerline 2
+Runways:CYFC 09-27:name
+Runways:CYFC 15-33:centerline
+Runways:CYFC 15-33:extended centerline 1
+Runways:CYFC 15-33:extended centerline 2
+Runways:CYFC 15-33:name
+Runways:CYQM 06-24:centerline
+Runways:CYQM 06-24:extended centerline 1
+Runways:CYQM 06-24:extended centerline 2
+Runways:CYQM 06-24:name
+Runways:CYQM 11-29:centerline
+Runways:CYQM 11-29:extended centerline 1
+Runways:CYQM 11-29:extended centerline 2
+Runways:CYQM 11-29:name
+Runways:CYSJ 05-23:centerline
+Runways:CYSJ 05-23:extended centerline 1
+Runways:CYSJ 05-23:extended centerline 2
+Runways:CYSJ 05-23:name
+Runways:CYSJ 14-32:centerline
+Runways:CYSJ 14-32:extended centerline 1
+Runways:CYSJ 14-32:extended centerline 2
+Runways:CYSJ 14-32:name
+Runways:CYYG 03-21:centerline
+Runways:CYYG 10-28:centerline
+Runways:CYZX 08-26:centerline
+Runways:CYZX 08-26:extended centerline 1
+Runways:CYZX 08-26:extended centerline 2
+Runways:CYZX 08-26:name
+Runways:CYZX 12-30:centerline
+Runways:CYZX 12-30:extended centerline 1
+Runways:CYZX 12-30:extended centerline 2
+Runways:CYZX 12-30:name
+VORs:UZX:name
+VORs:UZX:symbol
+VORs:YHZ:symbol
+VORs:YYG:symbol
+SHOWC:1
+SHOWSB:1
+BELOW:0
+ABOVE:0
+LEADER:3
+SHOWLEADER:1
+TURNLEADER:0
+HISTORY_DOTS:5
+SIMULATION_MODE:1
+DISABLEPANNING:0
+DISABLEZOOMING:0
+DisplayRotation:18.00000
+TAGFAMILY:TopSky_QM
+WINDOWAREA:43.099668:-68.813164:45.828534:-61.594506
+
+PLUGIN:Virtual Controller Assistant:ANTIALIAS:1
+PLUGIN:Virtual Controller Assistant:CDSHOW:1
+PLUGIN:Virtual Controller Assistant:CDXPOS:100
+PLUGIN:Virtual Controller Assistant:CDYPOS:100
+PLUGIN:Virtual Controller Assistant:DEGRADINGTRAIL:0
+PLUGIN:Virtual Controller Assistant:FADETRAIL:0
+PLUGIN:Virtual Controller Assistant:MAXTRAIL:6
+PLUGIN:Virtual Controller Assistant:TRAILCOLOUR:1344255
+PLUGIN:Virtual Controller Assistant:TRAILSHOW:1
+PLUGIN:Virtual Controller Assistant:TRAILTYPE:2

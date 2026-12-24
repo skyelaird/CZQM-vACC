@@ -1,0 +1,245 @@
+File,CZQM-CZQX-FULL-PACKAGE,CZQM_TopSky,CZQM-CZQX-UPDATE,CZQM_FE,CrossThePond,JOEL-TEST,JOEL-TEST-FULL-PACKAGE,In repository
+Alias/alias.txt,x,,x,x,,,x,yes
+ASR/APP/CYHZ/YHZ_05.asr,x,,,,,,x,yes
+ASR/APP/CYHZ/YHZ_14.asr,x,,,,,,x,yes
+ASR/APP/CYHZ/YHZ_23.asr,x,,,,,,x,yes
+ASR/APP/CYHZ/YHZ_32.asr,x,,,,,,x,yes
+ASR/APP/CYQX_APP.asr,x,,,,,,x,yes
+ASR/APP/CYYT_APP.asr,x,,,,,,x,yes
+ASR/APP/YSJ_YQM_APP.asr,x,,,,,,x,yes
+ASR/APP/YYR_APP.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/APP/CYHZ/YHZ_05_CAAT.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/APP/CYHZ/YHZ_14_CAAT.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/APP/CYHZ/YHZ_23_CAAT.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/APP/CYHZ/YHZ_32_CAAT.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/APP/QX_APP_CAT.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/APP/SJ_QM_APP_CAT.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/APP/YHZ_APP_CAT.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/APP/YYR_APP_CAT.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/APP/YYT_APP_CAT.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/CTR/QM_B_CAAT.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/CTR/QM_CAAT.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/CTR/QM_QX_CAATS.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/CTR/QM_Z_CAT.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/CTR/QX_CAT.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/CTR/QX_G_CAT.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/CTR/QX_N_CTR_CAAT.asr,x,,,,,,x,yes
+ASR/CAATS DISPLAY/CTR/QX_S_CTR_CAAT.asr,x,,,,,,x,yes
+ASR/CTR/QM_CTR.asr,x,,,,,,x,yes
+ASR/CTR/QM_QX_CTR.asr,x,,,,,,x,yes
+ASR/CTR/QX_N_CTR.asr,x,,,,,,x,yes
+ASR/CTR/QX_S_CTR.asr,x,,,,,,x,yes
+ASR/CZQM_CTR.asr,x,,,,,,,yes
+ASR/CZQM_CTR_TS.asr,x,x,x,x,,,,yes
+ASR/GND/CYFC_GND.asr,x,,,,,,x,yes
+ASR/GND/CYHZ_GND.asr,x,,,,,,x,yes
+ASR/GND/CYHZ_GRP_GND.asr,x,,,,,,,yes
+ASR/GND/CYQM_GND.asr,x,,,,,,x,yes
+ASR/GND/CYQX_GND.asr,x,,,,,,x,yes
+ASR/GND/CYYR_GND.asr,x,,,,,,x,yes
+ASR/GND/CYYT_GND.asr,x,,,,,,x,yes
+ASR/GRP/CYHZ-GND_GRP.asr,x,x,,x,,,,yes
+ASR/GRP/CYHZ-TWR_GRP.asr,x,x,,x,,,,yes
+ASR/GRP/CYYT_GND - GRP.asr,x,x,,x,,,,yes
+ASR/GRP/CYYT_TWR - GRP.asr,x,x,,x,,,,yes
+ASR/GRP/CYZX_GND - GRP.asr,x,x,,x,,,,yes
+ASR/GRP/CYZX_TWR - GRP.asr,x,x,,x,,,,yes
+ASR/GRP/LFVP_GND - GRP.asr,x,x,,,,,,yes
+ASR/GRP/LFVP_TWR - GRP.asr,x,x,,,,,,yes
+ASR/GRP/YFC_GND GRP.asr,x,x,,x,,,,yes
+ASR/GRP/YFC_TWR GRP.asr,x,x,,x,,,,yes
+ASR/GRP/YQM_GND GRP.asr,x,x,,x,,,,yes
+ASR/GRP/YQM_TWR GRP.asr,x,x,,x,,,,yes
+ASR/GRP/YQX_GND GRP.asr,x,x,,x,,,,yes
+ASR/GRP/YQX_TWR GRP.asr,x,x,,x,,,,yes
+ASR/GRP/YYR_GND - GRP.asr,x,x,,x,,,,yes
+ASR/GRP/YYR_TWR - GRP.asr,x,x,,x,,,,yes
+ASR/GRP/YZX_GND - GRP.asr,x,x,,,,,,yes
+ASR/NF_APP_TS.asr,x,x,x,,,,,yes
+ASR/QM_LO_APP_TS.asr,x,x,x,x,,,,yes
+ASR/TWR/CYFC_TWR.asr,x,,,,,,x,yes
+ASR/TWR/CYHZ_TWR.asr,x,,,,,,x,yes
+ASR/TWR/CYQM_TWR.asr,x,,,,,,x,yes
+ASR/TWR/CYQX_TWR.asr,x,,,,,,x,yes
+ASR/TWR/CYYR_TWR.asr,x,,,,,,x,yes
+ASR/TWR/CYYT_TWR.asr,x,,,,,,x,yes
+ASR/TWR/CYZX_TWR.asr,x,,,,,,x,yes
+ASR/YHZ_GND.asr,x,,,,,,,yes
+ASR/YQM_APP_NF.asr,x,,,,,,,yes
+ASR/YQM_APP_QM_Lo_TS.asr,x,x,x,x,,,,yes
+ICAO/ICAO_Aircraft.txt,x,x,x,,,x,x,no
+ICAO/ICAO_Airlines.txt,x,x,x,,,x,x,no
+ICAO/ICAO_Airports.txt,x,x,x,,,x,x,no
+NavData/airway.txt,x,x,x,,,x,x,no
+NavData/icao.txt,x,x,x,,,x,x,no
+NavData/isec.txt,x,x,x,,,x,x,no
+Other/Liveatc.txt,x,x,x,,,x,x,yes
+Other/Login profiles.txt,x,x,x,,,x,x,yes
+Plugins/221013-185940.png,,,,,,,x,no
+Plugins/CANscope.dll,,,,,,,x,no
+Plugins/GRP/Ground Radar plugin for EuroScope - Developer Guide.pdf,x,x,x,,,x,,yes
+Plugins/GRP/Ground Radar plugin for EuroScope - General.pdf,x,x,x,,,x,,yes
+Plugins/GRP/Ground Radar plugin for EuroScope - Version History.pdf,x,x,x,,,x,,yes
+Plugins/GRP/GRplugin.dll,x,x,x,,,x,,yes
+Plugins/GRP/GRpluginMaps.txt,x,x,x,,,x,,yes
+Plugins/GRP/GRpluginOperatorInfo.txt,x,x,x,,,x,,yes
+Plugins/GRP/GRpluginSettings.txt,x,x,x,,,x,,yes
+Plugins/GRP/GRpluginStands.txt,x,x,x,,,x,,yes
+Plugins/GRP/ICAO_Aircraft.json,x,x,x,,,x,,yes
+Plugins/GRP/ICAO_Aircraft.txt,x,,x,,,x,,yes
+Plugins/GRP/ICAO_Airlines.txt,x,,x,,,x,,yes
+Plugins/GRP/ICAO_Airports.txt,x,,x,,,x,,yes
+Plugins/isec.txt,x,,,,,,x,no
+Plugins/Maestroplugin_1.1/Documentation/Controller/MAESTRO plugin for EuroScope - General.pdf,x,x,x,,,x,,yes
+Plugins/Maestroplugin_1.1/Documentation/Controller/Software and Tools.html,x,x,x,,,x,,yes
+Plugins/Maestroplugin_1.1/Documentation/Controller/Software and Tools_files/css,x,x,x,,,x,,yes
+Plugins/Maestroplugin_1.1/Documentation/Developer/MAESTRO plugin for EuroScope - Developer Guide.pdf,x,x,x,,,x,,yes
+Plugins/Maestroplugin_1.1/Documentation/Developer/MAESTRO.lib,x,x,,,,x,,yes
+Plugins/Maestroplugin_1.1/Documentation/Developer/MAESTROapi.h,x,x,,,,x,,yes
+Plugins/Maestroplugin_1.1/Documentation/Developer/MAESTROsettings_example.txt,x,x,x,,,x,,yes
+Plugins/Maestroplugin_1.1/ICAO_Aircraft.json,x,x,x,,,x,,yes
+Plugins/Maestroplugin_1.1/MAESTRO.dll,x,x,x,,,x,,yes
+Plugins/Maestroplugin_1.1/MAESTROsettings.txt,x,x,x,,,x,,yes
+Plugins/RDF/RDFPlugin.dll,x,x,x,,,x,,yes
+Plugins/RDFPlugin.dll,x,x,,,,,x,yes
+Plugins/SectorFileProviderDescriptor.txt,,,,,,,,no
+Plugins/TopSky2.6/Documentation/Controller/Setup A/TopSky plugin for EuroScope - Coordination - A.pdf,,,,,,x,,no
+Plugins/TopSky2.6/Documentation/Controller/Setup A/TopSky plugin for EuroScope - Data Link Functions - A.pdf,,,,,,x,,no
+Plugins/TopSky2.6/Documentation/Controller/Setup A/TopSky plugin for EuroScope - General - A.pdf,,,,,,x,,no
+Plugins/TopSky2.6/Documentation/Controller/Setup B (COOPANS)/TopSky plugin for EuroScope - Coordination - B.pdf,x,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Controller/Setup B (COOPANS)/TopSky plugin for EuroScope - Data Link Functions - B.pdf,x,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Controller/Setup B (COOPANS)/TopSky plugin for EuroScope - General - B.pdf,x,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/[Compare Report] TopSky plugin for EuroScope - Developer Guide 2.5 vs beta.pdf,,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/Colors.txt,,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/CursorsBlack/TopSkyCursorArrowLeft.cur,,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/CursorsBlack/TopSkyCursorArrowRight.cur,,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/CursorsBlack/TopSkyCursorCross.cur,,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/CursorsBlack/TopSkyCursorMove.cur,,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/CursorsBlack/TopSkyCursorResize.cur,,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/CursorsBlack/TopSkyCursorStop.cur,,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/CursorsWhite/TopSkyCursorArrowLeft.cur,,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/CursorsWhite/TopSkyCursorArrowRight.cur,,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/CursorsWhite/TopSkyCursorCross.cur,,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/CursorsWhite/TopSkyCursorMove.cur,,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/CursorsWhite/TopSkyCursorResize.cur,,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/CursorsWhite/TopSkyCursorStop.cur,,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/readme.txt,,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/Settings  - Setup A/Lists.txt,,,,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/Settings  - Setup A/Plugins.txt,,,,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/Settings  - Setup A/Tags.txt,,,,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/Settings  - Setup A/TopSky plugin for EuroScope - Example Setup Description - A.pdf,,,,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/Settings  - Setup B (COOPANS)/Lists.txt,x,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/Settings  - Setup B (COOPANS)/Plugins.txt,x,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/Settings  - Setup B (COOPANS)/Tags.txt,x,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/Settings  - Setup B (COOPANS)/TopSky plugin for EuroScope - Example Setup Description - B.pdf,x,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/TopSky plugin for EuroScope - Developer Guide.pdf,x,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/TopSky_Developer_Guide_Settings with colours.xlsm,,,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/TopSky_Developer_Guide_Settings.xlsx,,x,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/Developer/TopSky_Developer_Guide_Settings_with_colours_merged.xlsm,,,x,,,x,,yes
+Plugins/TopSky2.6/Documentation/TopSky plugin for EuroScope - Version History.pdf,x,x,x,,,x,,yes
+Plugins/TopSky2.6/ICAO_Aircraft.json,x,x,x,,,x,,yes
+Plugins/TopSky2.6/ICAO_Aircraft.txt,x,x,x,,,x,,yes
+Plugins/TopSky2.6/ICAO_Airlines.txt,x,x,x,,,x,,yes
+Plugins/TopSky2.6/ICAO_Airlines_Virtual.txt,x,x,x,,,x,,yes
+Plugins/TopSky2.6/ICAO_Airports.txt,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSky.dll,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkyAirspace.txt,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkyAreas.txt,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkyCPDLC.txt,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkyCPDLChoppieCode.txt,,,,,,,,no
+Plugins/TopSky2.6/TopSkyCursorArrowLeft.cur,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkyCursorArrowRight.cur,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkyCursorCross.cur,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkyCursorMove.cur,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkyCursorResize.cur,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkyCursorStop.cur,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkyFAST.txt,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkyMaps.txt,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkyMSAW.txt,x,,,,,,,yes
+Plugins/TopSky2.6/TopSkySettings.txt,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkySoundAPW.wav,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkySoundCoord.wav,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkySoundCoordACP.wav,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkySoundCoordRJC.wav,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkySoundCPDLC.wav,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkySoundSTCA.wav,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkySSRcodes.txt,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkySymbols.txt.off,x,x,x,,,x,,yes
+Plugins/TopSky2.6/TopSkyViews.txt,x,x,x,,,x,,yes
+Plugins/VATCAN.Bookings.Manual.pdf,x,,,,,,x,yes
+Plugins/vatcan_bookings.json,x,,,,,,x,yes
+Plugins/VATCANBookings.dll,x,,,,,,x,yes
+Plugins/VATCANSitu.dll,x,,,,,,x,yes
+Plugins/VCH/VCH.dll,x,x,x,,,x,,yes
+Plugins/vSMR-1.5/ICAO_Airlines.txt,,,,,,,,no
+Plugins/vSMR-1.5/vSMR.dll,,,,,,,,no
+Plugins/vSMR-1.5/vSMR_Profiles.json,,,,,,,,no
+Plugins/waypoints.txt,x,,,,,,x,yes
+Plugins/XPGuard/readme.txt,x,x,x,,,,,yes
+Plugins/XPGuard/settings - Copy.json,x,x,x,,,,,yes
+Plugins/XPGuard/XPGuardES.dll,x,x,x,,,,,no
+CZQM TopSky.prf,x,x,x,x,x,,,yes
+CZQM-CAATS.prf,x,,,,,,x,yes
+CZQM.prf,x,,,,,,x,yes
+CZQQ.rwy,x,,x,x,,,,yes
+ipaddr.txt,x,,x,,,x,x,yes
+Settings/CAATS Arrival list configuration.txt,x,,,,,,x,yes
+Settings/CAATS Departure list configuration.txt,x,,,,,,x,yes
+Settings/CAATS Flight Plan list configuration.txt,x,,,,,,x,yes
+Settings/CAATS General settings.txt,x,,,,,,x,yes
+Settings/CAATS Plug-in settings.txt,x,,,,,,x,yes
+Settings/CAATS Screen layout.txt,x,,,,,,x,yes
+Settings/CAATS Sector exit list configuration.txt,x,,,,,,x,yes
+Settings/CAATS Sector inbound list configuration.txt,x,,,,,,x,yes
+Settings/CAATS Symbology.txt,x,,,,,,x,yes
+Settings/CAATS TAG definations.txt,x,,,,,,x,yes
+Settings/CANscope IFR settings.txt,,,,,,,x,yes
+Settings/CANscope symbology.txt,,,,,,,x,yes
+Settings/CANscope tags.txt,,,,,,,x,yes
+Settings/CANscope VFR settings.txt,x,,,,,,x,yes
+Settings/CSIT Arrival list configuration.txt,x,,,,,,x,yes
+Settings/CSIT Departure list configuration.txt,x,,,,,,x,yes
+Settings/CSIT Flight Plan list configuration.txt,x,,,,,,x,yes
+Settings/CSIT General settings.txt,x,,,,,,x,yes
+Settings/CSIT Plug-in settings.txt,x,,,,,,x,yes
+Settings/CSIT Screen layout.txt,x,,,,,,x,yes
+Settings/CSIT Sector exit list configuration.txt,x,,,,,,x,yes
+Settings/CSIT Sector inbound list configuration.txt,x,,,,,,x,yes
+Settings/CSIT Symbology.txt,x,,,,,,x,yes
+Settings/CSIT TAG definations.txt,x,,,,,,x,yes
+Settings/QM/General.txt,x,x,x,,,,,yes
+Settings/QM/Lists.txt,x,x,x,,,,,yes
+Settings/QM/Plugin.txt,x,x,x,,,,,yes
+Settings/QM/Screen.txt,x,x,x,,,,,yes
+Settings/QM/Symbology.txt,x,x,x,,,,,yes
+Settings/QM/Tags.txt,x,x,x,,,,,yes
+Settings/Situ Settings/CAATS Symbology.txt,x,,,,,,x,yes
+Settings/Situ Settings/CAATS TAG definations.txt,x,,,,,,x,yes
+Settings/Situ Settings/FAQ.txt,x,,,,,,x,yes
+Settings/TOPSKY General.txt,x,,x,,,,,yes
+Settings/TOPSKY Lists.txt,x,,x,,,,,yes
+Settings/TOPSKY Plugin.txt,x,,x,,,,,yes
+Settings/TOPSKY Screen.txt,x,,x,,,,,yes
+Settings/TOPSKY Symbology.txt,x,,x,,,,,yes
+Settings/TOPSKY Tags.txt,x,,x,,,,,yes
+Settings/VoiceChannels.txt,x,x,x,,x,,x,no
+Sounds/atc_message.wav,x,x,x,,,,x,yes
+Sounds/broadcast_message.wav,x,x,x,,,,x,yes
+Sounds/conflict_alert.wav,x,x,x,,,,x,yes
+Sounds/connected.wav,x,x,x,,,,x,yes
+Sounds/disconnected.wav,x,x,x,,,,x,yes
+Sounds/handoff_accept.wav,x,x,x,,,,x,yes
+Sounds/handoff_refused.wav,x,x,x,,,,x,yes
+Sounds/handoff_request.wav,x,x,x,,,,x,yes
+Sounds/landline_request.wav,x,x,x,,,,x,yes
+Sounds/new_atis.wav,x,x,x,,,,x,yes
+Sounds/ongoing_accepted.wav,x,x,x,,,,x,yes
+Sounds/ongoing_manual.wav,x,x,x,,,,x,yes
+Sounds/ongoing_refused.wav,x,x,x,,,,x,yes
+Sounds/ongoing_request.wav,x,x,x,,,,x,yes
+Sounds/pointout.wav,x,x,x,,,,x,yes
+Sounds/private_message.wav,x,x,x,,,,x,yes
+Sounds/radio_message.wav,x,x,x,,,,x,yes
+Sounds/reminder.wav,,x,x,,,,,yes
+Sounds/startup.wav,x,x,x,,,,x,yes
+Sounds/supervisor_message.wav,x,x,x,,,,x,yes

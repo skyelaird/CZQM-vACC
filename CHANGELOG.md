@@ -13,6 +13,8 @@ and AIRAC dating (YYYY.MM) for data updates.
 ### Repository
 - EuroScope packages are now distributed only through [GNG](https://files.aero-nav.com/CZQQ). The TopSky Complete, TopSky Data and Ground Radar releases are obsolete
 - Removed `releases/`, `TopSky/source/TS_Beta/`, the GNG test packages and the release build scripts. They remain in git history
+- `GNG/` now holds the files of the CZQQ packages, checked against GNG on 23 December 2026, with a list of which file goes in which package (`GNG/packages.csv`)
+- Removed `TopSky/source/`: its plugin copies dated from May and no longer matched GNG
 
 ### RunwayAdvisor — rates and runway selection (aligned with atfm-tools v0.7.83–v0.7.84)
 - Removed the 12/hr departure cap on single-runway A/D configurations: declared single-runway rates now apply as published (e.g. CYHZ 14/32 18/18), and an unmatched A/D runway alternates arrival-departure (ADR = AAR)
