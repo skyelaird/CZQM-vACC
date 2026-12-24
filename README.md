@@ -29,6 +29,7 @@ The TopSky Complete, TopSky Data and Ground Radar releases that used to be publi
 
 | Folder | Contents |
 |---|---|
+| `GNG/` | Plugin data files that GNG pulls into the packages ([how it works](GNG/)) |
 | `TopSky/source/` | EuroScope profile and plugin files |
 | `TopSky/Tools/rf-arc-generator/` | Builds TopSky maps for RNAV approach RF legs ([guide](TopSky/Tools/rf-arc-generator/TopSky_RF_Generator_Usage_Guide.md)) |
 | `CDM/` | Rates, taxi zones and SID intervals for the CDM plugin |

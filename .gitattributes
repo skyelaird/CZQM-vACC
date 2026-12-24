@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Keep GNG plugin files byte-for-byte (no line ending changes)
+GNG/Plugins/** -text

@@ -66,3 +66,5 @@ scratch/
 
 # Credentials (never commit or package)
 TopSkyCPDLChoppieCode.txt
+xpguard-token.txt
+GNG/**/MAESTROsettings.txt
