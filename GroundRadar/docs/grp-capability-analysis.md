@@ -1,5 +1,7 @@
 # GRP capability analysis
 
+> **Older notes, May 2026.** The `reference docs` folder mentioned here has been removed. The plugin manuals and current files are in `GNG/Plugins/GRP/`, the displays in `GNG/ASR/GRP/`. Sector files come from GNG and are not kept here.
+
 Synthesis of the Ground Radar plugin 1.6 manual against the LPPT and Norway implementation patterns, with a CZQM recommendation. Written 2026-05-15 from the three PDFs in `reference docs/`:
 
 - `Ground Radar plugin for EuroScope - Developer Guide.pdf` (73 pages — authoritative spec)

@@ -2,10 +2,6 @@
 
 All notable changes to CZQM/CZQX vACC controller resources will be documented in this file.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html) for software releases,
-and AIRAC dating (YYYY.MM) for data updates.
-
 ---
 
 ## [Unreleased]
@@ -13,9 +9,14 @@ and AIRAC dating (YYYY.MM) for data updates.
 ### Repository
 - EuroScope packages are now distributed only through [GNG](https://files.aero-nav.com/CZQQ). The TopSky Complete, TopSky Data and Ground Radar releases are obsolete
 - Removed `releases/`, `TopSky/source/TS_Beta/`, the GNG test packages and the release build scripts. They remain in git history
-- `GNG/` now holds the files of the CZQQ packages, checked against GNG on 23 December 2026, with a list of which file goes in which package (`GNG/packages.csv`)
+- `GNG/` now holds the files of the CZQQ packages, checked against GNG on 23 December 2026, with a list of which file goes in which package (`docs/gng-packages.csv`)
 - Removed `TopSky/source/`: its plugin copies dated from May and no longer matched GNG
 - GNG now takes the supported files in `GNG/` from GitHub. The legacy CSiT, CAATS and CANscope files and the VATCAN plugins are kept as uploads in GNG and are no longer in this folder
+- Removed files that are obsolete or already in `GNG/`: the MAESTRO server prototype, the ground radar snapshot and reference documents, the old Runway Advisor code (its address still redirects), and old notes. They remain in git history
+- `CONTRIBUTING.md` rewritten for the GNG workflow
+
+### Tools
+- RF leg maps: `rf_legs.py` replaces `topsky_rf_generator.py`. It reads the arc centres from the Little Navmap Navigraph database instead of working them out from the sector file
 
 ### Displays and settings
 - `NF_APP_TS`: Goose Bay boundary updated to its current name, so it draws again
@@ -28,30 +29,11 @@ and AIRAC dating (YYYY.MM) for data updates.
 ### TopSky
 - MSAW: replaced `TopSkyMSAW.txt` with the 6 November 2026 build (terrain grid, 51 aerodrome inhibit areas, approach path monitoring for seven towered aerodromes). Approach path altitudes are provisional
 
-### RunwayAdvisor — rates and runway selection (aligned with atfm-tools v0.7.83–v0.7.84)
-- Removed the 12/hr departure cap on single-runway A/D configurations: declared single-runway rates now apply as published (e.g. CYHZ 14/32 18/18), and an unmatched A/D runway alternates arrival-departure (ADR = AAR)
-- Runway-separation switch for a single runway used for both arrivals and departures: **AUTO** = IFR rule (departure rolling before the arrival is 2 NM out); **OVR** = tower runway separation, one aircraft on the runway, accepted in VMC only (IFR applies again if the weather drops to IMC). OVR scales the declared rate by a first-principles cycle model (ROT 58 s, line-up 20 s, takeoff roll 36 s, 140 kt final)
-- When no runway meets the wind limits (e.g. CYYT in a strong crosswind), ATC can now select a runway; the configuration is labelled "ATC, over wind limits"
-
-### MAESTRO — Arrival Management System
-- Node.js server implementation (v1.0.0-alpha)
-- Master/Slave coordination system
-- REST API for EuroScope plugin integration
-- Comprehensive training materials
-- Deployment documentation for VPS hosting
-- Integration guide (4 implementation options)
-
-### TopSky Complete
-- Performance optimizations in progress
-- Additional ASR profiles under development
-- UK Controller Plugin integration testing
-
-### Ground Radar Plugin
-- Additional airport profiles in development (CYQM, CYYT, CYSJ, CYFC)
-- Stand assignment lists
-- Taxi route definitions
-
 ---
+
+# Retired packages
+
+The releases below were published here before December 2026. They are obsolete: use the [GNG packages](https://files.aero-nav.com/CZQQ).
 
 ## [v0.9.05] - 2026-04-05 (Beta)
 
@@ -291,123 +273,3 @@ This was an internal development version that led to v2024.11.
 - Basic airspace boundaries
 - Standard instrument departures (SIDs)
 - Standard terminal arrivals (STARs)
-
----
-
-## Development Tools
-
-### RF Arc Generator v2.2.1 - 2024-11-27
-
-#### Added
-- Automatic RF arc generation from sector file waypoints
-- Multiple output format support (COORD, COORDPOLY, COORDLINE)
-- Validation against CIFP data
-- Runway-specific arc generation
-- Batch processing for multiple airports/runways
-
-#### Features
-- Command-line interface with comprehensive arguments
-- Detailed logging and error reporting
-- Arc radius validation
-- Automatic turn direction detection
-
-#### Fixed
-- COORDLINE format bug corrected in v2.2.1
-- Improved coordinate precision handling
-
----
-
-## Future Releases
-
-### Planned for v1.0.0 (Production Release)
-
-#### TopSky Complete
-- [ ] Full UK Controller Plugin integration
-- [ ] Optimized ASR profiles for all positions
-- [ ] Complete documentation set
-- [ ] Video tutorials
-- [ ] Known issues resolved
-
-#### Ground Radar Plugin
-- [ ] CYQM (Moncton) profiles
-- [ ] CYYT (St. John's) profiles
-- [ ] CYSJ (Saint John) profiles
-- [ ] CYFC (Fredericton) profiles
-- [ ] Stand assignment database
-- [ ] Taxi route definitions
-- [ ] Conflict detection configuration
-
-#### MAESTRO
-- [ ] Production server deployment
-- [ ] EuroScope plugin integration
-- [ ] Beta testing with controllers
-- [ ] Training videos
-- [ ] First operational use during CTP event
-
-#### TopSky Data
-- [ ] AIRAC 2412 update (December 2024)
-- [ ] Additional special use airspace definitions
-- [ ] Improved coordination procedures
-- [ ] Military airspace integration
-
-### Planned for v1.1.0
-
-#### TopSky Complete
-- [ ] Additional plugins (TBD based on feedback)
-- [ ] Enhanced coordination tools
-- [ ] Improved conflict detection settings
-
-#### Ground Radar Plugin
-- [ ] Additional Atlantic Canada airports
-- [ ] Gate/stand management integration
-- [ ] Custom label configurations
-
-#### MAESTRO
-- [ ] Multi-airport coordination
-- [ ] Enhanced delay calculations
-- [ ] Integration with real-world traffic data sources
-
----
-
-## Version History Summary
-
-| Version | Release Date | Type | Description |
-|---------|--------------|------|-------------|
-| v0.9.05 | 2026-04-05 | Beta | Updated release |
-| v2026.04.05 | 2026-04-05 | Data | AIRAC data update |
-| v0.9.04 | 2026-01-16 | Beta | Updated release |
-| v2026.01.16 | 2026-01-16 | Data | AIRAC data update |
-| v0.9.03 | 2025-12-07 | Beta | Updated release |
-| v2025.12.07 | 2025-12-07 | Data | AIRAC data update |
-| v0.9.02 | 2025-12-02 | Beta | Updated release |
-| v2025.12.02 | 2025-12-02 | Data | AIRAC data update |
-| v0.9.01 | 2025-12-02 | Beta | Second beta with airspace updates |
-| v2025.12.01 | 2025-12-02 | Data | AIRAC 2512 data update |
-| v0.9.0 | 2024-11-28 | Beta | First public beta release |
-| v2024.11 | 2024-11-01 | Data | AIRAC 2411 data update |
-| v1.3.0 | 2024-11-27 | Dev | RF arc implementation |
-| v1.2.6 | 2024-11-20 | Internal | Copyright cleanup |
-| v1.2.1 | 2024-11-15 | Internal | Initial backup |
-
----
-
-## Notes
-
-### Version Numbering
-- **Software packages** (TopSky Complete, GRP, MAESTRO): Semantic versioning (Major.Minor.Patch)
-- **Data packages** (TopSky Data): AIRAC dating (YYYY.MM)
-- **v0.x.x** = Beta/pre-release versions
-- **v1.0.0+** = Production-ready releases
-
-### AIRAC Cycles
-TopSky Data releases follow AIRAC cycle dates. See [AIRAC Calendar](https://www.nm.eurocontrol.int/RAD/common/airac_dates.html) for reference.
-
-### Beta Testing
-Beta versions (v0.x.x) are released for testing purposes. Please report issues via [GitHub Issues](https://github.com/skyelaird/CZQM-vACC/issues).
-
-### Contributing
-See [README.md](README.md) for contribution guidelines.
-
----
-
-*This changelog is maintained manually. Last updated: April 05, 2026*

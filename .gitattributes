@@ -4,4 +4,3 @@
 # Keep GNG files byte-for-byte (no line ending changes)
 GNG/** -text
 GNG/*.md text
-GNG/*.csv text

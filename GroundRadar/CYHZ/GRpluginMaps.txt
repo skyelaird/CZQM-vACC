@@ -2,7 +2,7 @@
 // Surface fills + linework: SCTFILEDATA pulling from the AeroNav AIRAC sector file
 //   (hand-drawn, sweatbox-validated, multi-coloured REGIONS for grass/apron/hard/helipad/building)
 // Overlays + tagging: OpenStreetMap (ODbL) via Overpass API
-// Pattern reference: pinatacolada/topskylppc (LPPC) — GPL-3.0, in reference docs/portugal/
+// Pattern reference: pinatacolada/topskylppc (LPPC) — GPL-3.0, https://github.com/pinatacolada/topskylppc
 // DO NOT EDIT BY HAND — regenerate with `python extract.py config/<icao>.yaml`
 // Hand edits will be lost on next run.
 
@@ -17,7 +17,7 @@ COLORDEF:SMGS_HOLDING:200:165:60
 COLORDEF:SMGS_HELI:120:100:100
 COLORDEF:SMGS_LABEL:200:200:200
 
-SCTFILEPATH:D:\GitHub\CZQM-vACC\GroundRadar\reference docs\CZQQ-CZQM-CZQX_*
+SCTFILEPATH:..\..\..\CZQQ-*
 
 MAP:BACKGROUND
 FOLDER:DIV
