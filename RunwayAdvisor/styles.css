@@ -824,3 +824,25 @@ h1 {
     display: block;
     margin-top: 0.1rem;
 }
+
+/* Runway separation switch (AUTO = IFR rule, OVR = tower runway separation, VMC only) */
+.sep-btn {
+    margin-left: 0.35rem;
+    font-size: 0.65rem;
+    background: none;
+    border: 1px solid var(--border, #444);
+    color: var(--text-dim, #999);
+    border-radius: 3px;
+    padding: 0.15rem 0.45rem;
+    cursor: pointer;
+    font-family: inherit;
+}
+.sep-btn.ovr { border-color: #a07d12; color: #facc15; }
+.sep-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* No runway meets the wind limits: ATC may still select one */
+.runway-item.over-limits {
+    border-style: dashed;
+    border-color: #a07d12;
+    cursor: pointer;
+}

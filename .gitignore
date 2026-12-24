@@ -53,12 +53,18 @@ scratch/
 *.7z
 *.rar
 
-# Development/testing (optional - uncomment if needed)
-# dev/TestSectorFiles/
-
 # Local working copies
 **/*- Copy.txt
 **/*- copy.txt
 
 # Office lock files
 ~$*
+
+# Crash dumps and debug symbols (never commit or package)
+*.dmp
+*.pdb
+
+# Credentials (never commit or package)
+TopSkyCPDLChoppieCode.txt
+xpguard-token.txt
+GNG/**/MAESTROsettings.txt
