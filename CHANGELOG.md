@@ -19,6 +19,7 @@ All notable changes to CZQM/CZQX vACC controller resources will be documented in
 - RF leg maps: `rf_legs.py` replaces `topsky_rf_generator.py`. It reads the arc centres from the Little Navmap Navigraph database instead of working them out from the sector file
 
 ### Displays and settings
+- `Settings/QM/Lists.txt`: current list columns. Start-up list has E/TOBT, TSAC, ASAT, NET and CDM status; departure list has notes and the XPGuard column; sector list has OFL; sector inbound list has SID and heading
 - `NF_APP_TS`: Goose Bay boundary updated to its current name, so it draws again
 - `CZQM_CTR_TS` and `QM_LO_APP_TS`: added Halifax Class D; removed unused labels
 - `CYQM_GND`: current Moncton ground layout; removed labels for other airports
@@ -27,6 +28,8 @@ All notable changes to CZQM/CZQX vACC controller resources will be documented in
 - STCA sound is now the conflict alert sound
 
 ### TopSky
+- `TopSkyAreas.txt` checked against the DAH effective 24 December 2026. CYA731(M) is now the published polygon (it was a 25 NM circle on Goose, the part the DAH excludes). CYR727 Area 2 is 16 NM (was 10 NM). CYR629 and CYR630 use the 2027 daylight time dates
+- `TopSkyMaps.txt`: DAH reference updated to 24 December 2026. No boundary changed
 - MSAW: replaced `TopSkyMSAW.txt` with the 6 November 2026 build (terrain grid, 51 aerodrome inhibit areas, approach path monitoring for seven towered aerodromes). Approach path altitudes are provisional
 
 ---

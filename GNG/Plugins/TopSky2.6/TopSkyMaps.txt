@@ -2335,7 +2335,7 @@ COORDLINE
 //   - Existing APP boundaries (CYHZ APP, CYZX APP) use default layers
 //
 // REFERENCE DOCUMENTS:
-//   - NAV CANADA Designated Airspace Handbook (DAH) - Effective 0901Z 7 AUG 2025
+//   - NAV CANADA Designated Airspace Handbook (DAH) - Effective 0901Z 24 DEC 2026
 //   - CZQM FIR Centre Airspace Manual v2 draft 3
 //   - Low-Level IFR Charts: LO_07 (Goose area), LO_08 (North)
 //   - ESE Sector File: CZQQ-DO-NOT-USE_20251107023304-251101-0017.ese
