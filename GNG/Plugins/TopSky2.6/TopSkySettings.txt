@@ -303,7 +303,7 @@ HTTP_NAT_Tracks_URL=https://nattrak.vatsim.net/tracks
 
 
 //RDF
-RDF_Mode=2
+RDF_Mode=-1
 // RDF_AntennaPos=0
 RDF_Accuracy=5
 RDF_MinRadius=30

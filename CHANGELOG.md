@@ -28,6 +28,7 @@ All notable changes to CZQM/CZQX vACC controller resources will be documented in
 - STCA sound is now the conflict alert sound
 
 ### TopSky
+- `RDF_Mode` is now -1: TopSky's own direction finder is off. The package uses the RDF plugin, and TopSky's settings guide says to use -1 with it
 - `TopSkyAreas.txt` checked against the DAH effective 24 December 2026. CYA731(M) is now the published polygon (it was a 25 NM circle on Goose, the part the DAH excludes). CYR727 Area 2 is 16 NM (was 10 NM). CYR629 and CYR630 use the 2027 daylight time dates
 - `TopSkyMaps.txt`: DAH reference updated to 24 December 2026. No boundary changed
 - MSAW: replaced `TopSkyMSAW.txt` with the 6 November 2026 build (terrain grid, 51 aerodrome inhibit areas, approach path monitoring for seven towered aerodromes). Approach path altitudes are provisional
