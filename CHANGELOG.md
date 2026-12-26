@@ -14,6 +14,8 @@ All notable changes to CZQM/CZQX vACC controller resources will be documented in
 - GNG now takes the supported files in `GNG/` from GitHub. The legacy CSiT, CAATS and CANscope files and the VATCAN plugins are kept as uploads in GNG and are no longer in this folder
 - Removed files that are obsolete or already in `GNG/`: the MAESTRO server prototype, the ground radar snapshot and reference documents, the old Runway Advisor code (its address still redirects), and old notes. They remain in git history
 - `CONTRIBUTING.md` rewritten for the GNG workflow
+- The UPDATE package no longer includes the TopSky profile, the four `_TS` displays, `Settings/QM/` or the login profiles, so it keeps each controller's own setup. They stay in FULL. Applies from the first UPDATE built after 26 December 2026, 1504Z
+- `docs/gng-packages.csv` checked against the ticks in GNG on 26 December 2026
 
 ### Tools
 - RF leg maps: `rf_legs.py` replaces `topsky_rf_generator.py`. It reads the arc centres from the Little Navmap Navigraph database instead of working them out from the sector file

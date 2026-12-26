@@ -12,8 +12,8 @@ You need a VATSIM account and a free Navigraph account to download it.
 
 | Package | Use |
 |---|---|
-| `CZQM-CZQX-FULL-PACKAGE` | Full sector package |
-| `CZQM-CZQX-UPDATE` | Update package |
+| `CZQM-CZQX-FULL-PACKAGE` | Everything, ready to control. Install it once |
+| `CZQM-CZQX-UPDATE` | Every AIRAC after that. Sector file, navdata and plugins; keeps your profile, displays, lists and login profiles |
 
 The TopSky Complete, TopSky Data and Ground Radar releases that used to be published here are obsolete. Don't install them.
 
