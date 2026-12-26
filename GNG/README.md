@@ -11,6 +11,8 @@ This folder holds the files that GNG takes from GitHub for the CZQQ packages: th
 3. If the file is new, tick it for the right packages on the same page and add it to `docs/gng-packages.csv`. Existing ticks are kept.
 4. Rebuild the packages, check them, then publish.
 
+**UPDATE must not replace a controller's own setup.** The profile, the `ASR/` displays, `Settings/QM/` and `Other/Login profiles.txt` go in FULL and TopSky, not in UPDATE. If one of them has to reach everyone, for example new positions in the login profiles, tick it in UPDATE for that build, say so in the GNG news, and untick it afterwards.
+
 GNG settings (**NAV > Settings**, CZQQ): `Github_url` = `https://github.com/skyelaird/CZQM-vACC/zipball/main`, `Github_path` = `GNG/`. If the address is set but nothing has been downloaded yet, GNG's package lists fail to load.
 
 ## One copy of each file
