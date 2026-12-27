@@ -2,6 +2,7 @@
 nav_stands.py - stand list per airport: NAMES from the published gate list (Navigraph via Little Navmap,
 current AIRAC, read locally - never copied), POSITIONS/headings/sizes from OpenStreetMap (tools\\osm_cache) or
 the MSFS 2024 scenery (Little Navmap msfs24 db) within MATCH_M of the published point.
+An MSFS spot with the same name within NAME_M wins; other stands take the nearest free OSM/MSFS spot.
 Published stands with no OSM/MSFS spot nearby are placed at the published (AIP) position. Non-numbered OSM areas (APRON x, BAY x) are kept.
 Usage: python nav_stands.py CYFC CYQM CYQX CYYR CYYT CYZX
 """
@@ -9,7 +10,7 @@ import json, math, os, re, shutil, sqlite3, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); GRP = os.path.dirname(HERE)
 STANDS = os.path.join(GRP, 'GRpluginStands.txt'); CACHE = os.path.join(HERE, 'osm_cache')
 LNM = os.path.join(os.environ['APPDATA'], 'ABarthel', 'little_navmap_db')
-MATCH_M, MIN_R, DEF_R = 25.0, 8.0, 20.0
+MATCH_M, NAME_M, MIN_R, DEF_R = 25.0, 35.0, 8.0, 20.0
 def code_of(ws): return 'A' if ws < 15 else 'B' if ws < 24 else 'C' if ws < 36 else 'D' if ws < 52 else 'E' if ws < 65 else 'F'
 def dms(v, p, n):
     h = p if v >= 0 else n; v = abs(v); d = int(v); m = int((v - d) * 60); s = round((v - d - m / 60) * 3600, 3)
@@ -29,7 +30,7 @@ def main():
     S = open(STANDS, encoding='latin-1').read().replace('\r\n', '\n').split('\n')
     for icao in icaos:
         a = nav.execute('select airport_id from airport where ident=?', (icao,)).fetchone()
-        pub = [] if not a else [(n, la, lo) for n, la, lo in nav.execute('select name,laty,lonx from parking where airport_id=?', (a[0],)) if n and n != '0']
+        pub = [] if not a else [(n, la, lo) for n, la, lo in nav.execute('select name,laty,lonx from parking where airport_id=?', (a[0],)) if n and n != '0' and not RULES.get(icao, {}).get(n, {}).get('skip')]
         k = math.cos(math.radians(pub[0][1] if pub else 45)); dist = lambda p, q: math.hypot((p[1] - q[1]) * 111320 * k, (p[0] - q[0]) * 110574)
         pool = []   # (lat, lon, heading, radius_m, use, src)
         els = json.load(open(os.path.join(CACHE, icao + '.json')))['elements'] if os.path.exists(os.path.join(CACHE, icao + '.json')) else []
@@ -46,12 +47,18 @@ def main():
             if re.match(r'^(APRON|Bay)\s', nm, re.I): keep.append((re.sub(r'^Bay', 'BAY', nm.upper()), p, h))
         m = ms.execute('select airport_id from airport where ident=?', (icao,)).fetchone()
         if m:
-            for ty, r, h, la, lo in ms.execute('select type,radius,heading,laty,lonx from parking where airport_id=?', (m[0],)):
+            for ty, num, suf, r, h, la, lo in ms.execute('select type,number,suffix,radius,heading,laty,lonx from parking where airport_id=?', (m[0],)):
                 if ty == 'FUEL': continue
                 use = 'C' if ty.startswith('RC') else 'M' if ty.startswith(('RM', 'MIL')) else None
-                pool.append((la, lo, h % 360, r * 0.3048, use, 'MSFS'))
-        out, miss = [], []
+                pool.append((la, lo, h % 360, r * 0.3048, use, 'MSFS', {f'{num}{suf or ""}', f'{suf or ""}{num}'}))   # 8 + A = 8A, 1 + R = R1
+        out, miss, named = [], [], {}
+        for n, la, lo in pub:   # same name first, so 9A cannot take the spot of 9
+            c = sorted(((dist((la, lo), q), i) for i, q in enumerate(pool) if len(q) > 6 and n in q[6]))
+            if c and c[0][0] <= NAME_M: named[n] = pool[c[0][1]]
+        for q in named.values(): pool.remove(q)
         for n, la, lo in sorted(pub, key=lambda x: nat(x[0])):
+            if n in named:
+                q = named[n]; out.append([n, q[0], q[1], q[2], q[3], q[4], 'MSFS, same name']); continue
             c = sorted(((dist((la, lo), q), q) for q in pool), key=lambda x: x[0])
             c = [q for d, q in c if d <= MATCH_M]
             if not c:
