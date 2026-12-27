@@ -26,6 +26,7 @@
    "note": "Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)"
   },
   "5": {
+   "skip": true,
    "code": "D",
    "use": "ABHIMPT",
    "note": "Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)"
@@ -81,6 +82,7 @@
    "note": "Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)"
   },
   "10B": {
+   "skip": true,
    "code": "D",
    "use": "ABHIMPT",
    "note": "Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)"

@@ -248,7 +248,7 @@ BLOCKS:307,308
 
 STANDLIST:CYHZ:FDX,MAL,CDX,KAL,UPS:0:301,302,303,304,305
 
-//>>>> GENERATED STANDS CYFC - tools\nav_stands.py: stand numbers per published AIRAC 2610 gate list; positions from OSM (c) OSM contributors, ODbL / MSFS scenery
+//>>>> GENERATED STANDS CYFC - tools\nav_stands.py: stand numbers per published AIRAC 2613 gate list; positions from OSM (c) OSM contributors, ODbL / MSFS scenery
 
 // 1: position OSM
 STAND:CYFC:1:N045.52.22.436:W066.31.51.861:11.9
@@ -280,7 +280,7 @@ STAND:CYFC:6:N045.52.17.050:W066.31.42.410:20.0
 
 //<<<< END GENERATED STANDS CYFC
 
-//>>>> GENERATED STANDS CYQM - tools\nav_stands.py: stand numbers per published AIRAC 2610 gate list; positions from OSM (c) OSM contributors, ODbL / MSFS scenery
+//>>>> GENERATED STANDS CYQM - tools\nav_stands.py: stand numbers per published AIRAC 2613 gate list; positions from OSM (c) OSM contributors, ODbL / MSFS scenery
 
 // 1: position published AIRAC (no OSM/MSFS spot within 25 m)
 STAND:CYQM:1:N046.07.00.000:W064.41.12.000:20.0
@@ -322,7 +322,7 @@ STAND:CYQM:11:N046.06.49.570:W064.41.21.940:20.0
 //<<<< END GENERATED STANDS CYQM
 
 
-//>>>> GENERATED STANDS CYYR - tools\nav_stands.py: stand numbers per published AIRAC 2610 gate list; positions from OSM (c) OSM contributors, ODbL / MSFS scenery
+//>>>> GENERATED STANDS CYYR - tools\nav_stands.py: stand numbers per published AIRAC 2613 gate list; positions from OSM (c) OSM contributors, ODbL / MSFS scenery
 
 // 3: position published AIRAC (no OSM/MSFS spot within 25 m)
 STAND:CYYR:3:N053.18.24.260:W060.24.08.840:20.0
@@ -402,57 +402,51 @@ AREA
 
 //<<<< END GENERATED STANDS CYYR
 
-//>>>> GENERATED STANDS CYYT - tools\nav_stands.py: stand numbers per published AIRAC 2610 gate list; positions from OSM (c) OSM contributors, ODbL / MSFS scenery
+//>>>> GENERATED STANDS CYYT - tools\nav_stands.py: stand numbers per published AIRAC 2613 gate list; positions from OSM (c) OSM contributors, ODbL / MSFS scenery
 
-// 1: position MSFS
+// 1: position MSFS, same name
 // 1: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:1:N047.36.50.764:W052.44.40.709:10.8
+STAND:CYYT:1:N047.36.50.764:W052.44.40.709:15.8
 HEADING:157.7:30
 CODE:E
 USE:ABHIMPT
 
-// 1A: position OSM
+// 1A: position MSFS, same name
 // 1A: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:1A:N047.36.50.398:W052.44.41.637:8.0
-HEADING:189.4:30
+STAND:CYYT:1A:N047.36.51.797:W052.44.40.624:10.4
+HEADING:113.4:30
 CODE:D
 USE:ABHIMPT
 
-// 1B: position OSM
+// 1B: position MSFS, same name
 // 1B: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:1B:N047.36.50.244:W052.44.41.408:8.0
-HEADING:189.4:30
+STAND:CYYT:1B:N047.36.49.365:W052.44.41.321:8.0
+HEADING:213.3:30
 CODE:D
 USE:ABHIMPT
 
-// 2: position OSM
+// 2: position MSFS, same name
 // 2: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:2:N047.36.50.305:W052.44.38.812:20.0
-HEADING:203.5:30
+STAND:CYYT:2:N047.36.51.032:W052.44.38.178:16.2
+HEADING:204.1:30
 CODE:D
 USE:ABHIMPT
 
-// 3: position OSM
+// 3: position MSFS, same name
 // 3: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:3:N047.36.49.155:W052.44.36.282:18.0
-HEADING:203.1:30
+STAND:CYYT:3:N047.36.50.294:W052.44.35.613:15.8
+HEADING:201.4:30
 CODE:D
 USE:ABHIMPT
 
-// 5: position published AIRAC (no OSM/MSFS spot within 25 m)
-// 5: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:5:N047.36.48.000:W052.44.36.000:18.0
-CODE:D
-USE:ABHIMPT
-
-// 6: position OSM
+// 6: position MSFS, same name
 // 6: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:6:N047.36.49.101:W052.44.33.839:20.0
-HEADING:208.1:30
+STAND:CYYT:6:N047.36.49.769:W052.44.32.927:15.9
+HEADING:207.1:30
 CODE:D
 USE:ABHIMPT
 
-// 7: position MSFS
+// 7: position MSFS, same name
 // 7: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
 STAND:CYYT:7:N047.36.48.757:W052.44.31.241:8.0
 HEADING:233.1:30
@@ -473,80 +467,73 @@ HEADING:281.3:30
 CODE:D
 USE:ABHIMPT
 
-// 8: position OSM
+// 8: position MSFS, same name
 // 8: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:8:N047.36.48.405:W052.44.29.013:8.0
-HEADING:325.2:30
-CODE:D
-USE:ABHIMPT
-
-// 8A: position MSFS
-// 8A: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:8A:N047.36.48.424:W052.44.28.773:8.0
+STAND:CYYT:8:N047.36.48.424:W052.44.28.773:11.9
 HEADING:242.0:30
 CODE:D
 USE:ABHIMPT
 
-// 9: position OSM
-// 9: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:9:N047.36.47.295:W052.44.27.668:8.0
-HEADING:309.0:30
+// 8A: position MSFS, same name
+// 8A: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
+STAND:CYYT:8A:N047.36.48.440:W052.44.27.634:8.0
+HEADING:236.5:30
 CODE:D
 USE:ABHIMPT
 
-// 9A: position MSFS
-// 9A: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:9A:N047.36.47.483:W052.44.27.340:8.0
+// 9: position MSFS, same name
+// 9: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
+STAND:CYYT:9:N047.36.47.483:W052.44.27.340:14.3
 HEADING:269.9:30
 CODE:D
 USE:ABHIMPT
 
-// 10: position OSM
+// 9A: position MSFS, same name
+// 9A: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
+STAND:CYYT:9A:N047.36.47.053:W052.44.26.127:8.2
+HEADING:242.4:30
+CODE:D
+USE:ABHIMPT
+
+// 10: position MSFS, same name
 // 10: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:10:N047.36.45.841:W052.44.27.230:8.0
-HEADING:267.9:30
-CODE:D
-USE:ABHIMPT
-
-// 10A: position OSM
-// 10A: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:10A:N047.36.45.987:W052.44.27.060:8.0
-HEADING:266.3:30
-CODE:D
-USE:ABHIMPT
-
-// 10B: position MSFS
-// 10B: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:10B:N047.36.45.791:W052.44.26.474:8.0
+STAND:CYYT:10:N047.36.45.791:W052.44.26.474:10.4
 HEADING:279.8:30
 CODE:D
 USE:ABHIMPT
 
-// 11: position OSM
-// 11: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:11:N047.36.44.332:W052.44.26.519:8.0
-HEADING:316.1:30
+// 10A: position MSFS, same name
+// 10A: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
+STAND:CYYT:10A:N047.36.46.400:W052.44.26.918:8.0
+HEADING:262.4:30
 CODE:D
 USE:ABHIMPT
 
-// 11A: position MSFS
-// 11A: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:11A:N047.36.44.629:W052.44.26.359:8.0
+// 11: position MSFS, same name
+// 11: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
+STAND:CYYT:11:N047.36.44.629:W052.44.26.359:15.8
 HEADING:275.9:30
 CODE:D
 USE:ABHIMPT
 
-// 12: position OSM
-// 12: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:12:N047.36.42.823:W052.44.26.722:8.0
-HEADING:319.1:30
+// 11A: position MSFS, same name
+// 11A: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
+STAND:CYYT:11A:N047.36.43.878:W052.44.25.234:8.0
+HEADING:221.5:30
 CODE:D
 USE:ABHIMPT
 
-// 12A: position MSFS
-// 12A: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:12A:N047.36.42.864:W052.44.26.235:8.0
+// 12: position MSFS, same name
+// 12: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
+STAND:CYYT:12:N047.36.42.864:W052.44.26.235:12.5
 HEADING:265.5:30
+CODE:D
+USE:ABHIMPT
+
+// 12A: position MSFS, same name
+// 12A: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
+STAND:CYYT:12A:N047.36.42.560:W052.44.25.121:8.0
+HEADING:220.7:30
 CODE:D
 USE:ABHIMPT
 
@@ -571,17 +558,17 @@ BLOCKS:BAY 2,BAY 4
 STAND:CYYT:BAY 4:N047.37.10.951:W052.44.57.187:20.0
 CODE:C
 
-// R1: position OSM
+// R1: position MSFS, same name
 // R1: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:R1:N047.36.41.286:W052.44.27.636:10.1
-HEADING:266.5:30
+STAND:CYYT:R1:N047.36.41.408:W052.44.25.673:10.1
+HEADING:260.0:30
 CODE:D
 USE:ABHIMPT
 
-// R2: position OSM
+// R2: position MSFS, same name
 // R2: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
-STAND:CYYT:R2:N047.36.40.140:W052.44.26.997:10.1
-HEADING:266.3:30
+STAND:CYYT:R2:N047.36.40.243:W052.44.25.544:10.1
+HEADING:267.3:30
 CODE:D
 USE:ABHIMPT
 
@@ -599,7 +586,7 @@ HEADING:221.8:30
 CODE:D
 USE:ABHIMPT
 
-// W4: position MSFS
+// W4: position MSFS, same name
 // W4: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
 STAND:CYYT:W4:N047.36.52.830:W052.44.43.980:11.3
 HEADING:286.6:30
@@ -612,7 +599,7 @@ STAND:CYYT:W4A:N047.36.52.570:W052.44.42.970:11.3
 CODE:D
 USE:ABHIMPT
 
-// W5: position MSFS
+// W5: position MSFS, same name
 // W5: Apron I: E only at Gate 1 (via Twy G); dedicated cargo prohibited (CFS)
 STAND:CYYT:W5:N047.36.53.897:W052.44.42.531:12.8
 HEADING:327.5:30
@@ -624,7 +611,7 @@ USE:ABHIMPT
 
 
 
-//>>>> GENERATED STANDS CYZX - tools\nav_stands.py: stand numbers per published AIRAC 2610 gate list; positions from OSM (c) OSM contributors, ODbL / MSFS scenery
+//>>>> GENERATED STANDS CYZX - tools\nav_stands.py: stand numbers per published AIRAC 2613 gate list; positions from OSM (c) OSM contributors, ODbL / MSFS scenery
 
 // 1: position published AIRAC (no OSM/MSFS spot within 25 m)
 STAND:CYZX:1:N044.59.12.000:W064.54.18.000:8.0
@@ -776,7 +763,7 @@ STAND:CYZX:54:N044.58.50.780:W064.54.28.110:20.0
 STAND:CYZX:55:N044.58.52.750:W064.54.25.320:20.0
 
 //<<<< END GENERATED STANDS CYZX
-//>>>> GENERATED STANDS CYQX - tools\nav_stands.py: stand numbers per published AIRAC 2610 gate list; positions from OSM (c) OSM contributors, ODbL / MSFS scenery
+//>>>> GENERATED STANDS CYQX - tools\nav_stands.py: stand numbers per published AIRAC 2613 gate list; positions from OSM (c) OSM contributors, ODbL / MSFS scenery
 
 // 18: position published AIRAC (no OSM/MSFS spot within 25 m)
 STAND:CYQX:18:N048.56.42.000:W054.34.30.000:20.0
