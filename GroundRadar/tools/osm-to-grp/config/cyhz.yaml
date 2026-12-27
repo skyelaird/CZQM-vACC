@@ -30,6 +30,8 @@ output:
   settings: GroundRadar/CYHZ/GRpluginSettings.txt
   stands: GroundRadar/CYHZ/GRpluginStands.txt
 
+# Baseline (Joel 2026-12-26): MSFS gate positions, named number then letter (2C, not "C 2").
+# Other sims may use other names: default X-Plane is one gate off for 2A-2E, 3, 4 and 23-26.
 # Stand definitions for occupancy detection (auto-assignment is disabled globally).
 # Each OSM-derived ref becomes one STAND line. Radius is derived from the stand's
 # ICAO Aerodrome Reference Code (ARC) category via category_radius below.
@@ -176,6 +178,11 @@ stand_positions:
   "26": { lat: 44.8889128, lon: -63.5145724, heading: 215.5 }
   # 2E: this_parking_pos in cyhz-fsimstudios-rwprofiles.ini
   "2E": { lat: 44.8833704, lon: -63.5150396, heading: 305.0 }
+  # 15, 22: halfway between the MSFS spawn spot and the GSX stop position, so both are inside the circle
+  "15": { lat: 44.8860844, lon: -63.5135911, heading: 302.2 }
+  "22": { lat: 44.8877047, lon: -63.5140734, heading: 296.6 }
+  # 304: this_parking_pos in cyhz-fsimstudios-rwprofiles.ini
+  "304": { lat: 44.8686497, lon: -63.5343668, heading: 236.4 }
 
 # In OSM but not used: 4 is in no GSX profile, MSFS scenery or published list. 10 (published) is
 # the same spot as 9, which is what every GSX profile and the MSFS scenery call it.

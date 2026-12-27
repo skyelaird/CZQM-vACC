@@ -7,6 +7,7 @@ All notable changes to CZQM/CZQX vACC controller resources will be documented in
 ## [Unreleased]
 
 ### Ground Radar
+- CYHZ stands now follow MSFS positions, named number then letter. 15, 22 and 304 moved to match, and the 2A, 2B and 3 labels corrected
 - CYHZ stands 2A, 2B, 2D, 2E and 26 moved to where aircraft park. Stands 4 and 10 removed (published Gate 10 is Gate 9 in the sim)
 
 ### Repository

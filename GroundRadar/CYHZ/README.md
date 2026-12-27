@@ -82,6 +82,7 @@ After installing, with the AIRAC sector file loaded and at least one sweatbox ai
 ## Known limitations / things to watch
 
 - **F-class stand categories overstated.** The GSX profile rated stands 22, 24, 27 as F (≥65 m wingspan). Real CYHZ ops don't see A380s — these are probably D/E in practice. Override in `tools/osm-to-grp/config/cyhz.yaml` under `stand_categories:` and re-run `extract.py` if you want to downgrade them.
+- **Baseline is MSFS.** Stands sit where MSFS parks aircraft and are named number then letter (`2C`, not `C 2`). Other sims can name gates differently: default X-Plane is one gate off for 2A to 2E, 3, 4 and 23 to 26. Go by the target, not the gate the pilot gives.
 - **Stands the GSX profile lacks.** `2A`, `2B`, `2D`, `2E` and `26` are set by hand in `stand_positions:` (painted lead-in lines, or the FSimStudios GSX profile). `4` and `10` are left out (`exclude_stands:`); published Gate 10 is Gate 9 in the sim. A new stand that GSX lacks is guessed from its neighbours, so check it against the painted line.
 - **Taxiway type/restriction blocks are no-ops.** The hidden `CYHZ TWY DATA` folder contains `TWYTYPE:NONE` polygons per named taxiway. Without `RESTRICTION:` lines they tag the geometry but enforce nothing. CYHZ publishes no taxiway aircraft-type restrictions today; scaffolding stays in place for future use.
 - **Light/dark palette switching deferred** to Phase 4 of the rebuild spec. One palette only for now (dark, LPPT-inspired).
