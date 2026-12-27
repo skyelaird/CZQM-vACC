@@ -168,6 +168,23 @@ stand_positions:
   "34": { between: "36,38" }    # alternate
   "40": { between: "38,42" }    # alternate
   "44": { between: "42,46" }    # alternate
+  # Not in the GSX profile above. Guessing them from neighbours put them off the lines (2026-12-26).
+  # 2A/2B/2D/26: OSM painted lead-in line, 17 m back from its end (26: 22.4 m, as at 27).
+  "2A": { lat: 44.8840803, lon: -63.5143142, heading: 305.8 }
+  "2B": { lat: 44.8838397, lon: -63.5145139, heading: 304.7 }
+  "2D": { lat: 44.8834417, lon: -63.5147422, heading: 305.0 }
+  "26": { lat: 44.8889128, lon: -63.5145724, heading: 215.5 }
+  # 2E: this_parking_pos in cyhz-fsimstudios-rwprofiles.ini
+  "2E": { lat: 44.8833704, lon: -63.5150396, heading: 305.0 }
+
+# In OSM but not used: 4 is in no GSX profile, MSFS scenery or published list. 10 (published) is
+# the same spot as 9, which is what every GSX profile and the MSFS scenery call it.
+exclude_stands: ["4", "10"]
+
+# Circle size where BLOCKS exempts the pair from the half-spacing limit
+stand_radius:
+  "2B": 12.2
+  "2C": 12.2
 
 # Stands not in OSM
 extra_stands:

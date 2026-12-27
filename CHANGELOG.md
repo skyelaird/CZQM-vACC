@@ -6,6 +6,9 @@ All notable changes to CZQM/CZQX vACC controller resources will be documented in
 
 ## [Unreleased]
 
+### Ground Radar
+- CYHZ stands 2A, 2B, 2D, 2E and 26 moved to where aircraft park. Stands 4 and 10 removed (published Gate 10 is Gate 9 in the sim)
+
 ### Repository
 - EuroScope packages are now distributed only through [GNG](https://files.aero-nav.com/CZQQ). The TopSky Complete, TopSky Data and Ground Radar releases are obsolete
 - Removed `releases/`, `TopSky/source/TS_Beta/`, the GNG test packages and the release build scripts. They remain in git history
