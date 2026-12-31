@@ -1,0 +1,453 @@
+{
+    "CYHZ": {
+        "elevation": 477,
+        "runways": "05,14,23,32",
+        "transAlt": 18000,
+        "maxInitialClimb": 7000,
+        "timezone": "America/Halifax",
+        "appSI": "HZA,HZI,HA2,QML,QM1,QM2,QM3,QM4,QM5,QM6,QM7,QM8,CB,QC,DG,QR,QMS,ZV,QM,QX1,QX2,QX3,QX4,QX5,QX6,QX7,XG1,QXL,QN,XO,XS,QX",
+        "enableRVSids": false,
+        "equipCheck": false,
+        "sids": {
+            "CYHZ": {
+                "1": {
+                    "1": {
+                        "rwy": "05,23,14,32",
+                        "initial": 5000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true,
+                            "NON-RNAV": true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "CYQM": {
+        "elevation": 232,
+        "runways": "06,11,24,29",
+        "transAlt": 18000,
+        "maxInitialClimb": 7000,
+        "timezone": "America/Moncton",
+        "appSI": "QMA,QML,QM1,QM2,QM3,QM4,QM5,QM6,QM7,QM8,CB,QC,DG,QR,QMS,ZV,QM,QX1,QX2,QX3,QX4,QX5,QX6,QX7,XG1,QXL,QN,XO,XS,QX",
+        "enableRVSids": false,
+        "equipCheck": false,
+        "sids": {
+            "CYQM": {
+                "1": {
+                    "1": {
+                        "rwy": "06,24,11,29",
+                        "initial": 5000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true,
+                            "NON-RNAV": true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "CYFC": {
+        "elevation": 67,
+        "runways": "09,15,27,33",
+        "transAlt": 18000,
+        "maxInitialClimb": 7000,
+        "timezone": "America/Moncton",
+        "appSI": "QML,QM1,QM2,QM3,QM4,QM5,QM6,QM7,QM8,CB,QC,DG,QR,QMS,ZV,QM,QX1,QX2,QX3,QX4,QX5,QX6,QX7,XG1,QXL,QN,XO,XS,QX",
+        "enableRVSids": false,
+        "equipCheck": false,
+        "sids": {
+            "CYFC": {
+                "1": {
+                    "1": {
+                        "rwy": "09,27,15,33",
+                        "initial": 5000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true,
+                            "NON-RNAV": true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "CYSJ": {
+        "elevation": 357,
+        "runways": "05,14,23,32",
+        "transAlt": 18000,
+        "maxInitialClimb": 7000,
+        "timezone": "America/Moncton",
+        "appSI": "SJA,QML,QM1,QM2,QM3,QM4,QM5,QM6,QM7,QM8,CB,QC,DG,QR,QMS,ZV,QM,QX1,QX2,QX3,QX4,QX5,QX6,QX7,XG1,QXL,QN,XO,XS,QX",
+        "enableRVSids": false,
+        "equipCheck": false,
+        "sids": {
+            "CYSJ": {
+                "1": {
+                    "1": {
+                        "rwy": "05,23,14",
+                        "initial": 5000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true,
+                            "NON-RNAV": true
+                        }
+                    }
+                }
+            },
+            "HAMTN": {
+                "1": {
+                    "1": {
+                        "rwy": "32",
+                        "initial": 5000,
+                        "prio": 2,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true,
+                            "NON-RNAV": true
+                        }
+                    }
+                }
+            },
+            "MOWND": {
+                "1": {
+                    "1": {
+                        "rwy": "32",
+                        "initial": 5000,
+                        "prio": 1,
+                        "wpt": "MOWND",
+                        "equip": {
+                            "RNAV": true,
+                            "NON-RNAV": true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "CYYG": {
+        "elevation": 167,
+        "runways": "03,10,21,28",
+        "transAlt": 18000,
+        "maxInitialClimb": 7000,
+        "timezone": "America/Halifax",
+        "appSI": "QML,QM1,QM2,QM3,QM4,QM5,QM6,QM7,QM8,CB,QC,DG,QR,QMS,ZV,QM,QX1,QX2,QX3,QX4,QX5,QX6,QX7,XG1,QXL,QN,XO,XS,QX",
+        "enableRVSids": false,
+        "equipCheck": false,
+        "sids": {
+            "CYYG": {
+                "1": {
+                    "1": {
+                        "rwy": "03,21,10,28",
+                        "initial": 5000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true,
+                            "NON-RNAV": true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "CYQY": {
+        "elevation": 203,
+        "runways": "06,18,24,36",
+        "transAlt": 18000,
+        "maxInitialClimb": 7000,
+        "timezone": "America/Glace_Bay",
+        "appSI": "QML,QM1,QM2,QM3,QM4,QM5,QM6,QM7,QM8,CB,QC,DG,QR,QMS,ZV,QM,QX1,QX2,QX3,QX4,QX5,QX6,QX7,XG1,QXL,QN,XO,XS,QX",
+        "enableRVSids": false,
+        "equipCheck": false,
+        "sids": {
+            "CYQY": {
+                "1": {
+                    "1": {
+                        "rwy": "06,24,18,36",
+                        "initial": 5000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true,
+                            "NON-RNAV": true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "CYQX": {
+        "elevation": 496,
+        "runways": "03,13,21,31",
+        "transAlt": 18000,
+        "maxInitialClimb": 7000,
+        "timezone": "America/St_Johns",
+        "appSI": "QXA,QX1,QX2,QX3,QX4,QX5,QX6,QX7,XG1,QXL,QN,XO,XS,QX,QML,QM1,QM2,QM3,QM4,QM5,QM6,QM7,QM8,CB,QC,DG,QR,QMS,ZV,QM",
+        "enableRVSids": false,
+        "equipCheck": false,
+        "sids": {
+            "CYQX": {
+                "1": {
+                    "1": {
+                        "rwy": "03,21,13,31",
+                        "initial": 5000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true,
+                            "NON-RNAV": true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "CYYT": {
+        "elevation": 461,
+        "runways": "10,16,28,34",
+        "transAlt": 18000,
+        "maxInitialClimb": 7000,
+        "timezone": "America/St_Johns",
+        "appSI": "YTA,QX1,QX2,QX3,QX4,QX5,QX6,QX7,XG1,QXL,QN,XO,XS,QX,QML,QM1,QM2,QM3,QM4,QM5,QM6,QM7,QM8,CB,QC,DG,QR,QMS,ZV,QM",
+        "enableRVSids": false,
+        "equipCheck": false,
+        "sids": {
+            "CYYT": {
+                "1": {
+                    "1": {
+                        "rwy": "10,28,16,34",
+                        "initial": 5000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true,
+                            "NON-RNAV": true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "CYDF": {
+        "elevation": 72,
+        "runways": "07,25",
+        "transAlt": 18000,
+        "maxInitialClimb": 7000,
+        "timezone": "America/St_Johns",
+        "appSI": "QX1,QX2,QX3,QX4,QX5,QX6,QX7,XG1,QXL,QN,XO,XS,QX,QML,QM1,QM2,QM3,QM4,QM5,QM6,QM7,QM8,CB,QC,DG,QR,QMS,ZV,QM",
+        "enableRVSids": false,
+        "equipCheck": false,
+        "sids": {
+            "CYDF": {
+                "1": {
+                    "1": {
+                        "rwy": "07,25",
+                        "initial": 6000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true,
+                            "NON-RNAV": true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "CYZX": {
+        "elevation": 92,
+        "runways": "08,12,26,30",
+        "transAlt": 18000,
+        "maxInitialClimb": 7000,
+        "timezone": "America/Halifax",
+        "appSI": "ZXA,QML,QM1,QM2,QM3,QM4,QM5,QM6,QM7,QM8,CB,QC,DG,QR,QMS,ZV,QM,QX1,QX2,QX3,QX4,QX5,QX6,QX7,XG1,QXL,QN,XO,XS,QX",
+        "enableRVSids": false,
+        "equipCheck": true,
+        "sids": {
+            "UDGOR": {
+                "1": {
+                    "1": {
+                        "rwy": "08",
+                        "initial": 3000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true
+                        }
+                    }
+                }
+            },
+            "DUVRO": {
+                "1": {
+                    "1": {
+                        "rwy": "12",
+                        "initial": 3000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true
+                        }
+                    }
+                }
+            },
+            "SEBET": {
+                "1": {
+                    "1": {
+                        "rwy": "26",
+                        "initial": 3000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true
+                        }
+                    }
+                }
+            },
+            "DAXIP": {
+                "1": {
+                    "1": {
+                        "rwy": "30",
+                        "initial": 3000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "CYYR": {
+        "elevation": 160,
+        "runways": "08,15,26,33",
+        "transAlt": 18000,
+        "maxInitialClimb": 7000,
+        "timezone": "America/Goose_Bay",
+        "appSI": "YRA,QX1,QX2,QX3,QX4,QX5,QX6,QX7,XG1,QXL,QN,XO,XS,QX,QML,QM1,QM2,QM3,QM4,QM5,QM6,QM7,QM8,CB,QC,DG,QR,QMS,ZV,QM",
+        "enableRVSids": false,
+        "equipCheck": true,
+        "sids": {
+            "MEALY": {
+                "1": {
+                    "1": {
+                        "rwy": "08",
+                        "initial": 6000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true
+                        }
+                    }
+                }
+            },
+            "GSBAY": {
+                "1": {
+                    "1": {
+                        "rwy": "15",
+                        "initial": 6000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true
+                        }
+                    }
+                }
+            },
+            "LABDR": {
+                "1": {
+                    "1": {
+                        "rwy": "26",
+                        "initial": 6000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true
+                        }
+                    }
+                }
+            },
+            "TRNGT": {
+                "1": {
+                    "1": {
+                        "rwy": "33",
+                        "initial": 6000,
+                        "prio": 1,
+                        "wpt": "XXX",
+                        "equip": {
+                            "RNAV": true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "LFVP": {
+        "elevation": 28,
+        "runways": "08,26",
+        "transAlt": 18000,
+        "maxInitialClimb": 7000,
+        "timezone": "America/Miquelon",
+        "enableRVSids": false,
+        "equipCheck": true,
+        "sids": {
+            "ATLAN": {
+                "T": {
+                    "1": {
+                        "rwy": "08",
+                        "prio": 1
+                    }
+                },
+                "U": {
+                    "1": {
+                        "rwy": "26",
+                        "prio": 1
+                    }
+                }
+            },
+            "AVRAX": {
+                "T": {
+                    "1": {
+                        "rwy": "08",
+                        "prio": 1
+                    }
+                },
+                "U": {
+                    "1": {
+                        "rwy": "26",
+                        "prio": 1
+                    }
+                }
+            },
+            "SAVOL": {
+                "T": {
+                    "1": {
+                        "rwy": "08",
+                        "prio": 1
+                    }
+                },
+                "U": {
+                    "1": {
+                        "rwy": "26",
+                        "prio": 1
+                    }
+                }
+            },
+            "IMOSA": {
+                "T": {
+                    "1": {
+                        "rwy": "08",
+                        "prio": 1
+                    }
+                }
+            }
+        }
+    }
+}
