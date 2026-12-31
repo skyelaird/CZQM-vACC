@@ -6,6 +6,9 @@ All notable changes to CZQM/CZQX vACC controller resources will be documented in
 
 ## [Unreleased]
 
+### vSID
+- Added the vSID plugin 0.16.0.1 and the CZQM/CZQX SID rules to `GNG/Plugins/vSID/`, for the test package only. CYZX, CYYR and LFVP SIDs need RNAV or GNSS
+
 ### Ground Radar
 - CYYT stands now use the MSFS spot of the same name, so 9A no longer takes the place of 9. Stands 5 (drawn inside the terminal) and 10B (same spot as 10) removed
 - CYHZ stands now follow MSFS positions, named number then letter. 15, 22 and 304 moved to match, and the 2A, 2B and 3 labels corrected

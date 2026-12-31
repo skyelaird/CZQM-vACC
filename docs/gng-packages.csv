@@ -175,6 +175,12 @@ Plugins/vatcan_bookings.json,x,,,,,,x,GNG upload (legacy)
 Plugins/VATCANBookings.dll,x,,,,,,x,GNG upload (legacy)
 Plugins/VATCANSitu.dll,x,,,,,,x,GNG upload (legacy)
 Plugins/VCH/VCH.dll,x,x,x,,,x,,GitHub
+Plugins/vSID/config/czqm.json,,,,,,x,,GitHub
+Plugins/vSID/LICENSE.txt,,,,,,x,,GitHub
+Plugins/vSID/README.txt,,,,,,x,,GitHub
+Plugins/vSID/RNAV_List.json,,,,,,x,,GitHub
+Plugins/vSID/vSID.dll,,,,,,x,,GitHub
+Plugins/vSID/vSIDConfig.json,,,,,,x,,GitHub
 Plugins/vSMR-1.5/ICAO_Airlines.txt,,,,,,,,GNG upload
 Plugins/vSMR-1.5/vSMR.dll,,,,,,,,GNG upload
 Plugins/vSMR-1.5/vSMR_Profiles.json,,,,,,,,GNG upload
